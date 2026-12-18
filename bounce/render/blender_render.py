@@ -450,6 +450,86 @@ for aname, rig in rigs.items():
         ACCS[aname] = [o for o in rig["collection"].objects if o.type == "MESH" and "Accessory" in o.name]
 
 
+# fire on a person (Starfire): baked "fire" [mode, size k, seconds since the mode changed]
+# modes 0 off, 1 orange flame in the right hand, 2 blue flame in the hand, 3 orange Inferno body fire, 4 blue Inferno
+FIRES = {}
+
+
+def _follow_empty(nm, target, off):
+    e = bpy.data.objects.new(nm, None)
+    scene.collection.objects.link(e)
+    c = e.constraints.new("COPY_LOCATION")
+    c.target = target
+    c.use_offset = True
+    e.location = off
+    return e
+
+
+def _fire_kit(aname, rig):
+    import proplib as pl
+    fist = bpy.data.objects.new("%s_fist" % aname, None)
+    scene.collection.objects.link(fist)
+    fist.parent = rig["joints"]["Right Arm"]
+    fist.location = (0, 0, -2.05)
+    hand = _follow_empty("%s_handfire" % aname, fist, (0, 0, 0.1))
+    body = _follow_empty("%s_bodyfire" % aname, rig["joints"]["Torso"], (0, 0, 0))
+    k = dict(hand=hand, body=body, sets={})
+    for col in ("orange", "blue"):
+        hp = [pl.flame_plane("%s_hf_%s%d" % (aname, col, i), pl.flame_material(col, seed=s), hand, (0, 0, 0), w, h)
+              for i, (s, w, h) in enumerate(((0.0, 1.1, 1.9), (5.3, 0.7, 1.3)))]
+        bp = [pl.flame_plane("%s_bf_%s%d" % (aname, col, i), pl.flame_material(col, seed=s, gain=4.5), body, (x, y - 1.8, z), w, h)
+              for i, (x, y, z, s, w, h) in enumerate(((-2.0, -0.6, -3.4, 0.0, 4.4, 10.0), (2.0, -0.6, -3.4, 3.1, 4.4, 10.0),
+                                                        (0.0, -1.4, -3.4, 7.7, 6.5, 14.0), (-1.1, -1.0, 0.3, 12.4, 3.2, 7.0),
+                                                        (1.1, -1.0, 0.4, 3.1, 3.2, 6.5), (-2.6, 0.2, -1.0, 5.3, 2.4, 5.5),
+                                                        (2.6, 0.2, -1.0, 9.1, 2.4, 5.5), (-0.7, 0.9, -3.4, 2.2, 1.8, 3.6),
+                                                        (0.8, 0.9, -3.4, 6.6, 1.8, 3.4)))]
+        bp.append(pl.flame_plane("%s_bg_%s" % (aname, col), pl.glow_material(col, 1.1), body, (0, -1.6, -6.0), 13.0, 13.0))
+        hp.append(pl.flame_plane("%s_hg_%s" % (aname, col), pl.glow_material(col, 1.6), hand, (0, -0.3, -0.9), 2.6, 2.6))
+        k["sets"][col] = dict(hand=hp, body=bp)
+    ld = bpy.data.lights.new("%s_firelight" % aname, "POINT")
+    ld.energy = 0.0
+    ld.shadow_soft_size = 0.5
+    lo = bpy.data.objects.new("%s_firelight" % aname, ld)
+    scene.collection.objects.link(lo)
+    k["lamp"] = lo
+    return k
+
+
+for aname, rig in rigs.items():
+    if any("fire" in fr["actors"].get(aname, {}) for fr in _probe):
+        FIRES[aname] = _fire_kit(aname, rig)
+
+
+def _fire_update(name, st, vis, t_now):
+    F = FIRES[name]
+    mode, kv, since = st.get("fire", [0, 0.0, 99.0])
+    pop = min(1.0, since / 0.25) if since < 99 else 1.0
+    pop = max(pop, 0.02)
+    k = max(0.05, kv)
+    for col in ("orange", "blue"):
+        on_hand = vis and ((mode == 1 and col == "orange") or (mode == 2 and col == "blue"))
+        on_body = vis and ((mode == 3 and col == "orange") or (mode == 4 and col == "blue"))
+        for o in F["sets"][col]["hand"]:
+            o.hide_render = not on_hand
+        for o in F["sets"][col]["body"]:
+            o.hide_render = not on_body
+    breath = 1.0 + 0.08 * math.sin(t_now * 9.0) + 0.05 * math.sin(t_now * 23.0)
+    lamp = F["lamp"]
+    lamp.data.energy = 0.0
+    if mode in (1, 2):
+        s = k * pop * breath
+        F["hand"].scale = (s, s, s)
+        lamp.location = F["hand"].matrix_world.translation
+        lamp.data.color = (1.0, 0.55, 0.2) if mode == 1 else (0.3, 0.6, 1.0)
+        lamp.data.energy = 140.0 * k * k * pop
+    elif mode in (3, 4):
+        s = k * pop * breath
+        F["body"].scale = (s, s, s)
+        lamp.location = F["body"].matrix_world.translation
+        lamp.data.color = (1.0, 0.5, 0.15) if mode == 3 else (0.3, 0.55, 1.0)
+        lamp.data.energy = 2600.0 * k * pop
+
+
 def _orb_update(name, st, vis, t_now):
     hat = st.get("hat", 0) if name in HATS else 0
     if name in HATS:
@@ -964,6 +1044,8 @@ def _apply_frame(scn, *_):
             _bug_update(name, st, vis, t_now)
         if name in ORBS or name in HATS or name in ACCS:
             _orb_update(name, st, vis, t_now)
+        if name in FIRES:
+            _fire_update(name, st, vis, t_now)
         if name in BELLY:
             g = st.get("girth", 0.0)
             BELLY[name].hide_render = (not vis) or g < 0.03
@@ -986,6 +1068,37 @@ for _fi, _fr in enumerate(frames):
         if _st and _st["loc"][2] < -0.08:
             HOLE_Z[(_n, _fi + 1)] = _ground_z(_st["loc"][0], _st["loc"][1])
 bpy.app.handlers.frame_change_pre.append(_apply_frame)
+
+
+# living flames (proplib fire kit): face the camera, and move with time
+import proplib as _pl
+for _o in _pl.BILLBOARDS:
+    if _o.name in bpy.data.objects and not _o.constraints.get("flame_face"):
+        _c = _o.constraints.new("TRACK_TO")
+        _c.name = "flame_face"
+        _c.target = cam
+        _c.track_axis = "TRACK_Z"
+        _c.up_axis = "UP_Y"
+
+
+def _fire_time(scn, *_):
+    t = (scn.frame_current - 1) / data["fps"]
+    for n in _pl.FIRE_TIME:
+        try:
+            n.outputs[0].default_value = t
+        except ReferenceError:
+            pass
+    for ob, base, ph in _pl.FLICKERS:            # low-poly flames: stretch, squash and turn
+        try:
+            sz = 1.0 + 0.13 * math.sin(t * 8.0 + ph) + 0.06 * math.sin(t * 19.0 + ph * 2.0)
+            sx = 1.0 - 0.06 * math.sin(t * 8.0 + ph) + 0.04 * math.sin(t * 13.0 + ph)
+            ob.scale = (base[0] * sx, base[1] * (2.0 - sx), base[2] * sz)
+            ob.rotation_euler[2] = ph + t * 1.1
+        except ReferenceError:
+            pass
+
+
+bpy.app.handlers.frame_change_pre.append(_fire_time)
 
 # linear interpolation between the per-frame keys (motion blur samples between frames)
 for ob in list(bpy.data.objects) + [cam.data]:

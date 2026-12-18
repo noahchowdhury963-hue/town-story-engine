@@ -706,6 +706,20 @@ class Scene:
                         kv = kprev + (kk - kprev) * u
                     code = {"off": 0, "glow": 1, "black": 2}.get(mode, 0)
                     fr["actors"][a.name]["orb"] = [code, round(kv, 4), round(min(since, 99.0), 3)]
+                if getattr(a, "fire_keys", None):                     # fire in the hand / Inferno (plan_story fire)
+                    mode, kv, since, kprev = "off", 0.0, 99.0, 0.0
+                    for (t0, md, kk, dur) in sorted(a.fire_keys, key=lambda q: q[0]):
+                        if t < t0:
+                            break
+                        if md != mode:
+                            since = t - t0
+                        kprev = kv if md == mode else kk
+                        mode = md
+                        u = 1.0 if dur <= 0 else min(1.0, (t - t0) / dur)
+                        u = u * u * (3 - 2 * u)
+                        kv = kprev + (kk - kprev) * u
+                    code = {"off": 0, "orange": 1, "blue": 2, "inferno": 3, "inferno_blue": 4}.get(mode, 0)
+                    fr["actors"][a.name]["fire"] = [code, round(kv, 4), round(min(since, 99.0), 3)]
                 if getattr(a, "hat_keys", None):                      # wearing the hat (plan_story hat)
                     on = 0
                     for (t0, v) in sorted(a.hat_keys):

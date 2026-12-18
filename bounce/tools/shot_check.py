@@ -90,6 +90,8 @@ def _prop_boxes(S, t):
                 sx, sy = sy, sx
             if sz < 0.3:                       # flat things on the floor (mud, paper) never block
                 continue
+            if str(p.get("prop", "")).startswith(("fire_ring", "fireball")):   # hollow ring / a flying spark
+                continue
             out.append(((p.get("name") or "prop") + "@(%.0f,%.0f)" % (x, y), [x - sx / 2, y - sy / 2, z], [x + sx / 2, y + sy / 2, z + sz]))
     return out
 

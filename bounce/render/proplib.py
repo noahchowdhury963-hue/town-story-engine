@@ -749,12 +749,440 @@ def sky_lights(k):
         k.sphere(rng.uniform(0.22, 0.5), (x, y, z), rng.choice(cols), emit=rng.uniform(5, 9))
 
 
+
+# ------------------------------------------------------------------ fire kit (Starfire, 2026-12-18)
+# Living flames are camera-facing planes with a moving flame shader. Every flame's time node is listed in FIRE_TIME
+# (blender_render sets it each frame) and every flame plane in BILLBOARDS (blender_render points it at the camera).
+FIRE_TIME = []
+BILLBOARDS = []
+_FLAME_MATS = {}
+PALETTES = {
+    "orange": [(0.0, "#000000"), (0.1, "#5c0801"), (0.3, "#c8300a"), (0.55, "#ff6a10"), (0.78, "#ffa526"), (0.93, "#ffd46a"), (1.0, "#fff1c4")],
+    "blue": [(0.0, "#000000"), (0.1, "#050c45"), (0.3, "#1230e0"), (0.55, "#2a74ff"), (0.78, "#55b8ff"), (0.93, "#a8eaff"), (1.0, "#effcff")],
+}
+
+
+TOON_PALETTES = {
+    "orange": [(0.0, "#d42a0a"), (0.32, "#ff6a12"), (0.58, "#ffab1f"), (0.82, "#ffe36b")],
+    "blue": [(0.0, "#1638d8"), (0.32, "#2f7dff"), (0.58, "#6cc6ff"), (0.82, "#d8f6ff")],
+}
+
+
+def _fm(N, L, op, a, b=None, clamp=False):
+    n = N.new("ShaderNodeMath")
+    n.operation = op
+    n.use_clamp = clamp
+    for i, v in enumerate((a, b)):
+        if v is None:
+            continue
+        if isinstance(v, (int, float)):
+            n.inputs[i].default_value = v
+        else:
+            L.new(v, n.inputs[i])
+    return n.outputs[0]
+
+
+LOWPOLY_FIRE = True
+FLICKERS = []          # (object, base_scale, phase): wobbled every frame by blender_render's _fire_time
+LOWPOLY_COLS = {
+    "orange": ("#f25a1c", "#ff9d24", "#ffe14d"),
+    "blue": ("#2f63ff", "#58a8ff", "#bdf0ff"),
+}
+_LP_MATS = {}
+
+
+def lowpoly_mat(hexcol):
+    """Flat-coloured glowing facets: each flat side gets its own shade, so the low-poly shape reads."""
+    if hexcol in _LP_MATS:
+        return _LP_MATS[hexcol]
+    m = bpy.data.materials.new("lpfire_" + hexcol)
+    m.use_nodes = True
+    m["no_haze"] = True
+    N, L = m.node_tree.nodes, m.node_tree.links
+    N.clear()
+    lw = N.new("ShaderNodeLayerWeight")
+    lw.inputs["Blend"].default_value = 0.55
+    shade = _fm(N, L, "SUBTRACT", 1.0, _fm(N, L, "MULTIPLY", lw.outputs["Facing"], 0.42))
+    rgb = N.new("ShaderNodeRGB")
+    rgb.outputs[0].default_value = S.hexcol(hexcol)
+    mul = N.new("ShaderNodeVectorMath")
+    mul.operation = "SCALE"
+    L.new(rgb.outputs[0], mul.inputs[0])
+    L.new(shade, mul.inputs["Scale"])
+    em = N.new("ShaderNodeEmission")
+    L.new(mul.outputs[0], em.inputs["Color"])
+    em.inputs["Strength"].default_value = 1.25
+    out = N.new("ShaderNodeOutputMaterial")
+    L.new(em.outputs[0], out.inputs["Surface"])
+    _LP_MATS[hexcol] = m
+    return m
+
+
+def _lp_tongue(bm, rng, cx, cy, rad, hgt, slot, sides=5):
+    """One chunky low-poly flame tongue (a faceted teardrop) added to bm, base at (cx, cy, 0)."""
+    prof = ((0.0, 0.62), (0.24, 1.0), (0.52, 0.68), (0.78, 0.3))
+    lean = (rng.uniform(-0.25, 0.25) * rad, rng.uniform(-0.25, 0.25) * rad)
+    rot0 = rng.uniform(0, 6.28)
+    rings = []
+    for j, (t, rf) in enumerate(prof):
+        ring = []
+        for i in range(sides):
+            a = rot0 + 2 * math.pi * i / sides + j * 0.45
+            r = rad * rf * rng.uniform(0.85, 1.12)
+            ring.append(bm.verts.new((cx + math.cos(a) * r + lean[0] * t, cy + math.sin(a) * r + lean[1] * t,
+                                      hgt * t)))
+        rings.append(ring)
+    tip = bm.verts.new((cx + lean[0] * 1.4, cy + lean[1] * 1.4, hgt))
+    bot = bm.verts.new((cx, cy, 0.0))
+    fs = [bm.faces.new([bot, rings[0][(i + 1) % sides], rings[0][i]]) for i in range(sides)]
+    for j in range(len(rings) - 1):
+        a, b = rings[j], rings[j + 1]
+        for i in range(sides):
+            fs.append(bm.faces.new([a[i], a[(i + 1) % sides], b[(i + 1) % sides], b[i]]))
+    top = rings[-1]
+    fs += [bm.faces.new([top[i], top[(i + 1) % sides], tip]) for i in range(sides)]
+    for f in fs:
+        f.material_index = slot
+        f.smooth = False
+
+
+def lowpoly_flame(name, color, seed, parent, loc, w, h):
+    """A chunky low-poly 3D flame w wide and h tall, base at loc: a big outer tongue, orange ones round it, yellow
+    ones low in front of the base (visible from any side). Flickers and slowly turns (FLICKERS)."""
+    rng = random.Random(int(seed * 100) + len(FLICKERS) * 7)
+    me = bpy.data.meshes.new(name)
+    bm = bmesh.new()
+    _lp_tongue(bm, rng, 0, 0, 0.62, 1.0, 0)
+    for i in range(3):
+        a = rng.uniform(0, 6.28) / 3 + 2.09 * i
+        _lp_tongue(bm, rng, math.cos(a) * 0.42, math.sin(a) * 0.42, 0.4, rng.uniform(0.55, 0.72), 1)
+    for i in range(4):
+        a = rng.uniform(0, 1.5) + 1.57 * i
+        _lp_tongue(bm, rng, math.cos(a) * 0.62, math.sin(a) * 0.62, 0.26, rng.uniform(0.3, 0.42), 2, sides=4)
+    bm.to_mesh(me)
+    bm.free()
+    for c in LOWPOLY_COLS[color]:
+        me.materials.append(lowpoly_mat(c))
+    ob = bpy.data.objects.new(name, me)
+    bpy.context.scene.collection.objects.link(ob)
+    ob.parent = parent
+    ob.location = loc
+    base = (w * 0.45, w * 0.45, h * 0.9)
+    ob.scale = base
+    ob.visible_shadow = False
+    FLICKERS.append((ob, base, rng.uniform(0, 6.28)))
+    return ob
+
+
+def flame_material(color="orange", seed=0.0, gain=3.6):
+    if LOWPOLY_FIRE:
+        return ("lowpoly", color, seed)
+    return flame_material_soft(color, seed, gain)
+
+
+def flame_material_soft(color="orange", seed=0.0, gain=3.6):
+    """Flame on a 2x2 plane (local y = up): a flickering teardrop of fire, hot white core to dark red edge."""
+    key = (color, round(seed, 2), gain)
+    if key in _FLAME_MATS:
+        return _FLAME_MATS[key]
+    m = bpy.data.materials.new("flame_%s_%d" % (color, len(_FLAME_MATS)))
+    m.use_nodes = True
+    try:
+        m.surface_render_method = "BLENDED"
+    except Exception:
+        pass
+    m["no_haze"] = True
+    N, L = m.node_tree.nodes, m.node_tree.links
+    N.clear()
+    T = N.new("ShaderNodeValue")
+    FIRE_TIME.append(T)
+    tc = N.new("ShaderNodeTexCoord")
+    sep = N.new("ShaderNodeSeparateXYZ")
+    L.new(tc.outputs["Object"], sep.inputs[0])
+    x, y = sep.outputs[0], sep.outputs[1]
+    h = _fm(N, L, "MULTIPLY", _fm(N, L, "ADD", y, 1.0), 0.5)                          # 0 bottom .. 1 top
+    comb = N.new("ShaderNodeCombineXYZ")
+    L.new(_fm(N, L, "MULTIPLY", x, 1.7), comb.inputs[0])
+    L.new(_fm(N, L, "SUBTRACT", _fm(N, L, "MULTIPLY", y, 1.3), _fm(N, L, "MULTIPLY", T.outputs[0], 2.4)), comb.inputs[1])
+    noi = N.new("ShaderNodeTexNoise")
+    noi.noise_dimensions = "4D"
+    noi.inputs["Scale"].default_value = 2.1
+    noi.inputs["Detail"].default_value = 0.6
+    L.new(comb.outputs[0], noi.inputs["Vector"])
+    L.new(_fm(N, L, "ADD", _fm(N, L, "MULTIPLY", T.outputs[0], 0.7), seed), noi.inputs["W"])
+    nz = noi.outputs["Fac"]
+    wob = _fm(N, L, "MULTIPLY", _fm(N, L, "SUBTRACT", nz, 0.5), _fm(N, L, "MULTIPLY", h, 0.9))
+    xd = _fm(N, L, "ADD", x, wob)
+    width = _fm(N, L, "ADD", _fm(N, L, "MULTIPLY", _fm(N, L, "POWER", _fm(N, L, "SUBTRACT", 1.0, h, clamp=True), 0.9), 0.62), 0.02)
+    mx = _fm(N, L, "POWER", _fm(N, L, "SUBTRACT", 1.0, _fm(N, L, "DIVIDE", _fm(N, L, "ABSOLUTE", xd), width), clamp=True), 1.2)
+    mb = _fm(N, L, "MINIMUM", _fm(N, L, "DIVIDE", h, 0.16), 1.0)
+    mt = _fm(N, L, "POWER", _fm(N, L, "SUBTRACT", 1.0, h, clamp=True), 0.55)
+    flick = _fm(N, L, "ADD", 0.45, _fm(N, L, "MULTIPLY", nz, 1.1))
+    shape = _fm(N, L, "MULTIPLY", _fm(N, L, "MULTIPLY", _fm(N, L, "MULTIPLY", mx, mb), mt), _fm(N, L, "MULTIPLY", flick, 1.7))
+    comb2 = N.new("ShaderNodeCombineXYZ")                                              # licking tongues: fast fine noise
+    L.new(_fm(N, L, "MULTIPLY", x, 3.2), comb2.inputs[0])
+    L.new(_fm(N, L, "SUBTRACT", _fm(N, L, "MULTIPLY", y, 2.2), _fm(N, L, "MULTIPLY", T.outputs[0], 4.2)), comb2.inputs[1])
+    noi2 = N.new("ShaderNodeTexNoise")
+    noi2.noise_dimensions = "4D"
+    noi2.inputs["Scale"].default_value = 1.8
+    noi2.inputs["Detail"].default_value = 0.4
+    noi2.inputs["Roughness"].default_value = 0.4
+    L.new(comb2.outputs[0], noi2.inputs["Vector"])
+    L.new(_fm(N, L, "ADD", _fm(N, L, "MULTIPLY", T.outputs[0], 1.3), seed + 50.0), noi2.inputs["W"])
+    cut = _fm(N, L, "MULTIPLY", _fm(N, L, "MULTIPLY", noi2.outputs["Fac"], _fm(N, L, "ADD", 0.25, _fm(N, L, "MULTIPLY", h, 1.25))), 1.35)
+    I = _fm(N, L, "SUBTRACT", _fm(N, L, "MULTIPLY", shape, 1.5), cut, clamp=True)
+    # cartoon look: flat colour bands with clean edges (no soft realistic gradient)
+    ramp = N.new("ShaderNodeValToRGB")
+    ramp.color_ramp.interpolation = "CONSTANT"
+    els = ramp.color_ramp.elements
+    pal = TOON_PALETTES[color]
+    els[0].position, els[0].color = pal[0][0], S.hexcol(pal[0][1])
+    els[1].position, els[1].color = pal[1][0], S.hexcol(pal[1][1])
+    for pos, col in pal[2:]:
+        e = els.new(pos)
+        e.color = S.hexcol(col)
+    L.new(I, ramp.inputs["Fac"])
+    em = N.new("ShaderNodeEmission")
+    L.new(ramp.outputs["Color"], em.inputs["Color"])
+    em.inputs["Strength"].default_value = 1.0 + gain * 0.25
+    tr = N.new("ShaderNodeBsdfTransparent")
+    mix = N.new("ShaderNodeMixShader")
+    L.new(_fm(N, L, "GREATER_THAN", I, 0.1), mix.inputs[0])
+    L.new(tr.outputs[0], mix.inputs[1])
+    L.new(em.outputs[0], mix.inputs[2])
+    out = N.new("ShaderNodeOutputMaterial")
+    L.new(mix.outputs[0], out.inputs["Surface"])
+    _FLAME_MATS[key] = m
+    return m
+
+
+def glow_material(color="orange", gain=1.0):
+    """Soft round light haze (camera-facing plane, additive) around a fire."""
+    key = ("glow", color, gain)
+    if key in _FLAME_MATS:
+        return _FLAME_MATS[key]
+    m = bpy.data.materials.new("fireglow_%s" % color)
+    m.use_nodes = True
+    try:
+        m.surface_render_method = "BLENDED"
+    except Exception:
+        pass
+    m["no_haze"] = True
+    N, L = m.node_tree.nodes, m.node_tree.links
+    N.clear()
+    tc = N.new("ShaderNodeTexCoord")
+    ln = N.new("ShaderNodeVectorMath")
+    ln.operation = "LENGTH"
+    L.new(tc.outputs["Object"], ln.inputs[0])
+    f = _fm(N, L, "POWER", _fm(N, L, "SUBTRACT", 1.0, ln.outputs["Value"], clamp=True), 2.2)
+    em = N.new("ShaderNodeEmission")
+    em.inputs["Color"].default_value = S.hexcol("#ff7a1c" if color == "orange" else "#3d8bff")
+    L.new(_fm(N, L, "MULTIPLY", f, gain), em.inputs["Strength"])
+    tr = N.new("ShaderNodeBsdfTransparent")
+    add = N.new("ShaderNodeAddShader")
+    L.new(tr.outputs[0], add.inputs[0])
+    L.new(em.outputs[0], add.inputs[1])
+    out = N.new("ShaderNodeOutputMaterial")
+    L.new(add.outputs[0], out.inputs["Surface"])
+    _FLAME_MATS[key] = m
+    return m
+
+
+def flame_plane(name, mat, parent, loc, w, h):
+    """One flame: a w x h camera-facing plane whose bottom sits at loc (or a low-poly 3D flame)."""
+    if isinstance(mat, tuple):
+        return lowpoly_flame(name, mat[1], mat[2], parent, loc, w, h)
+    me = bpy.data.meshes.new(name)
+    bm = bmesh.new()
+    for vx, vy in ((-1, -1), (1, -1), (1, 1), (-1, 1)):
+        bm.verts.new((vx, vy, 0))
+    bm.faces.new(bm.verts)
+    bm.to_mesh(me)
+    bm.free()
+    me.materials.append(mat)
+    ob = bpy.data.objects.new(name, me)
+    bpy.context.scene.collection.objects.link(ob)
+    ob.parent = parent
+    ob.location = (loc[0], loc[1], loc[2] + h / 2)
+    ob.scale = (w / 2, h / 2, 1)
+    ob.visible_shadow = False
+    try:
+        ob.visible_diffuse = ob.visible_glossy = False
+    except Exception:
+        pass
+    BILLBOARDS.append(ob)
+    return ob
+
+
+def fire_light(k, loc, color="orange", energy=900.0, radius=1.0):
+    ld = bpy.data.lights.new(k.name + "_light", "POINT")
+    ld.color = (1.0, 0.55, 0.2) if color == "orange" else (0.35, 0.6, 1.0)
+    ld.energy = energy
+    ld.shadow_soft_size = radius
+    lo = bpy.data.objects.new(k.name + "_light", ld)
+    bpy.context.scene.collection.objects.link(lo)
+    lo.parent = k.root
+    lo.location = loc
+    return lo
+
+
+def _flames(k, color, spots, seed=1):
+    """spots: [(x, y, z, w, h), ...] -> flames sharing a few materials (different seeds so they don't match)."""
+    rng = random.Random(seed)
+    for i, (x, y, z, w, h) in enumerate(spots):
+        flame_plane("%s_flame%d" % (k.name, i), flame_material(color, seed=rng.choice((0.0, 3.1, 7.7, 12.4))),
+                    k.root, (x, y, z), w, h)
+
+
+def _pit(k, color, big=False):
+    stone = ("#6b6f76", "#5a5e64", "#7c8087")
+    for i in range(18):                                   # ring of chunky stones
+        a = 2 * math.pi * i / 18
+        k.box((1.5, 1.1, 0.9), (math.cos(a) * 4.2, math.sin(a) * 4.2, 0.45), stone[i % 3],
+              rot=(0, 0, math.degrees(a) + 90), rough=0.9)
+    k.cyl(3.7, 0.25, (0, 0, 0.12), "#2a1a12", rough=1.0)                               # ash bed
+    rng = random.Random(4)
+    for i in range(14):                                   # glowing coals
+        a, r = rng.uniform(0, 6.28), rng.uniform(0.3, 3.0)
+        k.box((0.7, 0.6, 0.35), (math.cos(a) * r, math.sin(a) * r, 0.35), "#ff6a1a" if color == "orange" else "#4fa3ff",
+              rot=(0, 0, rng.uniform(0, 90)), emit=2.5)
+    sc = 2.4 if big else 1.4
+    spots = [(0, 0, 0.2, 4.4 * sc, 7.5 * sc), (-1.6, 0.6, 0.2, 3.0 * sc, 5.2 * sc), (1.7, -0.4, 0.2, 3.2 * sc, 5.6 * sc),
+             (0.6, 1.5, 0.2, 2.6 * sc, 4.4 * sc), (-0.8, -1.6, 0.2, 2.8 * sc, 4.8 * sc)]
+    _flames(k, color, spots, seed=3)
+    flame_plane(k.name + "_glow", glow_material(color, 0.9), k.root, (0, 0, -3 * sc), 14 * sc, 14 * sc)
+    fire_light(k, (0, 0, 4 * sc), color, energy=2500.0 * sc * sc, radius=2.0)
+
+
+def fire_pit(k):
+    """The fire pit in the middle of town: stone ring, coals, a big living fire (origin = ground centre)."""
+    _pit(k, "orange")
+
+
+def fire_pit_inferno(k):
+    """The pit erupting for an Inferno: twice as tall, blinding."""
+    _pit(k, "orange", big=True)
+
+
+def _ring(k, color, R=34.0):
+    n = int(R * 1.7)
+    spots = []
+    rng = random.Random(int(R))
+    for i in range(n):
+        a = 2 * math.pi * (i + rng.uniform(-0.3, 0.3)) / n
+        rr = R + rng.uniform(-0.8, 0.8)
+        spots.append((math.cos(a) * rr, math.sin(a) * rr, 0.0, rng.uniform(5.5, 7.5), rng.uniform(8.0, 12.5)))
+    _flames(k, color, spots, seed=11)
+    for i in range(max(6, int(R / 3))):
+        a = 2 * math.pi * i / max(6, int(R / 3))
+        flame_plane("%s_glow%d" % (k.name, i), glow_material(color, 0.7), k.root, (math.cos(a) * R, math.sin(a) * R, -6.0), 22, 22)
+    for i in range(8):
+        a = 2 * math.pi * i / 8
+        fire_light(k, (math.cos(a) * R, math.sin(a) * R, 4.0), color, energy=1800.0, radius=3.0)
+
+
+def fire_ring(k):
+    """A wall of fire around the whole town (radius 34 studs, centre = town centre)."""
+    _ring(k, "orange")
+
+
+def fire_ring_near(k):
+    """The ring closing in: radius 20."""
+    _ring(k, "orange", 20.0)
+
+
+def fire_ring_close(k):
+    """The ring ten steps away: radius 12."""
+    _ring(k, "orange", 12.0)
+
+
+def fire_ring_blue(k):
+    """The ring turning blue at the end (radius 12)."""
+    _ring(k, "blue", 12.0)
+
+
+def hall_fire(k):
+    """Flames and dark smoke pouring off a building front (origin = ground at the door; spreads 10 wide)."""
+    spots = [(-4, 0, 0, 5, 9), (0, 0, 0, 6, 11), (4, 0, 0, 5, 9), (-2, -1, 7, 5, 8), (2.5, -1, 8, 5, 9), (0, -1.5, 13, 6, 9)]
+    _flames(k, "orange", spots, seed=21)
+    for i, (x, z, r) in enumerate(((-3, 22, 2.0), (1, 25, 2.4), (3.5, 21, 1.8), (-1, 29, 2.7), (2, 33, 2.3))):
+        k.sphere(r, (x, -2, z), ("#6e6a68", "#7d7977", "#615d5b")[i % 3], rough=1.0)
+    fire_light(k, (0, 2, 6), "orange", energy=6000.0, radius=4.0)
+
+
+def handprint(k):
+    """A black burned handprint on a door (flat on the local x-z plane, facing -y; origin = palm centre)."""
+    c = "#0b0908"
+    k.box((0.95, 0.06, 1.0), (0, 0, 0), c, bevel=0.02)
+    for i, (dx, l) in enumerate(((-0.36, 0.62), (-0.12, 0.78), (0.12, 0.82), (0.36, 0.66))):
+        k.box((0.2, 0.06, l), (dx, 0, 0.5 + l / 2 - 0.05), c, bevel=0.02)
+    k.box((0.22, 0.06, 0.62), (-0.62, 0, -0.05), c, rot=(0, -40, 0), bevel=0.02)
+    k.box((1.25, 0.03, 1.5), (0, 0.02, 0.35), "#3a1406", rough=1.0, emit=0.0, bevel=0.0)   # scorch halo
+    for dx, dz in ((-0.5, -0.55), (0.45, -0.5), (0.0, 1.15)):
+        k.box((0.12, 0.05, 0.12), (dx, -0.02, dz), "#ff6a1a", emit=4.0, bevel=0.0)       # still-glowing embers
+
+
+def broom(k):
+    """A street broom (held)."""
+    k.cyl(0.07, 4.2, (0, 0, 0), "#9a6b3c", rough=0.8)
+    k.box((1.1, 0.35, 0.35), (0, 0, -2.15), "#6b4a2b", rough=0.8)
+    k.box((1.2, 0.4, 0.75), (0, 0, -2.65), "#d9b45a", rough=1.0)
+
+
+def badge_grey(k):
+    """The grey Dud badge (held up / pinned)."""
+    k.cyl(0.42, 0.08, (0, 0, 0), "#8e9196", rot=(90, 0, 0), rough=0.4)
+    k.cyl(0.3, 0.1, (0, -0.01, 0), "#6b6e73", rot=(90, 0, 0), rough=0.5)
+
+
+def candle_holder(k):
+    """A brass candle holder with a candle (stands on a surface; origin = its base)."""
+    k.cyl(0.55, 0.12, (0, 0, 0.06), "#c08a2e", rough=0.3)
+    k.cyl(0.12, 1.1, (0, 0, 0.65), "#c08a2e", rough=0.3)
+    k.cyl(0.4, 0.12, (0, 0, 1.2), "#c08a2e", rough=0.3, r2=0.3)
+    k.cyl(0.18, 0.9, (0, 0, 1.7), "#f5efe0", rough=0.7)
+
+
+def candle_holder_melted(k):
+    """The same holder melted into a glowing puddle."""
+    k.sphere(0.9, (0, 0, 0.05), "#d69a3a", scale=(1.4, 1.0, 0.18), rough=0.2, emit=0.8)
+    k.sphere(0.3, (0.2, 0.1, 0.25), "#c08a2e", scale=(1, 1, 0.8), rough=0.3)
+    k.box((0.25, 0.3, 0.12), (-0.5, 0.2, 0.15), "#f5efe0", rot=(0, 0, 30), rough=0.7)
+
+
+def ash_pile(k):
+    """Grey ash heaps for sweeping."""
+    rng = random.Random(9)
+    for i in range(7):
+        k.sphere(rng.uniform(0.5, 1.0), (rng.uniform(-2, 2), rng.uniform(-1.2, 1.2), 0), rng.choice(("#5b5856", "#6d6a67", "#4a4644")),
+                 scale=(1.3, 1.0, 0.35), rough=1.0)
+
+
+def fireball(k):
+    """A thrown ball of fire (orange)."""
+    k.sphere(0.45, (0, 0, 0), "#ffcf6b", emit=12.0)
+    _flames(k, "orange", [(0, 0, -1.0, 2.2, 3.0)], seed=31)
+    fire_light(k, (0, 0, 0), "orange", energy=500.0, radius=0.5)
+
+
+def fireball_blue(k):
+    """Noob's tiny blue flame, thrown."""
+    k.sphere(0.25, (0, 0, 0), "#dff6ff", emit=14.0)
+    _flames(k, "blue", [(0, 0, -0.6, 1.2, 1.8)], seed=37)
+    fire_light(k, (0, 0, 0), "blue", energy=250.0, radius=0.4)
+
+
+def grow_flame(k):
+    """A single big standing flame (for small fires anywhere)."""
+    _flames(k, "orange", [(0, 0, 0, 3.0, 5.0)], seed=41)
+    fire_light(k, (0, 0, 2.5), "orange", energy=600.0, radius=1.0)
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack plate tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon clock_face clock_hand birdseed gold_key watch backpack car duck_night_light noob_hat top_hat promise_poster sky_lights").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon clock_face clock_hand birdseed gold_key watch backpack car duck_night_light noob_hat top_hat promise_poster sky_lights fire_pit fire_pit_inferno fire_ring fire_ring_near fire_ring_close fire_ring_blue hall_fire handprint broom badge_grey candle_holder candle_holder_melted ash_pile fireball fireball_blue grow_flame").split()}
 
 
 def build(name, parent=None):

@@ -1,0 +1,52 @@
+{
+ "cast": {
+  "noob": "noob",
+  "pip": "remy"
+ },
+ "beats": [
+  {
+   "text": "Everyone in town came out to watch the big day",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     -2.4,
+     2,
+     -10
+    ],
+    "pip": [
+     2.4,
+     2,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "noob",
+      "pip"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  }
+ ]
+}

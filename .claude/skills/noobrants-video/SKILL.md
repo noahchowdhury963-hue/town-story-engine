@@ -31,6 +31,7 @@ These need no action, but check they are still true:
 | the user's **Altiwyre face pack** | `plan_defaults.face_set = "altiwyre"` (`assets/generated/faces_altiwyre/`) |
 | Noob's resting face = pack **joy**, mayor = **smug** | `plan_defaults.face_rest` |
 | **never `rest1`** (the classic Roblox smile: big black dot eyes, wide black smile; the user circled it) | blocked in `bounce/core/anim.py` (auto resting faces pick rest2-rest7; rest1 -> joy) and in `blender_render.py` `face_image` |
+| **lively town** (user 2026-12-18: "More characters. More lively town") | `plan_defaults.life_min = [6, 4]` (walkers, chatting groups in every scene with lanes/spots) and `group_sizes = [2, 2, 3]` |
 
 `plan_defaults` in `settings.json` fills in any of these keys a plan leaves out (`bounce/tools/plan_story.py`,
 `Plan.__init__`). A plan can still override one on purpose.
@@ -51,12 +52,30 @@ until **0 problems**. Copy that file as a starting point; don't copy its story.
 - Mostly `close` and `medium` shots on faces, a new picture every 1-2 s, a few `wide` shots for crowds.
   Shot keys: `{"at": "w3", "on": "noob" or [..], "size": "close", "height": "chest"/"high"/"ground", "az": 15}`
   (`"on"`, not `"who"`; `"world_az": true` for a fixed world angle).
+- **Lively town (always):** never `"life": [0, 0]` outdoors. Starfire had it on 64 of 70 scenes and felt empty. The
+  default now puts chatting groups (2-3 people, talking faces, nods, shrugs) right behind the story characters and a
+  walkway of passers-by behind them, plus groups at the set's spots. Only a beat with `"quiet": true` (a bedroom at
+  night, a secret moment) keeps its own `life`. Indoors there are no lanes or spots, so add named background people
+  by hand. In the cine close framing the background only shows on **`wide` shots with `"height": "high"`**: use one
+  in most outdoor beats (an establishing view of the busy town), and medium/close shots for faces.
+- **More characters:** cast 8-12 named roles (friends, family, shopkeeper, kids, guards, rivals...), not 4-5, and use
+  different people for reactions across the video. The background pool (`crowd.EXTRAS`) has 27 bundled characters
+  plus the user's 26 imported ones (`pa01`-`pa26`; the user said "use the 26 old characters too", 2026-12-18), plus 20 look-alikes built from their screenshots (`nc01`-`nc20`, made with `SHOTS=<folder> python3 tools/screenshot_avatars.py`: clothes cut from the picture, borrowed recoloured hair; works without Roblox installed);
+  don't set a small `extras_pool` (Starfire's 7 made the same faces repeat).
 - Big reactions on the key words: `pose` (both_arms_up, point, cover, hands_on_face, hands_on_head, hold_forward,
   flex_r, wave, shrug, hips), `shock`, `face`, `hop`, `nod`, `look`, `turn`, `walk`, `run`.
 - Story effects built for Promise LIGHTS and reusable: `orb` over a head (`state` glow / black / burst, `k` =
   brightness; the beat key `"orbs"` starts someone with one), `hat` (bucket hat hides an orb; `"on": 0` takes it off),
   `acc_off` (a hat flies off). The glow orb has a hot core, a soft glow, turning rays and sparkles; the black orb is a
   dark ball with purple smoke, a rim and rising wisps.
+- **Fire kit** (built for "Starfire", approved 2026-12-18): the user wants fire **low-poly and chunky** (flat-sided
+  3D flame pieces in red-orange / orange / yellow, or blue), not realistic and not square blocks
+  (`proplib.LOWPOLY_FIRE = True`). Verb `fire` (`state` orange / blue / inferno / inferno_blue / off, `k` = size);
+  beat key `"fires": {"rex": "inferno"}`. Props: fire_pit, fire_pit_inferno, fire_ring (R34), fire_ring_near (R20),
+  fire_ring_close (R12), fire_ring_blue, hall_fire, handprint, broom, badge_grey, candle_holder(_melted), ash_pile,
+  fireball(_blue), grow_flame. Example plan: `bounce/clips/starfire/make_plan.py`.
+  Watch-outs: a ring of fire between the camera and a person fills the shot with orange (keep the ring out of
+  close-ups, or the camera inside it); after `grow`, use `wide` shots on the giant or the head is cut off.
 - Don't start a person sitting or lying at t=0 in the smooth style if the camera is on them (it is shifted to t=-2,
   but benches can still break: stand them instead).
 - Night scenes keep their own exposure (the cine grade skips looks named night).

@@ -9,6 +9,7 @@ Times are scene-local seconds. Extras are named x0, x1 ... (never collide with s
 along the lane so some are in frame on the first frame, walk at their own pace, and keep walking past the end of
 the segment (lanes are long). Main actors stay inside info["stage"]; lanes sit outside the acting line.
 """
+import math
 import random
 
 import setinfo
@@ -16,7 +17,11 @@ import walk as W
 import act as A
 import sit as SI
 
-EXTRAS = ["ben", "zoe", "theo", "nora", "kai", "lily", "milo", "ivy", "dex", "teacher", "principal", "mayor", "jax"]
+EXTRAS = ["ben", "zoe", "theo", "nora", "kai", "lily", "milo", "ivy", "dex", "teacher", "principal", "jax", "tess",
+          "skye", "rosa", "remy", "mom", "dad", "dad_rain", "lunchlady", "doctor", "pizza_guy", "gary", "fogg", "red",
+          "mia", "grandma"]           # everyone bundled except Noob, the mayor and the Christmas cast
+EXTRAS += ["pa%02d" % k for k in range(1, 27)]   # the user's own 26 imported characters (user 2026-12-18: "use them")
+EXTRAS += ["nc%02d" % k for k in range(1, 21)]  # look-alikes built from the user's screenshots (tools/screenshot_avatars.py)
 _count = {}
 
 
@@ -56,6 +61,8 @@ def walkers(S, t0, t1, n=6, seed=1, lanes=None, avatars=None, gait="walk", avoid
             break
         if front and (x1 - x0) * sx < 0:       # front-lane extras always walk AWAY from the action
             x0, y0, x1, y1 = x1, y1, x0, y0
+        ln = max(1e-6, ((x1 - x0) ** 2 + (y1 - y0) ** 2) ** 0.5)   # keep right: two ways on a lane never meet
+        sx, sy = sx + (y1 - y0) / ln * 1.6, sy - (x1 - x0) / ln * 1.6
         yaw = W._heading(sx, sy, x1, y1) if hasattr(W, "_heading") else 0.0
         a = S.actor(_name(S), avatar=_pick(rng, avatars, avoid), x=sx, y=sy, yaw=yaw)
         # walk far enough to stay moving through the whole segment
@@ -71,27 +78,53 @@ def walkers(S, t0, t1, n=6, seed=1, lanes=None, avatars=None, gait="walk", avoid
     return out
 
 
-def groups(S, t0, t1, n=3, seed=2, spots=None, avatars=None, avoid=("red", "mia")):
-    """Idle extras standing at spots, breathing, looking around, now and then a gesture."""
+def groups(S, t0, t1, n=3, seed=2, spots=None, avatars=None, avoid=("red", "mia"), keep_xy=(), sizes=(1,),
+           near=()):
+    """Idle extras at spots: n little groups (sizes: how many people per group, e.g. (2, 2, 3)) standing round
+    each spot facing each other, chatting: talk faces, looks, nods, a shrug or a laugh. keep_xy: story actors'
+    (x, y) -- a group never stands within 5 studs of them."""
     info = setinfo.get(S.set)
     spots = list(spots or info["spots"])
     rng = random.Random(seed)
     rng.shuffle(spots)
+    spots = list(near) + spots               # near: spots right behind the story (seen in close shots) go first
     out = []
-    for i, (x, y, yaw) in enumerate(spots[:n]):
-        a = S.actor(_name(S), avatar=_pick(rng, avatars, avoid), x=x, y=y, yaw=yaw)
-        SI.hold(a, t0, t1, kind="alive")
-        tt = t0 + rng.uniform(0.2, 0.8)
-        while tt < t1 - 0.6:
-            r = rng.random()
-            if r < 0.35:
-                A.look(a, tt, turn=rng.uniform(-40, 40), nod=rng.uniform(-6, 8))
-            elif r < 0.55:
-                A.nod(a, tt)
-            elif r < 0.7:
-                A.pose(a, tt, rng.choice(("shrug", "hips", "arms_crossed")))
-            tt += rng.uniform(0.9, 1.8)
-        a.face(t0, rng.choice(("happy", "neutral", "joy", "smug")))
-        a.extra = True
-        out.append(a)
+    used = 0
+    for (x, y, yaw) in spots:
+        if used >= n:
+            break
+        if any((x - kx) ** 2 + (y - ky) ** 2 < 36.0 for kx, ky in keep_xy):
+            continue
+        used += 1
+        k = rng.choice(sizes)
+        base = math.radians(yaw)
+        for j in range(k):
+            if k == 1:
+                px, py, pyaw = x, y, yaw
+            else:                                     # stand round the spot, turned in, but open to the camera
+                ang = base + math.pi + (j - (k - 1) / 2.0) * (2.9 / max(1, k - 1))
+                rr = 2.4 if k == 2 else 3.4
+                px, py = x - math.sin(ang) * rr, y + math.cos(ang) * rr
+                pyaw = math.degrees(math.atan2(-(x - px), (y - py))) * 0.55 + yaw * 0.45
+            a = S.actor(_name(S), avatar=_pick(rng, avatars, avoid), x=px, y=py, yaw=pyaw)
+            SI.hold(a, t0, t1, kind="alive")
+            tt = t0 + rng.uniform(0.1, 0.7)
+            talker = k > 1 and j == 0
+            while tt < t1 - 0.6:
+                r = rng.random()
+                if talker and r < 0.3:
+                    a.face(tt, "talk")
+                    A.pose(a, tt, rng.choice(("shrug", "hips", "arms_crossed")))
+                elif r < 0.4:
+                    A.look(a, tt, turn=rng.uniform(-35, 35), nod=rng.uniform(-6, 8))
+                elif r < 0.6:
+                    A.nod(a, tt)
+                elif r < 0.72:
+                    A.pose(a, tt, rng.choice(("shrug", "hips", "arms_crossed")))
+                elif r < 0.8 and k > 1:
+                    a.face(tt, "joy")
+                tt += rng.uniform(0.7, 1.5)
+            a.face(t0, rng.choice(("happy", "neutral", "joy", "talk" if talker else "happy")))
+            a.extra = True
+            out.append(a)
     return out

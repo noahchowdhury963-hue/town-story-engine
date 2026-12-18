@@ -1,0 +1,6722 @@
+{
+ "cast": {
+  "noob": "noob",
+  "pip": "remy",
+  "rex": "jax",
+  "grandma": "grandma",
+  "mayor": "mayor",
+  "e1": "lily",
+  "e2": "kai",
+  "e3": "dex",
+  "c1": "ben",
+  "c2": "nora",
+  "c3": "theo",
+  "c4": "ivy",
+  "c5": "tess",
+  "c6": "skye",
+  "c7": "rosa",
+  "c8": "mom",
+  "c9": "dad",
+  "c10": "lunchlady",
+  "c11": "fogg",
+  "c12": "gary"
+ },
+ "extras_pool": [
+  "red",
+  "doctor",
+  "pizza_guy",
+  "dad_rain",
+  "mia",
+  "zoe",
+  "milo"
+ ],
+ "beats": [
+  {
+   "text": "In this town, on your twelfth birthday, you step into a pit of fire.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -9.5,
+     -4.0,
+     -40
+    ],
+    "c2": [
+     9.5,
+     -4.5,
+     40
+    ],
+    "c3": [
+     -7.0,
+     -11.5,
+     -20
+    ],
+    "c4": [
+     7.0,
+     -12.0,
+     20
+    ],
+    "c5": [
+     -2.8,
+     -14.0,
+     -5
+    ],
+    "c6": [
+     3.0,
+     -14.5,
+     5
+    ],
+    "c7": [
+     -12.5,
+     -9.0,
+     -45
+    ],
+    "c8": [
+     12.5,
+     -9.5,
+     45
+    ],
+    "e2": [
+     0,
+     -1.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "e2",
+     "do": "hop",
+     "at": "w0"
+    },
+    {
+     "who": "e2",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "shock"
+    },
+    {
+     "who": "e2",
+     "do": "fire",
+     "state": "orange",
+     "k": 1.2,
+     "at": "w11"
+    },
+    {
+     "who": "e2",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w13",
+     "face": "joy"
+    },
+    {
+     "who": "e2",
+     "do": "hop",
+     "at": "w13"
+    },
+    {
+     "who": "c1",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "c2",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "c4",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "joy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "fire_pit",
+     "pos": [
+      0.0,
+      -6.0,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "pit fire"
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      0,
+      -6,
+      1.0
+     ],
+     "yaw": 0,
+     "name": "burst",
+     "hide": "w0+0.9",
+     "path": [
+      [
+       "w0",
+       0,
+       -6,
+       0,
+       1.0,
+       0,
+       1.0
+      ],
+      [
+       "w0+0.9",
+       0,
+       -6,
+       0,
+       16.0,
+       0,
+       2.2
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w0",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "e2",
+      "prop:pit fire"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "punch": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "e2",
+      "c1",
+      "c2",
+      "prop:pit fire"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w11",
+     "on": "e2",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And the fire you walk out with decides your whole life.",
+   "set": "town_square",
+   "place": {
+    "e2": [
+     0,
+     -2.5,
+     0
+    ],
+    "c1": [
+     -5,
+     -3,
+     -30
+    ],
+    "c2": [
+     5,
+     -3.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "e2",
+     "do": "walk",
+     "to": [
+      0,
+      2.5
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "e2",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w5",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "c1",
+     "do": "pose",
+     "pose": "point",
+     "at": "w7",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    }
+   ],
+   "fires": {
+    "e2": [
+     "orange",
+     1.2
+    ]
+   },
+   "props": [
+    {
+     "prop": "fire_pit",
+     "pos": [
+      0.0,
+      -6.0,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "pit fire"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "e2",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w7",
+     "on": "e2",
+     "size": "close",
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Embers can light a candle.",
+   "set": "town_square",
+   "place": {
+    "e1": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "e1",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "happy",
+     "keep": true
+    },
+    {
+     "who": "e1",
+     "do": "fire",
+     "state": "orange",
+     "k": 0.5,
+     "at": "w0"
+    }
+   ],
+   "props": [
+    {
+     "prop": "candle_holder",
+     "pos": [
+      1.1,
+      4.2,
+      0.0
+     ],
+     "yaw": 0,
+     "scale": 1.4,
+     "name": "candle"
+    },
+    {
+     "prop": "grow_flame",
+     "pos": [
+      1.1,
+      4.2,
+      2.95
+     ],
+     "yaw": 0,
+     "scale": 0.2,
+     "name": "candle light",
+     "show": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "e1",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w2",
+     "on": "prop:candle",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Flames can cook.",
+   "set": "town_square",
+   "place": {
+    "e2": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "e2",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "e2",
+     "do": "fire",
+     "state": "orange",
+     "k": 1.0,
+     "at": "w0"
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      1.1,
+      4.2,
+      0
+     ],
+     "size": [
+      2.2,
+      2.0,
+      2.0
+     ],
+     "color": "#7a5236",
+     "name": "table"
+    },
+    {
+     "prop": "pizza_box_open",
+     "pos": [
+      1.1,
+      4.2,
+      2.0
+     ],
+     "yaw": 0,
+     "name": "cook pizza"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "e2",
+      "prop:cook pizza"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Blazes can melt metal.",
+   "set": "town_square",
+   "place": {
+    "e3": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "e3",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "grin"
+    },
+    {
+     "who": "e3",
+     "do": "fire",
+     "state": "orange",
+     "k": 2.0,
+     "at": "w0"
+    },
+    {
+     "who": "e3",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "evil",
+     "keep": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "candle_holder_melted",
+     "pos": [
+      1.6,
+      4.4,
+      0.0
+     ],
+     "yaw": 0,
+     "scale": 1.6,
+     "name": "metal"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "e3",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w2",
+     "on": [
+      "e3",
+      "prop:metal"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 25
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "And Inferno...",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -9.5,
+     -4.0,
+     -40
+    ],
+    "c2": [
+     9.5,
+     -4.5,
+     40
+    ],
+    "c3": [
+     -7.0,
+     -11.5,
+     -20
+    ],
+    "c4": [
+     7.0,
+     -12.0,
+     20
+    ],
+    "c5": [
+     -2.8,
+     -14.0,
+     -5
+    ],
+    "c6": [
+     3.0,
+     -14.5,
+     5
+    ],
+    "c7": [
+     -12.5,
+     -9.0,
+     -45
+    ],
+    "c8": [
+     12.5,
+     -9.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "c1",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "c5",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "c6",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "c7",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "c8",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    }
+   ],
+   "props": [
+    {
+     "prop": "fire_pit_inferno",
+     "pos": [
+      0.0,
+      -6.0,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "pit fire"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "prop:pit fire",
+      "c1",
+      "c2"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "nobody has been an Inferno in three hundred years.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -3,
+     2,
+     -20
+    ],
+    "c2": [
+     3,
+     2,
+     20
+    ],
+    "c3": [
+     -6,
+     -1,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "c1",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w0",
+     "face": "sad"
+    },
+    {
+     "who": "c2",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w4",
+     "face": "worried"
+    },
+    {
+     "who": "c3",
+     "do": "look",
+     "turn": 25,
+     "at": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "fire_pit",
+     "pos": [
+      0,
+      -5,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "pit fire"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "c1",
+      "c2"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "c2",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "My grandma says there's one more rank.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     1.8,
+     0,
+     20
+    ],
+    "noob": [
+     -2.2,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "grandma",
+      "noob"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "room"
+  },
+  {
+   "text": "A secret one.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "sus",
+     "at": "w0"
+    },
+    {
+     "who": "grandma",
+     "do": "look",
+     "turn": -25,
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "grandma",
+     "size": "xclose",
+     "height": "chest",
+     "az": -10,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "room"
+  },
+  {
+   "text": "Higher than Inferno.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "grandma",
+     "size": "medium",
+     "height": "ground",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "room"
+  },
+  {
+   "text": "She says she saw it once.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     1.8,
+     0,
+     20
+    ],
+    "noob": [
+     -2.2,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w3",
+     "face": "teary"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w3",
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "room"
+  },
+  {
+   "text": "But she won't tell anyone where.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     2.6,
+     0,
+     20
+    ],
+    "noob": [
+     -2.8,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "point",
+     "at": "w0",
+     "face": "worried",
+     "keep": true
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w3",
+     "face": "smug"
+    },
+    {
+     "who": "grandma",
+     "do": "turn",
+     "yaw": 120,
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "grandma",
+      "noob"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "room"
+  },
+  {
+   "text": "On my twelfth birthday, the whole town stood around the pit.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -9.5,
+     -4.0,
+     -40
+    ],
+    "c2": [
+     9.5,
+     -4.5,
+     40
+    ],
+    "c3": [
+     -7.0,
+     -11.5,
+     -20
+    ],
+    "c4": [
+     7.0,
+     -12.0,
+     20
+    ],
+    "c5": [
+     -2.8,
+     -14.0,
+     -5
+    ],
+    "c6": [
+     3.0,
+     -14.5,
+     5
+    ],
+    "c7": [
+     -12.5,
+     -9.0,
+     -45
+    ],
+    "c8": [
+     12.5,
+     -9.5,
+     45
+    ],
+    "noob": [
+     0,
+     3.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "c1",
+     "do": "face",
+     "face": "sus",
+     "at": "w6"
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "sus",
+     "at": "w6"
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "sus",
+     "at": "w6"
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "sus",
+     "at": "w6"
+    },
+    {
+     "who": "c5",
+     "do": "face",
+     "face": "sus",
+     "at": "w6"
+    },
+    {
+     "who": "c6",
+     "do": "face",
+     "face": "sus",
+     "at": "w6"
+    },
+    {
+     "who": "c7",
+     "do": "face",
+     "face": "sus",
+     "at": "w6"
+    },
+    {
+     "who": "c8",
+     "do": "face",
+     "face": "sus",
+     "at": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "fire_pit",
+     "pos": [
+      0.0,
+      -6.0,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "pit fire"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "prop:pit fire"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I stepped in, and walked out with a tiny flame in my hand.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -9.5,
+     -4.0,
+     -40
+    ],
+    "c2": [
+     9.5,
+     -4.5,
+     40
+    ],
+    "c3": [
+     -7.0,
+     -11.5,
+     -20
+    ],
+    "c4": [
+     7.0,
+     -12.0,
+     20
+    ],
+    "c5": [
+     -2.8,
+     -14.0,
+     -5
+    ],
+    "c6": [
+     3.0,
+     -14.5,
+     5
+    ],
+    "c7": [
+     -12.5,
+     -9.0,
+     -45
+    ],
+    "c8": [
+     12.5,
+     -9.5,
+     45
+    ],
+    "noob": [
+     0,
+     -1.6,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w4-0.3"
+    },
+    {
+     "who": "noob",
+     "do": "walk",
+     "to": [
+      0,
+      1.5
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "noob",
+     "do": "fire",
+     "state": "blue",
+     "k": 0.55,
+     "at": "w8",
+     "sfx": true
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w12",
+     "face": "shock",
+     "keep": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "fire_pit",
+     "pos": [
+      0.0,
+      -6.0,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "pit fire"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w0",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "prop:pit fire",
+      "c1",
+      "c2"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w8",
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Blue.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "shock",
+     "keep": true
+    }
+   ],
+   "fires": {
+    "noob": [
+     "blue",
+     0.55
+    ]
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "close",
+     "height": "high",
+     "az": -25,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"It's broken,\" they said.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -2.2,
+     2,
+     -20
+    ],
+    "c2": [
+     2.2,
+     2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "c1",
+     "do": "pose",
+     "pose": "point",
+     "at": "w0",
+     "face": "sus",
+     "keep": true
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "smug",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "c1",
+      "c2"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Fire isn't blue.\"",
+   "set": "town_square",
+   "place": {
+    "c3": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w0",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "c3",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then everybody laughed.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -9.5,
+     -4.0,
+     -40
+    ],
+    "c2": [
+     9.5,
+     -4.5,
+     40
+    ],
+    "c3": [
+     -7.0,
+     -11.5,
+     -20
+    ],
+    "c4": [
+     7.0,
+     -12.0,
+     20
+    ],
+    "c5": [
+     -2.8,
+     -14.0,
+     -5
+    ],
+    "c6": [
+     3.0,
+     -14.5,
+     5
+    ],
+    "c7": [
+     -12.5,
+     -9.0,
+     -45
+    ],
+    "c8": [
+     12.5,
+     -9.5,
+     45
+    ],
+    "noob": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "sad",
+     "at": "w0"
+    },
+    {
+     "who": "c1",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "grin",
+     "keep": true
+    },
+    {
+     "who": "c2",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w2",
+     "face": "grin",
+     "keep": true
+    },
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "grin",
+     "keep": true
+    },
+    {
+     "who": "c4",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w2",
+     "face": "grin",
+     "keep": true
+    },
+    {
+     "who": "c5",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "grin",
+     "keep": true
+    },
+    {
+     "who": "c6",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w2",
+     "face": "grin",
+     "keep": true
+    },
+    {
+     "who": "c7",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "grin",
+     "keep": true
+    },
+    {
+     "who": "c8",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w2",
+     "face": "grin",
+     "keep": true
+    }
+   ],
+   "fires": {
+    "noob": [
+     "blue",
+     0.55
+    ]
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "noob",
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The mayor gave me a grey badge and called me a Dud.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     2.4,
+     1.0,
+     10
+    ],
+    "noob": [
+     -2.4,
+     1.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "give",
+     "to": "noob",
+     "item": "badge_grey",
+     "at": "w2"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "sad",
+     "at": "w6"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "point",
+     "at": "w11",
+     "face": "smug",
+     "keep": true
+    }
+   ],
+   "fires": {
+    "noob": [
+     "blue",
+     0.55
+    ]
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 40
+    },
+    {
+     "at": "w8",
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": -40,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "They gave me a broom and sent me to sweep ashes.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     -3,
+     2,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "hold",
+     "item": "broom",
+     "at": 0.0
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "sad",
+     "at": "w0"
+    },
+    {
+     "who": "noob",
+     "do": "walk",
+     "to": [
+      1.5,
+      2
+     ],
+     "at": "w9"
+    }
+   ],
+   "props": [
+    {
+     "prop": "ash_pile",
+     "pos": [
+      3.2,
+      2.8,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "ashes"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": [
+      "noob",
+      "prop:ashes"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": -60,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "gave": "the mayor gave the badge a line earlier; here Noob is already holding the broom"
+   }
+  },
+  {
+   "text": "But my flame never went out.",
+   "set": "bedroom",
+   "place": {
+    "noob": [
+     0,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "neutral",
+     "keep": true
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    }
+   ],
+   "fires": {
+    "noob": [
+     "blue",
+     0.55
+    ]
+   },
+   "look": "hall_night",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And every candle holder I held it over...",
+   "set": "bedroom",
+   "place": {
+    "noob": [
+     0,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "neutral",
+     "keep": true
+    }
+   ],
+   "fires": {
+    "noob": [
+     "blue",
+     0.55
+    ]
+   },
+   "look": "hall_night",
+   "props": [
+    {
+     "prop": "candle_holder",
+     "pos": [
+      1.3,
+      1.2,
+      0.0
+     ],
+     "yaw": 0,
+     "scale": 1.5,
+     "name": "candle holder"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": -25
+    },
+    {
+     "at": "w3",
+     "on": "prop:candle holder",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "melted.",
+   "set": "bedroom",
+   "place": {
+    "noob": [
+     0,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "shock",
+     "keep": true
+    }
+   ],
+   "fires": {
+    "noob": [
+     "blue",
+     0.55
+    ]
+   },
+   "look": "hall_night",
+   "props": [
+    {
+     "prop": "candle_holder_melted",
+     "pos": [
+      1.3,
+      1.2,
+      0.0
+     ],
+     "yaw": 0,
+     "scale": 1.5,
+     "name": "candle melted"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w0",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "prop:candle melted",
+     "size": "close",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My best friend Pip got Flame.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -9.5,
+     -4.0,
+     -40
+    ],
+    "c2": [
+     9.5,
+     -4.5,
+     40
+    ],
+    "c3": [
+     -7.0,
+     -11.5,
+     -20
+    ],
+    "c4": [
+     7.0,
+     -12.0,
+     20
+    ],
+    "c5": [
+     -2.8,
+     -14.0,
+     -5
+    ],
+    "c6": [
+     3.0,
+     -14.5,
+     5
+    ],
+    "c7": [
+     -12.5,
+     -9.0,
+     -45
+    ],
+    "c8": [
+     12.5,
+     -9.5,
+     45
+    ],
+    "pip": [
+     0,
+     -1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "fire",
+     "state": "orange",
+     "k": 1.0,
+     "at": "w5"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "c1",
+     "do": "face",
+     "face": "happy",
+     "at": "w5"
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "happy",
+     "at": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "fire_pit",
+     "pos": [
+      0.0,
+      -6.0,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "pit fire"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "pip",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then it was Rex's turn.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -9.5,
+     -4.0,
+     -40
+    ],
+    "c2": [
+     9.5,
+     -4.5,
+     40
+    ],
+    "c3": [
+     -7.0,
+     -11.5,
+     -20
+    ],
+    "c4": [
+     7.0,
+     -12.0,
+     20
+    ],
+    "c5": [
+     -2.8,
+     -14.0,
+     -5
+    ],
+    "c6": [
+     3.0,
+     -14.5,
+     5
+    ],
+    "c7": [
+     -12.5,
+     -9.0,
+     -45
+    ],
+    "c8": [
+     12.5,
+     -9.5,
+     45
+    ],
+    "rex": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "hop",
+     "at": "w0"
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w0",
+     "face": "smug"
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w4",
+     "face": "evil"
+    }
+   ],
+   "props": [
+    {
+     "prop": "fire_pit",
+     "pos": [
+      0.0,
+      -6.0,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "pit fire"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "rex",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The pit lit up so bright, everyone had to cover their eyes.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -9.5,
+     -4.0,
+     -40
+    ],
+    "c2": [
+     9.5,
+     -4.5,
+     40
+    ],
+    "c3": [
+     -7.0,
+     -11.5,
+     -20
+    ],
+    "c4": [
+     7.0,
+     -12.0,
+     20
+    ],
+    "c5": [
+     -2.8,
+     -14.0,
+     -5
+    ],
+    "c6": [
+     3.0,
+     -14.5,
+     5
+    ],
+    "c7": [
+     -12.5,
+     -9.0,
+     -45
+    ],
+    "c8": [
+     12.5,
+     -9.5,
+     45
+    ],
+    "rex": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "fire",
+     "state": "inferno",
+     "k": 1.3,
+     "at": "w2"
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "evil"
+    },
+    {
+     "who": "c1",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w9",
+     "face": "shock"
+    },
+    {
+     "who": "c2",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w9",
+     "face": "shock"
+    },
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w9",
+     "face": "shock"
+    },
+    {
+     "who": "c4",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w9",
+     "face": "shock"
+    },
+    {
+     "who": "c5",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w9",
+     "face": "shock"
+    },
+    {
+     "who": "c6",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w9",
+     "face": "shock"
+    },
+    {
+     "who": "c7",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w9",
+     "face": "shock"
+    },
+    {
+     "who": "c8",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w9",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "fire_pit_inferno",
+     "pos": [
+      0.0,
+      -6.0,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "pit fire"
+    }
+   ],
+   "look": "gold",
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "rex",
+      "c1",
+      "c2"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "punch": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "c1",
+      "c2"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -30,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Inferno.",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "evil"
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno",
+     1.3
+    ]
+   },
+   "props": [
+    {
+     "prop": "fire_pit_inferno",
+     "pos": [
+      0.0,
+      -6.0,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "pit fire"
+    }
+   ],
+   "look": "gold",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Everyone cheered.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -9.5,
+     -4.0,
+     -40
+    ],
+    "c2": [
+     9.5,
+     -4.5,
+     40
+    ],
+    "c3": [
+     -7.0,
+     -11.5,
+     -20
+    ],
+    "c4": [
+     7.0,
+     -12.0,
+     20
+    ],
+    "c5": [
+     -2.8,
+     -14.0,
+     -5
+    ],
+    "c6": [
+     3.0,
+     -14.5,
+     5
+    ],
+    "c7": [
+     -12.5,
+     -9.0,
+     -45
+    ],
+    "c8": [
+     12.5,
+     -9.5,
+     45
+    ],
+    "rex": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "c1",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "c2",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "c4",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "c5",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "c6",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "c7",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "c8",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "c1",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "c2",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "c3",
+     "do": "hop",
+     "at": "w1"
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno",
+     1.3
+    ]
+   },
+   "props": [
+    {
+     "prop": "fire_pit_inferno",
+     "pos": [
+      0.0,
+      -6.0,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "pit fire"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "rex"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "That was the biggest mistake this town ever made.",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     0,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "face",
+     "face": "evil",
+     "at": "w0"
+    },
+    {
+     "who": "rex",
+     "do": "look",
+     "nod": 10,
+     "at": "w4"
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "close",
+     "height": "ground",
+     "az": -10
+    },
+    {
+     "at": "w6",
+     "on": "rex",
+     "size": "xclose",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The next morning, Rex burned down the town hall.",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     0,
+     -4,
+     0
+    ],
+    "c1": [
+     -8,
+     2,
+     -30
+    ],
+    "c2": [
+     8,
+     2.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "fire",
+     "state": "inferno",
+     "k": 1.2,
+     "at": "w4"
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w4",
+     "face": "evil"
+    },
+    {
+     "who": "c1",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w8",
+     "face": "terror"
+    },
+    {
+     "who": "c2",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w8",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "hall_fire",
+     "pos": [
+      0,
+      -19.5,
+      0.0
+     ],
+     "yaw": 0,
+     "show": "w4+0.2",
+     "scale": 1.3,
+     "name": "hall fire"
+    }
+   ],
+   "frames": [
+    {
+     "name": "tower hall",
+     "pos": [
+      0,
+      -25,
+      0
+     ],
+     "size": [
+      12,
+      10,
+      46
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w4",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "prop:hall fire",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "not_shown": {
+    "hall": "the town hall is the clock tower, burning"
+   },
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"I'm the mayor now,\" he said.",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     0,
+     -6,
+     0
+    ],
+    "mayor": [
+     -6,
+     -2,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w0",
+     "face": "smug"
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "evil",
+     "keep": true
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w2",
+     "face": "terror"
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "props": [
+    {
+     "prop": "hall_fire",
+     "pos": [
+      0,
+      -19.5,
+      0.0
+     ],
+     "yaw": 0,
+     "scale": 1.3,
+     "name": "hall fire"
+    }
+   ],
+   "frames": [
+    {
+     "name": "tower hall",
+     "pos": [
+      0,
+      -25,
+      0
+     ],
+     "size": [
+      12,
+      10,
+      46
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "rex",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And anyone who wouldn't bow got a black handprint burned on their door.",
+   "set": "driveway",
+   "place": {
+    "c9": [
+     -2.5,
+     -18,
+     20
+    ],
+    "rex": [
+     3.5,
+     -15,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "c9",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w4",
+     "face": "angry"
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "point",
+     "at": "w8",
+     "face": "evil",
+     "keep": true
+    },
+    {
+     "who": "rex",
+     "do": "fire",
+     "state": "orange",
+     "k": 1.2,
+     "at": "w0"
+    },
+    {
+     "who": "c9",
+     "do": "face",
+     "face": "terror",
+     "at": "w9"
+    }
+   ],
+   "props": [
+    {
+     "prop": "handprint",
+     "pos": [
+      1.0,
+      -25.3,
+      4.2
+     ],
+     "yaw": 180,
+     "scale": 2.2,
+     "name": "handprint door",
+     "show": "w8"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w8",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "c9",
+      "rex"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": [
+      "prop:handprint door",
+      "c9"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "door": "the handprint is on the house's garage door"
+   }
+  },
+  {
+   "text": "Even Pip's door got one.",
+   "set": "driveway",
+   "place": {
+    "pip": [
+     -1.5,
+     -17,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w0",
+     "face": "cry"
+    }
+   ],
+   "props": [
+    {
+     "prop": "handprint",
+     "pos": [
+      1.0,
+      -25.3,
+      4.2
+     ],
+     "yaw": 180,
+     "scale": 2.2,
+     "name": "handprint door"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "pip",
+      "prop:handprint door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "door": "the handprint is on the garage door"
+   }
+  },
+  {
+   "text": "So the town fought back.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -9.5,
+     -4.0,
+     -40
+    ],
+    "c2": [
+     9.5,
+     -4.5,
+     40
+    ],
+    "c3": [
+     -7.0,
+     -11.5,
+     -20
+    ],
+    "c4": [
+     7.0,
+     -12.0,
+     20
+    ],
+    "c5": [
+     -2.8,
+     -14.0,
+     -5
+    ],
+    "c6": [
+     3.0,
+     -14.5,
+     5
+    ],
+    "c7": [
+     -12.5,
+     -9.0,
+     -45
+    ],
+    "c8": [
+     12.5,
+     -9.5,
+     45
+    ],
+    "c9": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "c9",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "c1",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "c2",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "c4",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "c9",
+     "do": "fire",
+     "state": "orange",
+     "k": 0.9,
+     "at": "w2",
+     "sfx": true
+    },
+    {
+     "who": "c1",
+     "do": "fire",
+     "state": "orange",
+     "k": 0.9,
+     "at": "w2",
+     "sfx": false
+    },
+    {
+     "who": "c2",
+     "do": "fire",
+     "state": "orange",
+     "k": 0.9,
+     "at": "w2",
+     "sfx": false
+    },
+    {
+     "who": "c3",
+     "do": "fire",
+     "state": "orange",
+     "k": 0.9,
+     "at": "w2",
+     "sfx": false
+    },
+    {
+     "who": "c4",
+     "do": "fire",
+     "state": "orange",
+     "k": 0.9,
+     "at": "w2",
+     "sfx": false
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "c9",
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Fifty Flames threw fire at him at once.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -11,
+     -3,
+     -114
+    ],
+    "c2": [
+     -8,
+     1,
+     -138
+    ],
+    "c3": [
+     -3.5,
+     5.5,
+     -165
+    ],
+    "c4": [
+     3.5,
+     5.5,
+     165
+    ],
+    "c5": [
+     8,
+     1,
+     138
+    ],
+    "c6": [
+     11,
+     -3,
+     114
+    ],
+    "c7": [
+     -14.5,
+     1.5,
+     -123
+    ],
+    "c8": [
+     14.5,
+     1.5,
+     123
+    ],
+    "rex": [
+     0,
+     -8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "c1",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "c2",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "c4",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "c5",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "c6",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "c7",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "c8",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "rex",
+     "do": "face",
+     "face": "smug",
+     "at": "w5"
+    }
+   ],
+   "fires": {
+    "c1": [
+     "orange",
+     0.9
+    ],
+    "c2": [
+     "orange",
+     0.9
+    ],
+    "c3": [
+     "orange",
+     0.9
+    ],
+    "c4": [
+     "orange",
+     0.9
+    ],
+    "c5": [
+     "orange",
+     0.9
+    ],
+    "c6": [
+     "orange",
+     0.9
+    ],
+    "c7": [
+     "orange",
+     0.9
+    ],
+    "c8": [
+     "orange",
+     0.9
+    ],
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "props": [
+    {
+     "prop": "fireball",
+     "pos": [
+      -11,
+      -3,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire0",
+     "show": "w2+0.00",
+     "hide": "w2+0.55",
+     "path": [
+      [
+       "w2+0.00",
+       -11,
+       -3,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w2+0.55",
+       -0.7312715117751976,
+       -8,
+       0,
+       6.542301210811698,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      -8,
+      1,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire1",
+     "show": "w2+0.08",
+     "hide": "w2+0.63",
+     "path": [
+      [
+       "w2+0.08",
+       -8,
+       1,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w2+0.63",
+       0.5275492379532281,
+       -8,
+       0,
+       4.765207077218265,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      -3.5,
+      5.5,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire2",
+     "show": "w2+0.16",
+     "hide": "w2+0.71",
+     "path": [
+      [
+       "w2+0.16",
+       -3.5,
+       5.5,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w2+0.71",
+       -0.009129825816118098,
+       -8,
+       0,
+       5.348473194366214,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      3.5,
+      5.5,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire3",
+     "show": "w2+0.24",
+     "hide": "w2+0.79",
+     "path": [
+      [
+       "w2+0.24",
+       3.5,
+       5.5,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w2+0.79",
+       0.3031859454455259,
+       -8,
+       0,
+       6.36617005340654,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      8,
+      1,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire4",
+     "show": "w2+0.32",
+     "hide": "w2+0.87",
+     "path": [
+      [
+       "w2+0.32",
+       8,
+       1,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w2+0.87",
+       -0.8122808264515302,
+       -8,
+       0,
+       4.085042429566019,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      11,
+      -3,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire5",
+     "show": "w2+0.40",
+     "hide": "w2+0.95",
+     "path": [
+      [
+       "w2+0.40",
+       11,
+       -3,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w2+0.95",
+       0.6715302078397394,
+       -8,
+       0,
+       5.298301203715161,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      -14.5,
+      1.5,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire6",
+     "show": "w2+0.48",
+     "hide": "w2+1.03",
+     "path": [
+      [
+       "w2+0.48",
+       -14.5,
+       1.5,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w2+1.03",
+       0.524560164915884,
+       -8,
+       0,
+       4.006318160053332,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      14.5,
+      1.5,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire7",
+     "show": "w2+0.56",
+     "hide": "w2+1.11",
+     "path": [
+      [
+       "w2+0.56",
+       14.5,
+       1.5,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w2+1.11",
+       -0.10922561189039715,
+       -8,
+       0,
+       6.164620097022348,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      -11,
+      -3,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire8",
+     "show": "w2+0.64",
+     "hide": "w2+1.19",
+     "path": [
+      [
+       "w2+0.64",
+       -11,
+       -3,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w2+1.19",
+       -0.5424755574590947,
+       -8,
+       0,
+       6.835812086661766,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      -8,
+      1,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire9",
+     "show": "w2+0.72",
+     "hide": "w2+1.27",
+     "path": [
+      [
+       "w2+0.72",
+       -8,
+       1,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w2+1.27",
+       0.8028549152229671,
+       -8,
+       0,
+       4.0917699491006605,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      -3.5,
+      5.5,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire10",
+     "show": "w2+0.80",
+     "hide": "w2+1.35",
+     "path": [
+      [
+       "w2+0.80",
+       -3.5,
+       5.5,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w2+1.35",
+       -0.9491082780130784,
+       -8,
+       0,
+       5.62423741838049,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      3.5,
+      5.5,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire11",
+     "show": "w2+0.88",
+     "hide": "w2+1.43",
+     "path": [
+      [
+       "w2+0.88",
+       3.5,
+       5.5,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w2+1.43",
+       0.8782983255570211,
+       -8,
+       0,
+       5.143612713064638,
+       0,
+       0.8
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "c4",
+      "c5"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 130,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": "rex",
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Rex opened his mouth...",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     0,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "face",
+     "face": "scream",
+     "at": "w1"
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "scream"
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "and ate it.",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     0,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "face",
+     "face": "scream",
+     "at": "w0"
+    },
+    {
+     "who": "rex",
+     "do": "face",
+     "face": "smug",
+     "at": "w1+0.2"
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "props": [
+    {
+     "prop": "fireball",
+     "pos": [
+      0,
+      6,
+      6.0
+     ],
+     "yaw": 0,
+     "name": "fire eaten",
+     "hide": "w1+0.2",
+     "path": [
+      [
+       "w0",
+       0,
+       6,
+       0,
+       5.5,
+       0,
+       0.7
+      ],
+      [
+       "w1+0.2",
+       0,
+       -3.8,
+       0,
+       5.4,
+       0,
+       0.3
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w1+0.2",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "ate": "a fireball flies into his open mouth"
+   }
+  },
+  {
+   "text": "Every flame they threw just made him bigger.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -11,
+     -3,
+     -114
+    ],
+    "c2": [
+     -8,
+     1,
+     -138
+    ],
+    "c3": [
+     -3.5,
+     5.5,
+     -165
+    ],
+    "c4": [
+     3.5,
+     5.5,
+     165
+    ],
+    "c5": [
+     8,
+     1,
+     138
+    ],
+    "c6": [
+     11,
+     -3,
+     114
+    ],
+    "c7": [
+     -14.5,
+     1.5,
+     -123
+    ],
+    "c8": [
+     14.5,
+     1.5,
+     123
+    ],
+    "rex": [
+     0,
+     -8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "grow",
+     "to": 1.5,
+     "dur": 0.5,
+     "at": "w5"
+    },
+    {
+     "who": "rex",
+     "do": "grow",
+     "to": 2.1,
+     "dur": 0.5,
+     "at": "w7"
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w7",
+     "face": "evil"
+    },
+    {
+     "who": "c2",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "c4",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "c1",
+     "do": "face",
+     "face": "terror",
+     "at": "w7"
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "terror",
+     "at": "w7"
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "terror",
+     "at": "w7"
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "terror",
+     "at": "w7"
+    },
+    {
+     "who": "c5",
+     "do": "face",
+     "face": "terror",
+     "at": "w7"
+    },
+    {
+     "who": "c6",
+     "do": "face",
+     "face": "terror",
+     "at": "w7"
+    },
+    {
+     "who": "c7",
+     "do": "face",
+     "face": "terror",
+     "at": "w7"
+    },
+    {
+     "who": "c8",
+     "do": "face",
+     "face": "terror",
+     "at": "w7"
+    }
+   ],
+   "fires": {
+    "c2": [
+     "orange",
+     0.9
+    ],
+    "c3": [
+     "orange",
+     0.9
+    ],
+    "c4": [
+     "orange",
+     0.9
+    ],
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "props": [
+    {
+     "prop": "fireball",
+     "pos": [
+      -11,
+      -3,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire0",
+     "show": "w0+0.00",
+     "hide": "w0+0.55",
+     "path": [
+      [
+       "w0+0.00",
+       -11,
+       -3,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w0+0.55",
+       -0.527903820525131,
+       -8,
+       0,
+       4.309498102692148,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      -8,
+      1,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire1",
+     "show": "w0+0.08",
+     "hide": "w0+0.63",
+     "path": [
+      [
+       "w0+0.08",
+       -8,
+       1,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w0+0.63",
+       -0.20788351477863798,
+       -8,
+       0,
+       4.464916812407231,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      -3.5,
+      5.5,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire2",
+     "show": "w0+0.16",
+     "hide": "w0+0.71",
+     "path": [
+      [
+       "w0+0.16",
+       -3.5,
+       5.5,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w0+0.71",
+       -0.8669698086408202,
+       -8,
+       0,
+       5.204773043455225,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      3.5,
+      5.5,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire3",
+     "show": "w0+0.24",
+     "hide": "w0+0.79",
+     "path": [
+      [
+       "w0+0.24",
+       3.5,
+       5.5,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w0+0.79",
+       0.8359100861754378,
+       -8,
+       0,
+       6.401357054487425,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      8,
+      1,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire4",
+     "show": "w0+0.32",
+     "hide": "w0+0.87",
+     "path": [
+      [
+       "w0+0.32",
+       8,
+       1,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w0+0.87",
+       0.5303252050108769,
+       -8,
+       0,
+       4.665784527070953,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      11,
+      -3,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire5",
+     "show": "w0+0.40",
+     "hide": "w0+0.95",
+     "path": [
+      [
+       "w0+0.40",
+       11,
+       -3,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w0+0.95",
+       0.07336001634962708,
+       -8,
+       0,
+       4.83004793032435,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      -14.5,
+      1.5,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire6",
+     "show": "w0+0.48",
+     "hide": "w0+1.03",
+     "path": [
+      [
+       "w0+0.48",
+       -14.5,
+       1.5,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w0+1.03",
+       -0.6546709414292622,
+       -8,
+       0,
+       4.318549877294591,
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "prop": "fireball",
+     "pos": [
+      14.5,
+      1.5,
+      3.5
+     ],
+     "yaw": 0,
+     "name": "fire7",
+     "show": "w0+0.56",
+     "hide": "w0+1.11",
+     "path": [
+      [
+       "w0+0.56",
+       14.5,
+       1.5,
+       0,
+       3.5,
+       0,
+       0.8
+      ],
+      [
+       "w0+1.11",
+       -0.571199134842167,
+       -8,
+       0,
+       6.782426894284182,
+       0,
+       0.8
+      ]
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then he set a ring of fire around the whole town.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -5,
+     2,
+     -20
+    ],
+    "c2": [
+     5,
+     2,
+     20
+    ],
+    "c3": [
+     -7.5,
+     -1,
+     -30
+    ],
+    "c4": [
+     7.5,
+     -1.5,
+     30
+    ],
+    "rex": [
+     0,
+     -9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "evil"
+    },
+    {
+     "who": "rex",
+     "do": "grow",
+     "to": 2.1,
+     "dur": 0.0,
+     "at": 0.0,
+     "sfx": false
+    },
+    {
+     "who": "c1",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "props": [
+    {
+     "prop": "fire_ring",
+     "pos": [
+      0,
+      -4,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "ring fire",
+     "show": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w4",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "prop:ring fire"
+     ],
+     "size": "wide",
+     "height": "top",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And every hour, it moved closer.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -5,
+     2,
+     -20
+    ],
+    "c2": [
+     5,
+     2,
+     20
+    ],
+    "c3": [
+     -2,
+     -1,
+     -10
+    ],
+    "c4": [
+     2.5,
+     -1.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "c1",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    },
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w4",
+     "face": "terror"
+    }
+   ],
+   "props": [
+    {
+     "prop": "fire_ring_near",
+     "pos": [
+      0,
+      -4,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "ring fire"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "prop:ring fire"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Bow to me,\" he said, \"or burn with it.\"",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     0,
+     -8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "grow",
+     "to": 2.1,
+     "dur": 0.0,
+     "at": 0.0,
+     "sfx": false
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "point",
+     "at": "w0",
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6",
+     "face": "evil"
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "props": [
+    {
+     "prop": "fire_ring_near",
+     "pos": [
+      0,
+      -4,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "ring fire"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "punch": true
+    },
+    {
+     "at": "w6",
+     "on": "rex",
+     "size": "close",
+     "height": "ground",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "That night, Pip came to my door with burns on his arms.",
+   "set": "driveway",
+   "place": {
+    "noob": [
+     -2.6,
+     -19,
+     25
+    ],
+    "pip": [
+     5,
+     -12,
+     130
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "walk",
+     "to": [
+      2.0,
+      -18.5
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "cry",
+     "at": "w8"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w11",
+     "face": "cry"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    }
+   ],
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "handprint",
+     "pos": [
+      1.0,
+      -25.3,
+      4.2
+     ],
+     "yaw": 180,
+     "scale": 2.2,
+     "name": "handprint door"
+    },
+    {
+     "prop": "ash_pile",
+     "pos": [
+      2.8,
+      -16.2,
+      0.0
+     ],
+     "yaw": 0,
+     "scale": 0.5,
+     "name": "soot"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "pip",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w8",
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": 25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "door": "Noob's house, by the garage door with the handprint"
+   }
+  },
+  {
+   "text": "\"It's over,\" he said.",
+   "set": "driveway",
+   "place": {
+    "pip": [
+     0,
+     -18,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w0",
+     "face": "sob"
+    }
+   ],
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Nothing beats an Inferno.\"",
+   "set": "driveway",
+   "place": {
+    "pip": [
+     0,
+     -18,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w0",
+     "face": "sad"
+    }
+   ],
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "pip",
+     "size": "medium",
+     "height": "high",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And I looked at my tiny blue flame.",
+   "set": "driveway",
+   "place": {
+    "noob": [
+     0,
+     -18,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "neutral",
+     "keep": true
+    },
+    {
+     "who": "noob",
+     "do": "look",
+     "nod": 20,
+     "at": "w2"
+    }
+   ],
+   "fires": {
+    "noob": [
+     "blue",
+     0.55
+    ]
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": -25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "By morning, the ring of fire was ten steps away.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -9,
+     -1,
+     -40
+    ],
+    "c2": [
+     9,
+     -1.5,
+     40
+    ],
+    "c3": [
+     -6,
+     3.5,
+     -20
+    ],
+    "c4": [
+     6,
+     3.0,
+     20
+    ],
+    "c5": [
+     -12.5,
+     2,
+     -50
+    ],
+    "c6": [
+     13.5,
+     3.0,
+     50
+    ],
+    "noob": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "c1",
+     "do": "face",
+     "face": "terror",
+     "at": "w3"
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "terror",
+     "at": "w3"
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "terror",
+     "at": "w3"
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "terror",
+     "at": "w3"
+    },
+    {
+     "who": "c5",
+     "do": "face",
+     "face": "terror",
+     "at": "w3"
+    },
+    {
+     "who": "c6",
+     "do": "face",
+     "face": "terror",
+     "at": "w3"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "worried",
+     "at": "w8"
+    }
+   ],
+   "fires": {
+    "noob": [
+     "blue",
+     0.55
+    ]
+   },
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "fire_ring_close",
+     "pos": [
+      0,
+      -2,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "ring fire"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "noob",
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "prop:ring fire"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "steps": "ten steps = a distance; the ring is right behind them"
+   }
+  },
+  {
+   "text": "\"The Dud,\" Rex laughed.",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "grow",
+     "to": 2.1,
+     "dur": 0.0,
+     "at": 0.0,
+     "sfx": false
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "point",
+     "at": "w0",
+     "face": "grin",
+     "keep": true
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w3",
+     "face": "grin"
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Did you come to sweep up after me?\"",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "grow",
+     "to": 2.1,
+     "dur": 0.0,
+     "at": 0.0,
+     "sfx": false
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w0",
+     "face": "smug"
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "grin",
+     "keep": true
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "wide",
+     "height": "ground",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And the whole town laughed with him.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -9,
+     -1,
+     -40
+    ],
+    "c2": [
+     9,
+     -1.5,
+     40
+    ],
+    "c3": [
+     -6,
+     3.5,
+     -20
+    ],
+    "c4": [
+     6,
+     3.0,
+     20
+    ],
+    "c5": [
+     -12.5,
+     2,
+     -50
+    ],
+    "c6": [
+     13.5,
+     3.0,
+     50
+    ],
+    "noob": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "sad",
+     "at": "w0"
+    },
+    {
+     "who": "c1",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "grin",
+     "keep": true
+    },
+    {
+     "who": "c2",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w4",
+     "face": "grin",
+     "keep": true
+    },
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "grin",
+     "keep": true
+    },
+    {
+     "who": "c4",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w4",
+     "face": "grin",
+     "keep": true
+    },
+    {
+     "who": "c5",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "grin",
+     "keep": true
+    },
+    {
+     "who": "c6",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w4",
+     "face": "grin",
+     "keep": true
+    }
+   ],
+   "fires": {
+    "noob": [
+     "blue",
+     0.55
+    ]
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "noob",
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Go on.",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "grow",
+     "to": 2.1,
+     "dur": 0.0,
+     "at": 0.0,
+     "sfx": false
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w0",
+     "face": "smug",
+     "keep": false
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "wide",
+     "height": "ground",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "eat": "Rex says it"
+   }
+  },
+  {
+   "text": "Throw it.",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "grow",
+     "to": 2.1,
+     "dur": 0.0,
+     "at": 0.0,
+     "sfx": false
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "point",
+     "at": "w0",
+     "face": "grin",
+     "keep": true
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "wide",
+     "height": "ground",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "eat": "Rex says it"
+   }
+  },
+  {
+   "text": "I'll eat it, like all the others.\"",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "grow",
+     "to": 2.1,
+     "dur": 0.0,
+     "at": 0.0,
+     "sfx": false
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "evil",
+     "keep": false
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "eat": "Rex says it"
+   }
+  },
+  {
+   "text": "So I threw it.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     4,
+     1,
+     153
+    ],
+    "rex": [
+     0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "grow",
+     "to": 2.1,
+     "dur": 0.0,
+     "at": 0.0,
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "angry"
+    },
+    {
+     "who": "noob",
+     "do": "fire",
+     "state": "off",
+     "k": 1.0,
+     "at": "w2+0.1",
+     "sfx": false
+    }
+   ],
+   "fires": {
+    "noob": [
+     "blue",
+     0.55
+    ],
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "fireball_blue",
+     "pos": [
+      3.4,
+      0,
+      4.0
+     ],
+     "yaw": 0,
+     "name": "throw blue",
+     "show": "w2+0.1",
+     "path": [
+      [
+       "w2+0.1",
+       3.4,
+       0,
+       0,
+       4.0,
+       0,
+       1.0
+      ],
+      [
+       "w2+0.9",
+       0,
+       -6.2,
+       0,
+       9.5,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": -45
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And Rex ate it.",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "grow",
+     "to": 2.1,
+     "dur": 0.0,
+     "at": 0.0,
+     "sfx": false
+    },
+    {
+     "who": "rex",
+     "do": "face",
+     "face": "scream",
+     "at": "w0"
+    },
+    {
+     "who": "rex",
+     "do": "face",
+     "face": "smug",
+     "at": "w2+0.25"
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "fireball_blue",
+     "pos": [
+      0,
+      3,
+      9.0
+     ],
+     "yaw": 0,
+     "name": "blue eaten",
+     "hide": "w2+0.25",
+     "path": [
+      [
+       "w0",
+       0,
+       3,
+       0,
+       9.0,
+       0,
+       1.0
+      ],
+      [
+       "w2+0.25",
+       0,
+       -6.4,
+       0,
+       10.6,
+       0,
+       0.5
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2+0.25",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "ate": "the blue fireball flies into his mouth"
+   }
+  },
+  {
+   "text": "For one second, nothing happened.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -9,
+     -1,
+     -40
+    ],
+    "c2": [
+     9,
+     -1.5,
+     40
+    ],
+    "c3": [
+     -6,
+     3.5,
+     -20
+    ],
+    "c4": [
+     6,
+     3.0,
+     20
+    ],
+    "c5": [
+     -12.5,
+     2,
+     -50
+    ],
+    "c6": [
+     13.5,
+     3.0,
+     50
+    ],
+    "rex": [
+     0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "grow",
+     "to": 2.1,
+     "dur": 0.0,
+     "at": 0.0,
+     "sfx": false
+    },
+    {
+     "who": "rex",
+     "do": "face",
+     "face": "smug",
+     "at": "w0"
+    },
+    {
+     "who": "c1",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "c5",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "c6",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "fire_ring_close",
+     "pos": [
+      0,
+      -2,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "ring fire"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "rex",
+      "c3",
+      "c4"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then his fire...",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "grow",
+     "to": 2.1,
+     "dur": 0.0,
+     "at": 0.0,
+     "sfx": false
+    },
+    {
+     "who": "rex",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "wide",
+     "height": "ground",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "turned blue.",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "grow",
+     "to": 2.1,
+     "dur": 0.0,
+     "at": 0.0,
+     "sfx": false
+    },
+    {
+     "who": "rex",
+     "do": "fire",
+     "state": "inferno_blue",
+     "k": 1.1,
+     "at": "w0"
+    },
+    {
+     "who": "rex",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno",
+     1.0
+    ]
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He screamed.",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "grow",
+     "to": 2.1,
+     "dur": 0.0,
+     "at": 0.0,
+     "sfx": false
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w0",
+     "face": "scream"
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno_blue",
+     1.1
+    ]
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "wide",
+     "height": "ground",
+     "az": 15,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The blue ran down his arms and burned his Inferno away.",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "grow",
+     "to": 2.1,
+     "dur": 0.0,
+     "at": 0.0,
+     "sfx": false
+    },
+    {
+     "who": "rex",
+     "do": "grow",
+     "to": 1.0,
+     "dur": 0.8,
+     "at": "w7"
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "pain"
+    },
+    {
+     "who": "rex",
+     "do": "fire",
+     "state": "off",
+     "k": 1.0,
+     "at": "w10"
+    },
+    {
+     "who": "rex",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w10",
+     "face": "sob"
+    }
+   ],
+   "fires": {
+    "rex": [
+     "inferno_blue",
+     1.1
+    ]
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "rex",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": "rex",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "ran": "the blue fire spreads down his arms"
+   }
+  },
+  {
+   "text": "The ring of fire went out like a birthday candle.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -9,
+     -1,
+     -40
+    ],
+    "c2": [
+     9,
+     -1.5,
+     40
+    ],
+    "c3": [
+     -6,
+     3.5,
+     -20
+    ],
+    "c4": [
+     6,
+     3.0,
+     20
+    ],
+    "c5": [
+     -12.5,
+     2,
+     -50
+    ],
+    "c6": [
+     13.5,
+     3.0,
+     50
+    ],
+    "noob": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "c1",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "c5",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "c6",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    }
+   ],
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "fire_ring_blue",
+     "pos": [
+      0,
+      -2,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "ring fire",
+     "path": [
+      [
+       "w0",
+       0,
+       -2,
+       0,
+       0,
+       0,
+       1.0
+      ],
+      [
+       "w4",
+       0,
+       -2,
+       0,
+       0,
+       0,
+       1.0
+      ],
+      [
+       "w5+0.3",
+       0,
+       -2,
+       0,
+       0,
+       0,
+       0.01
+      ]
+     ],
+     "hide": "w5+0.35"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w5",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "noob",
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "prop:ring fire"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nobody laughed.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -9,
+     -1,
+     -40
+    ],
+    "c2": [
+     9,
+     -1.5,
+     40
+    ],
+    "c3": [
+     -6,
+     3.5,
+     -20
+    ],
+    "c4": [
+     6,
+     3.0,
+     20
+    ],
+    "c5": [
+     -12.5,
+     2,
+     -50
+    ],
+    "c6": [
+     13.5,
+     3.0,
+     50
+    ],
+    "noob": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "c1",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "c5",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "c6",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    }
+   ],
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "c3",
+      "c4",
+      "c1"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "laughed": "nobody laughed: shocked faces"
+   }
+  },
+  {
+   "text": "Then Grandma opened her hand.",
+   "set": "town_square",
+   "place": {
+    "grandma": [
+     0,
+     1.5,
+     0
+    ],
+    "noob": [
+     -3.5,
+     0,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "happy",
+     "keep": true
+    },
+    {
+     "who": "grandma",
+     "do": "fire",
+     "state": "blue",
+     "k": 0.6,
+     "at": "w4"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "grandma",
+      "noob"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": -25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "A tiny blue flame.",
+   "set": "town_square",
+   "place": {
+    "grandma": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "joy",
+     "keep": true
+    }
+   ],
+   "fires": {
+    "grandma": [
+     "blue",
+     0.6
+    ]
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Higher than Inferno,\" she said.",
+   "set": "town_square",
+   "place": {
+    "grandma": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "smug",
+     "keep": true
+    }
+   ],
+   "fires": {
+    "grandma": [
+     "blue",
+     0.6
+    ]
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"I saw it in my own hand.\"",
+   "set": "town_square",
+   "place": {
+    "grandma": [
+     2.4,
+     1.5,
+     25
+    ],
+    "noob": [
+     -2.4,
+     1.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "teary",
+     "keep": true
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w6",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "noob",
+     "do": "fire",
+     "state": "blue",
+     "k": 0.55,
+     "at": "w0",
+     "sfx": false
+    }
+   ],
+   "fires": {
+    "grandma": [
+     "blue",
+     0.6
+    ]
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "grandma",
+      "noob"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"It's called Starfire.\"",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -9,
+     -1,
+     -40
+    ],
+    "c2": [
+     9,
+     -1.5,
+     40
+    ],
+    "c3": [
+     -6,
+     3.5,
+     -20
+    ],
+    "c4": [
+     6,
+     3.0,
+     20
+    ],
+    "c5": [
+     -12.5,
+     2,
+     -50
+    ],
+    "c6": [
+     13.5,
+     3.0,
+     50
+    ],
+    "grandma": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "fire",
+     "state": "blue",
+     "k": 1.2,
+     "at": "w2"
+    },
+    {
+     "who": "c1",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "c5",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "c6",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "fires": {
+    "grandma": [
+     "blue",
+     0.6
+    ]
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": [
+      "grandma",
+      "c3",
+      "c4"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Blue is the hottest fire there is.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "noob",
+     "do": "fire",
+     "state": "blue",
+     "k": 1.0,
+     "at": "w3"
+    }
+   ],
+   "fires": {
+    "noob": [
+     "blue",
+     0.55
+    ]
+   },
+   "look": "night",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It's how the stars burn.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     -1.8,
+     2,
+     -15
+    ],
+    "grandma": [
+     1.8,
+     2,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "look",
+     "nod": -30,
+     "at": "w0"
+    },
+    {
+     "who": "grandma",
+     "do": "look",
+     "nod": -30,
+     "at": "w0"
+    }
+   ],
+   "fires": {
+    "noob": [
+     "blue",
+     1.0
+    ],
+    "grandma": [
+     "blue",
+     0.6
+    ]
+   },
+   "look": "night",
+   "props": [
+    {
+     "prop": "sky_lights",
+     "pos": [
+      0,
+      -10,
+      14
+     ],
+     "yaw": 0,
+     "name": "stars sky"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "noob",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "prop:stars sky",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Now Rex sweeps the ashes.",
+   "set": "town_square",
+   "place": {
+    "rex": [
+     -3,
+     2,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "rex",
+     "do": "hold",
+     "item": "broom",
+     "at": 0.0
+    },
+    {
+     "who": "rex",
+     "do": "face",
+     "face": "sad",
+     "at": "w0"
+    },
+    {
+     "who": "rex",
+     "do": "walk",
+     "to": [
+      1.0,
+      2
+     ],
+     "at": "w2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "ash_pile",
+     "pos": [
+      3.0,
+      2.8,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "ashes"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "rex",
+      "prop:ashes"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -60,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "And nobody in this town laughs at a small flame anymore.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -9.5,
+     -4.0,
+     -40
+    ],
+    "c2": [
+     9.5,
+     -4.5,
+     40
+    ],
+    "c3": [
+     -7.0,
+     -11.5,
+     -20
+    ],
+    "c4": [
+     7.0,
+     -12.0,
+     20
+    ],
+    "c5": [
+     -2.8,
+     -14.0,
+     -5
+    ],
+    "c6": [
+     3.0,
+     -14.5,
+     5
+    ],
+    "c7": [
+     -12.5,
+     -9.0,
+     -45
+    ],
+    "c8": [
+     12.5,
+     -9.5,
+     45
+    ],
+    "noob": [
+     -2.3,
+     2,
+     -10
+    ],
+    "pip": [
+     2.6,
+     2,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "c1",
+     "do": "face",
+     "face": "happy",
+     "at": "w8"
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "happy",
+     "at": "w8"
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "happy",
+     "at": "w8"
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "happy",
+     "at": "w8"
+    },
+    {
+     "who": "c5",
+     "do": "face",
+     "face": "happy",
+     "at": "w8"
+    },
+    {
+     "who": "c6",
+     "do": "face",
+     "face": "happy",
+     "at": "w8"
+    },
+    {
+     "who": "c7",
+     "do": "face",
+     "face": "happy",
+     "at": "w8"
+    },
+    {
+     "who": "c8",
+     "do": "face",
+     "face": "happy",
+     "at": "w8"
+    }
+   ],
+   "fires": {
+    "noob": [
+     "blue",
+     0.7
+    ],
+    "pip": [
+     "orange",
+     0.7
+    ]
+   },
+   "props": [
+    {
+     "prop": "fire_pit",
+     "pos": [
+      0.0,
+      -6.0,
+      0.0
+     ],
+     "yaw": 0,
+     "name": "pit fire"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "noob",
+      "pip"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": -35
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

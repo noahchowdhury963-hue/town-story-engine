@@ -507,6 +507,10 @@ def build_beat(plan, i):
         if name in actors:                              # = starts the beat with that promise light over the head
             md, kk = (st, 1.0) if isinstance(st, str) else (st[0], float(st[1]))
             actors[name].orb_keys = [(-5.0, md, kk, 0.0)]
+    for name, st in (b.get("fires") or {}).items():     # "fires": {"rex": "inferno"} or {"noob": ["blue", 1.0]}
+        if name in actors:                              # = starts the beat with that fire (hand flame or Inferno)
+            md, kk = (st, 1.0) if isinstance(st, str) else (st[0], float(st[1]))
+            actors[name].fire_keys = [(-5.0, md, kk, 0.0)]
     for name, on in (b.get("hats") or {}).items():      # "hats": {"noob": 1} = wearing the bucket hat
         if name in actors:
             actors[name].hat_keys = [(-5.0, int(on))]
@@ -793,6 +797,14 @@ def build_beat(plan, i):
             a.size_keys.append((t, float(d.get("to", 2.0)), d.get("dur", 0.5)))
             if d.get("sfx", True):
                 S.effect(t, "sfx", name="ui_maximize", gain=0.6)
+        elif verb == "fire":                         # fire: {"state": orange|blue|inferno|inferno_blue|off, "k", "dur"}
+            st = d.get("state", "orange")
+            if not getattr(a, "fire_keys", None):
+                a.fire_keys = [(-5.0, "off", 0.0, 0.0)]
+            prev = sorted(a.fire_keys, key=lambda q: q[0])[-1][1]
+            a.fire_keys.append((t, st, float(d.get("k", 1.0)), d.get("dur", 0.0 if st != prev else 0.6)))
+            if d.get("sfx", True) and st != "off" and st != prev:
+                S.effect(t, "sfx", name="whoosh" if "inferno" in st else "ui_pop", gain=0.5)
         elif verb == "orb":                          # promise light: {"state": glow|black|off|burst, "k", "dur", "n"}
             st = d.get("state", "glow")
             if not getattr(a, "orb_keys", None):
@@ -921,16 +933,36 @@ def build_beat(plan, i):
                             yaw=pr.get("yaw", 0), name=nm, said=said))
     # extras
     info = setinfo.get(S.set)
-    life = b.get("life", [4, 2] if info.get("lanes") else [0, 0])
+    life = list(b.get("life", [4, 2] if info.get("lanes") else [0, 0]))
+    lf = plan.p.get("life_min")                   # house default (settings plan_defaults): a lively town in every
+    if lf and not b.get("quiet"):               # scene; a beat with "quiet": true keeps its own life (or none)
+        if info.get("lanes"):
+            life[0] = max(life[0], lf[0])
+        if info.get("spots"):
+            life[1] = max(life[1], lf[1])
     if life[0] or life[1]:
         xs = [a.value("root.x", 0) for a in actors.values()] or [0]
         ys = [a.value("root.y", 0) for a in actors.values()] or [0]
         ko = (min(xs) - 8, min(ys) - 4, max(xs) + 8, max(ys) + 4)
         avoid = tuple(set(cast.values()))           # extras never look like a story character
+        near, near_lanes = [], None
+        if lf and not b.get("quiet"):           # lively town: people right behind the story, inside the stage
+            cx, cy = sum(xs) / len(xs), sum(ys) / len(ys)
+            st = info.get("stage") or (-40, -40, 40, 40)
+            for dx, dy, yw in ((-5.5, -10, 15), (5.5, -10.5, -15), (-15, -12, 35), (15, -12.5, -35)):
+                x, y = cx + dx, cy + dy
+                if st[0] - 6 <= x <= st[2] + 6 and st[1] - 2 <= y <= st[3]:
+                    near.append((x, y, yw))
+            yl = min(ys) - 5.0                  # a walkway just behind the story (lanes past the groups are dropped)
+            if st[1] - 4 <= yl and life[0]:
+                near_lanes = [(-60, yl, 60, yl)] + [l for l in (info.get("lanes") or [])
+                                                    if min(l[1], l[3]) > max(ys) + 2]
         if life[0]:
-            crowd.walkers(S, 0.0, dur, n=life[0], seed=11 + i, keep_out=ko, avoid=avoid)
+            crowd.walkers(S, 0.0, dur, n=life[0], seed=11 + i, keep_out=ko, avoid=avoid, lanes=near_lanes)
         if life[1]:
-            crowd.groups(S, 0.0, dur, n=life[1], seed=61 + i, avoid=avoid)
+            crowd.groups(S, 0.0, dur, n=life[1], seed=61 + i, avoid=avoid,
+                         keep_xy=[(a.value("root.x", 0), a.value("root.y", 0)) for a in actors.values()],
+                         sizes=tuple(plan.p.get("group_sizes", (1,))), near=near)
     if b.get("bus") is not None:
         bus_pass(S, at(b["bus"]), direction=b.get("bus_dir", 1))
     for name, tt, g in b.get("sfx", []):
