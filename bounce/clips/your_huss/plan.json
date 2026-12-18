@@ -1,0 +1,6937 @@
+{
+ "cast": {
+  "noob": "noob",
+  "pip": "remy",
+  "mom": "mom",
+  "dad": "dad",
+  "mayor": "mayor",
+  "lunch": "lunchlady",
+  "doctor": "doctor",
+  "kai": "kai",
+  "lily": "lily",
+  "zoe": "zoe",
+  "dex": "dex",
+  "ben": "ben",
+  "theo": "theo"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, your HUSS decides your strength.",
+   "set": "town_square",
+   "place": {
+    "kai": [
+     -10.5,
+     -6.0,
+     15
+    ],
+    "lily": [
+     -3.25,
+     -5.0,
+     5
+    ],
+    "zoe": [
+     3.25,
+     -6.0,
+     -5
+    ],
+    "dex": [
+     10.5,
+     -5.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      -10.5,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "run",
+     "to": [
+      -3.25,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "run",
+     "to": [
+      3.25,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "run",
+     "to": [
+      10.5,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w4"
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "kai",
+     "do": "grow",
+     "to": 1.3,
+     "dur": 0.35,
+     "at": "w4",
+     "sfx": false
+    },
+    {
+     "who": "kai",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w4"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w4+0.05"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w4+0.05"
+    },
+    {
+     "who": "lily",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w4+0.05"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w4+0.1"
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": "w4+0.1"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w4+0.1"
+    },
+    {
+     "who": "dex",
+     "do": "hop",
+     "at": "w4+0.1"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "smug",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "lily",
+      "zoe",
+      "dex"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w7",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "town_square",
+   "place": {
+    "kai": [
+     -10.5,
+     1.0,
+     15
+    ],
+    "lily": [
+     -3.25,
+     2.0,
+     5
+    ],
+    "zoe": [
+     3.25,
+     1.0,
+     -5
+    ],
+    "dex": [
+     10.5,
+     2.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "grow",
+     "to": 1.3,
+     "dur": 0.35,
+     "at": 0,
+     "sfx": false
+    },
+    {
+     "who": "lily",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sizes": {
+    "kai": 1.3
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "town_square",
+   "place": {
+    "kai": [
+     -10.5,
+     1.0,
+     15
+    ],
+    "lily": [
+     -3.25,
+     2.0,
+     5
+    ],
+    "zoe": [
+     3.25,
+     1.0,
+     -5
+    ],
+    "dex": [
+     10.5,
+     2.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "grow",
+     "to": 1.3,
+     "dur": 0.35,
+     "at": 0,
+     "sfx": false
+    },
+    {
+     "who": "zoe",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sizes": {
+    "kai": 1.3,
+    "lily": 1.3
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "town_square",
+   "place": {
+    "kai": [
+     -10.5,
+     1.0,
+     15
+    ],
+    "lily": [
+     -3.25,
+     2.0,
+     5
+    ],
+    "zoe": [
+     3.25,
+     1.0,
+     -5
+    ],
+    "dex": [
+     10.5,
+     2.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "grow",
+     "to": 1.7,
+     "dur": 0.35,
+     "at": 0,
+     "sfx": false
+    },
+    {
+     "who": "kai",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "grow",
+     "to": 1.3,
+     "dur": 0.35,
+     "at": 0,
+     "sfx": false
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sizes": {
+    "kai": 1.3,
+    "lily": 1.3,
+    "zoe": 1.3
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "lily",
+      "zoe",
+      "dex"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The louder you huss, the stronger you get.",
+   "set": "town_square",
+   "place": {
+    "kai": [
+     -4,
+     2,
+     10
+    ],
+    "theo": [
+     5,
+     3,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "talk",
+     "at": "w1"
+    },
+    {
+     "who": "theo",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "theo",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w3"
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "kai",
+     "do": "grow",
+     "to": 2.0,
+     "dur": 0.35,
+     "at": "w3",
+     "sfx": false
+    },
+    {
+     "who": "kai",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w3"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "smug",
+     "at": "w5"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "rest",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "sizes": {
+    "kai": 1.3
+   },
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "louder": "Kai's huss is the big one: he grows"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": [
+      "kai",
+      "theo"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "And every Friday, the quietest huss in town gets launched into the sky.",
+   "set": "town_square",
+   "place": {
+    "theo": [
+     0,
+     -8,
+     0
+    ],
+    "kai": [
+     -7,
+     2,
+     20
+    ],
+    "lily": [
+     6,
+     3,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "worried",
+     "at": "w4"
+    },
+    {
+     "who": "theo",
+     "do": "grow",
+     "to": 0.8,
+     "dur": 0.12,
+     "at": "w4",
+     "sfx": false
+    },
+    {
+     "who": "theo",
+     "do": "grow",
+     "to": 1.0,
+     "dur": 0.25,
+     "at": "w4+0.35",
+     "sfx": false
+    },
+    {
+     "who": "theo",
+     "do": "sfx",
+     "name": "ui_pop",
+     "gain": 0.45,
+     "at": "w4"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "terror",
+     "at": "w9"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w9"
+    },
+    {
+     "who": "theo",
+     "do": "fly",
+     "h": 90,
+     "dur": 1.0,
+     "at": "w9"
+    },
+    {
+     "who": "theo",
+     "do": "sfx",
+     "name": "whoosh",
+     "gain": 0.7,
+     "at": "w9"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w9+0.3"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "terror",
+     "at": "w9+0.3"
+    }
+   ],
+   "frames": [
+    {
+     "name": "tower",
+     "pos": [
+      0,
+      -25,
+      0
+     ],
+     "size": [
+      12,
+      10,
+      46
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "friday": "the town gathers at the clock tower"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:tower",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": {
+      "x": 0,
+      "y": -6,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Forever.",
+   "set": "town_square",
+   "place": {
+    "kai": [
+     -2.5,
+     2,
+     10
+    ],
+    "lily": [
+     2.5,
+     2,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "cry",
+     "at": 0
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My mom goes HUSS!",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     5,
+     1,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "car",
+     "name": "car",
+     "pos": [
+      -1.5,
+      -4.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w3",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     5,
+     1,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "grow",
+     "to": 1.15,
+     "dur": 0.35,
+     "at": 0,
+     "sfx": false
+    },
+    {
+     "who": "mom",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "car",
+     "name": "car",
+     "pos": [
+      -1.5,
+      -4.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "ground",
+     "az": 25
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     5,
+     1,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "grow",
+     "to": 1.3,
+     "dur": 0.35,
+     "at": 0,
+     "sfx": false
+    },
+    {
+     "who": "mom",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "car",
+     "name": "car",
+     "pos": [
+      -1.5,
+      -4.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sizes": {
+    "mom": 1.15
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "before breakfast and lifts the car with one hand.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -1.5,
+     0.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "mug",
+     "at": 0,
+     "until": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "wave",
+     "face": "smug",
+     "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "sfx",
+     "name": "metal_heavy",
+     "gain": 0.6,
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "car",
+     "name": "car",
+     "pos": [
+      -1.5,
+      0.2,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -1.5,
+       -4.0,
+       0,
+       0
+      ],
+      [
+       "w3",
+       -1.5,
+       -4.0,
+       0,
+       0
+      ],
+      [
+       "w3+0.45",
+       -1.5,
+       0.2,
+       0,
+       8.6
+      ]
+     ]
+    }
+   ],
+   "sizes": {
+    "mom": 1.3
+   },
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "breakfast": "she holds her morning coffee mug"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w3",
+     "on": [
+      "mom",
+      "prop:car"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "The lunch lady goes HUSS!",
+   "set": "cafeteria",
+   "place": {
+    "lunch": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w4"
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "lunch",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w4"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lunch",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "lunch",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "cafeteria",
+   "place": {
+    "lunch": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "lunch",
+     "do": "grow",
+     "to": 1.15,
+     "dur": 0.35,
+     "at": 0,
+     "sfx": false
+    },
+    {
+     "who": "lunch",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lunch",
+     "size": "medium",
+     "height": "ground",
+     "az": -25
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "cafeteria",
+   "place": {
+    "lunch": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "lunch",
+     "do": "grow",
+     "to": 1.3,
+     "dur": 0.35,
+     "at": 0,
+     "sfx": false
+    },
+    {
+     "who": "lunch",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "sizes": {
+    "lunch": 1.15
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "lunch",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "and carries ten pizza boxes at once.",
+   "set": "cafeteria",
+   "place": {
+    "lunch": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "pose",
+     "pose": "wave",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "boxes",
+     "pos": [
+      -2.4,
+      2.0,
+      2.4
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pizza_box",
+     "name": "box1",
+     "pos": [
+      -2.4,
+      2.0,
+      2.95
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pizza_box",
+     "name": "box2",
+     "pos": [
+      -2.4,
+      2.0,
+      3.5
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pizza_box",
+     "name": "box3",
+     "pos": [
+      -2.4,
+      2.0,
+      4.05
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pizza_box",
+     "name": "box4",
+     "pos": [
+      -2.4,
+      2.0,
+      4.6
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pizza_box",
+     "name": "box5",
+     "pos": [
+      -2.4,
+      2.0,
+      5.15
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pizza_box",
+     "name": "box6",
+     "pos": [
+      -2.4,
+      2.0,
+      5.7
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pizza_box",
+     "name": "box7",
+     "pos": [
+      -2.4,
+      2.0,
+      6.25
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pizza_box",
+     "name": "box8",
+     "pos": [
+      -2.4,
+      2.0,
+      6.800000000000001
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pizza_box",
+     "name": "box9",
+     "pos": [
+      -2.4,
+      2.0,
+      7.35
+     ],
+     "yaw": 0
+    }
+   ],
+   "sizes": {
+    "lunch": 1.3
+   },
+   "life": [
+    1,
+    1
+   ],
+   "not_shown": {
+    "ten": "a tower of ten pizza boxes"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lunch",
+      "prop:boxes"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "At recess, every kid chants HUSS!",
+   "set": "playground",
+   "place": {
+    "lily": [
+     -7.5,
+     1.0,
+     15
+    ],
+    "ben": [
+     -2.5,
+     2.0,
+     5
+    ],
+    "zoe": [
+     2.5,
+     1.0,
+     -5
+    ],
+    "dex": [
+     7.5,
+     2.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w5"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w5"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w5"
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": "w5"
+    },
+    {
+     "who": "ben",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w5"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w5"
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": "w5"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w5"
+    },
+    {
+     "who": "dex",
+     "do": "hop",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "ben",
+      "zoe",
+      "dex"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": [
+      "ben",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "playground",
+   "place": {
+    "lily": [
+     -7.5,
+     1.0,
+     15
+    ],
+    "ben": [
+     -2.5,
+     2.0,
+     5
+    ],
+    "zoe": [
+     2.5,
+     1.0,
+     -5
+    ],
+    "dex": [
+     7.5,
+     2.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "hop",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "playground",
+   "place": {
+    "lily": [
+     -7.5,
+     1.0,
+     15
+    ],
+    "ben": [
+     -2.5,
+     2.0,
+     5
+    ],
+    "zoe": [
+     2.5,
+     1.0,
+     -5
+    ],
+    "dex": [
+     7.5,
+     2.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "dex"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "and flexes.",
+   "set": "playground",
+   "place": {
+    "lily": [
+     -7.5,
+     1.0,
+     15
+    ],
+    "ben": [
+     -2.5,
+     2.0,
+     5
+    ],
+    "zoe": [
+     2.5,
+     1.0,
+     -5
+    ],
+    "dex": [
+     7.5,
+     2.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "flex_l",
+     "face": "smug",
+     "at": "w1"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "smug",
+     "at": "w1"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "flex_l",
+     "face": "smug",
+     "at": "w1"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "smug",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    2,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "ben",
+      "zoe",
+      "dex"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My huss sounds like a sneezing hamster.",
+   "set": "school_front",
+   "place": {
+    "noob": [
+     0,
+     1.5,
+     0
+    ],
+    "zoe": [
+     -5,
+     0,
+     25
+    ],
+    "dex": [
+     5,
+     0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "worried",
+     "at": "w1"
+    },
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 0.8,
+     "dur": 0.12,
+     "at": "w1",
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 1.0,
+     "dur": 0.25,
+     "at": "w1+0.35",
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "sfx",
+     "name": "ui_pop",
+     "gain": 0.45,
+     "at": "w1"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "cover",
+     "face": "grin",
+     "at": "w5"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "facepalm",
+     "face": "grin",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "not_shown": {
+    "sneezing": "a tiny squeak and the kids giggle",
+    "hamster": "a tiny squeak and the kids giggle"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": [
+      "zoe",
+      "noob",
+      "dex"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Huss.",
+   "set": "school_front",
+   "place": {
+    "noob": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 0.8,
+     "dur": 0.12,
+     "at": "w0",
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 1.0,
+     "dur": 0.25,
+     "at": "w0+0.35",
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "sfx",
+     "name": "ui_pop",
+     "gain": 0.45,
+     "at": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I'm Noob, and I'm the weakest kid in town.",
+   "set": "school_front",
+   "place": {
+    "noob": [
+     0,
+     1.5,
+     0
+    ],
+    "kai": [
+     -5.5,
+     0,
+     25
+    ],
+    "ben": [
+     5.5,
+     0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "wave",
+     "at": "w1",
+     "face": "happy"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "sad",
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "smug",
+     "at": "w5"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "flex_l",
+     "face": "smug",
+     "at": "w5"
+    }
+   ],
+   "sizes": {
+    "kai": 1.5,
+    "ben": 1.4
+   },
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": [
+      "kai",
+      "noob",
+      "ben"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I can't even lift my backpack.",
+   "set": "school_front",
+   "place": {
+    "noob": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "pain",
+     "at": "w2"
+    },
+    {
+     "who": "noob",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "sob",
+     "at": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "backpack",
+     "name": "backpack",
+     "pos": [
+      0,
+      3.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "not_shown": {
+    "lift": "he heaves at it and it doesn't budge"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "noob",
+      "prop:backpack"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "My best friend Pip has the second loudest huss at school.",
+   "set": "school_front",
+   "place": {
+    "pip": [
+     -2.6,
+     1.5,
+     20
+    ],
+    "noob": [
+     2.6,
+     1.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "wave",
+     "at": "w3",
+     "face": "happy"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w7"
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": "w7"
+    },
+    {
+     "who": "pip",
+     "do": "grow",
+     "to": 1.4,
+     "dur": 0.35,
+     "at": "w7",
+     "sfx": false
+    },
+    {
+     "who": "pip",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w7"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "not_shown": {
+    "second": "Pip's big huss"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "pip",
+      "noob"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "pip",
+     "size": "medium",
+     "height": "ground",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "He says he'll never leave me behind.",
+   "set": "school_front",
+   "place": {
+    "pip": [
+     -2.6,
+     1.5,
+     20
+    ],
+    "noob": [
+     2.6,
+     1.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "nod",
+     "at": "w3"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "love",
+     "at": "w4"
+    }
+   ],
+   "sizes": {
+    "pip": 1.4
+   },
+   "life": [
+    1,
+    1
+   ],
+   "not_shown": {
+    "says": "Pip talks to him",
+    "behind": "Pip promises, Noob smiles"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": [
+      "pip",
+      "noob"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "But there's one rule nobody remembers.",
+   "set": "school_front",
+   "place": {
+    "noob": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "think",
+     "face": "sus",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "rule": "Noob thinks of it",
+    "remembers": "Noob thinks of it"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "If somebody husses back at you, their strength becomes yours.",
+   "set": "school_front",
+   "place": {
+    "lily": [
+     -3.0,
+     1.5,
+     -50
+    ],
+    "dex": [
+     3.0,
+     1.5,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "happy",
+     "at": "w0"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w0"
+    },
+    {
+     "who": "lily",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w0"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "dex",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "dex",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w2"
+    },
+    {
+     "who": "lily",
+     "do": "grow",
+     "to": 1.6,
+     "dur": 0.5,
+     "at": "w7"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "shock",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "dex"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "lily",
+     "size": "medium",
+     "height": "ground",
+     "az": -25,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The loudest huss in town belongs to the mayor.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     0,
+     -10,
+     0
+    ],
+    "kai": [
+     -7,
+     2,
+     25
+    ],
+    "lily": [
+     7,
+     2,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "smug",
+     "at": "w8"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w8"
+    }
+   ],
+   "frames": [
+    {
+     "name": "tower",
+     "pos": [
+      0,
+      -25,
+      0
+     ],
+     "size": [
+      12,
+      10,
+      46
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "loudest": "the mayor takes the stage"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:tower",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "When he husses, the windows shake and he grows as tall as the clock tower.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     0,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "furious",
+     "at": "w2"
+    },
+    {
+     "who": "mayor",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "mayor",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w2"
+    },
+    {
+     "who": "mayor",
+     "do": "sfx",
+     "name": "metal_heavy",
+     "gain": 0.6,
+     "at": "w5"
+    },
+    {
+     "who": "mayor",
+     "do": "grow",
+     "to": 7.0,
+     "dur": 1.0,
+     "at": "w8"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hips",
+     "face": "evil",
+     "at": "w8"
+    }
+   ],
+   "frames": [
+    {
+     "name": "tower",
+     "pos": [
+      0,
+      -25,
+      0
+     ],
+     "size": [
+      12,
+      10,
+      46
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "windows": "the camera shakes with the huss",
+    "shake": "the camera shakes"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w5"
+    },
+    {
+     "at": "w8+0.6",
+     "on": [
+      "mayor",
+      "prop:tower"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "pose_at": "w8+1.1"
+    }
+   ]
+  },
+  {
+   "text": "Last Friday, he pointed at my dad.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     -5,
+     -8,
+     30
+    ],
+    "dad": [
+     4,
+     2,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "point",
+     "xy": [
+      4,
+      2
+     ],
+     "face": "evil",
+     "at": "w3"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "friday": "the town square on huss day"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w6",
+     "on": "dad",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "Dad hussed as hard as he could.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     -5,
+     -8,
+     30
+    ],
+    "dad": [
+     4,
+     2,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "furious",
+     "at": "w1"
+    },
+    {
+     "who": "dad",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "dad",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w1"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "ground",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "It came out cracked.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     -5,
+     -8,
+     30
+    ],
+    "dad": [
+     4,
+     2,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "worried",
+     "at": "w2"
+    },
+    {
+     "who": "dad",
+     "do": "sfx",
+     "name": "ui_error",
+     "gain": 0.5,
+     "at": "w2"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "not_shown": {
+    "cracked": "his huss breaks and he covers his mouth"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "The mayor laughed, and Dad got launched into the sky.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     -5,
+     -8,
+     30
+    ],
+    "dad": [
+     4,
+     2,
+     -30
+    ],
+    "noob": [
+     8.5,
+     4,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hips",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "mayor",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "terror",
+     "at": "w6"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6"
+    },
+    {
+     "who": "dad",
+     "do": "fly",
+     "h": 90,
+     "dur": 1.0,
+     "at": "w6"
+    },
+    {
+     "who": "dad",
+     "do": "sfx",
+     "name": "whoosh",
+     "gain": 0.7,
+     "at": "w6"
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "scream",
+     "at": "w6+0.3"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "laughed": "the mayor's big laughing face"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w6",
+     "on": {
+      "x": 5,
+      "y": 3,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So I practiced every night.",
+   "set": "bedroom",
+   "place": {
+    "noob": [
+     0,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "furious",
+     "at": "w2"
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "Huss in the mirror.",
+   "set": "bedroom",
+   "place": {
+    "noob": [
+     0,
+     -6.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 0.8,
+     "dur": 0.12,
+     "at": "w0",
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 1.0,
+     "dur": 0.25,
+     "at": "w0+0.35",
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "sfx",
+     "name": "ui_pop",
+     "gain": 0.45,
+     "at": "w0"
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Huss at the dinner table.",
+   "set": "dining_room",
+   "place": {
+    "noob": [
+     -2.0,
+     -1.0,
+     15
+    ],
+    "mom": [
+     3.0,
+     -1.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 0.8,
+     "dur": 0.12,
+     "at": "w0",
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 1.0,
+     "dur": 0.25,
+     "at": "w0+0.35",
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "sfx",
+     "name": "ui_pop",
+     "gain": 0.45,
+     "at": "w0"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "sus",
+     "at": "w2"
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "noob",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Huss under my blanket so Mom wouldn't hear.",
+   "set": "bedroom",
+   "place": {
+    "noob": [
+     -8.6,
+     -3.6,
+     0
+    ],
+    "mom": [
+     5,
+     0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "sleep",
+     "on": "bed",
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "sfx",
+     "name": "ui_pop",
+     "gain": 0.4,
+     "at": "w0"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hips",
+     "face": "sus",
+     "at": "w5"
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "hear": "Mom peeks in",
+    "huss": "a muffled pop from under the blanket"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w5",
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "It didn't work.",
+   "set": "bedroom",
+   "place": {
+    "noob": [
+     0,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "facepalm",
+     "face": "sad",
+     "at": "w1"
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "work": "he gives up, sad"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "My huss got even squeakier.",
+   "set": "bedroom",
+   "place": {
+    "noob": [
+     0,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "worried",
+     "at": "w1"
+    },
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 0.8,
+     "dur": 0.12,
+     "at": "w1",
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 1.0,
+     "dur": 0.25,
+     "at": "w1+0.35",
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "sfx",
+     "name": "ui_pop",
+     "gain": 0.45,
+     "at": "w1"
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "worried",
+     "at": "w4"
+    },
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 0.8,
+     "dur": 0.12,
+     "at": "w4",
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 1.0,
+     "dur": 0.25,
+     "at": "w4+0.35",
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "sfx",
+     "name": "ui_pop",
+     "gain": 0.45,
+     "at": "w4"
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Then Friday came.",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     4.0,
+     -5
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0
+   },
+   "frames": [
+    {
+     "name": "tower",
+     "pos": [
+      0,
+      -25,
+      0
+     ],
+     "size": [
+      12,
+      10,
+      46
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "friday": "huss day in the square, the giant mayor waiting"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:tower",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The whole town stood in the square, chanting HUSS!",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     4.0,
+     -5
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w8"
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": "w8"
+    },
+    {
+     "who": "doctor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w8"
+    },
+    {
+     "who": "doctor",
+     "do": "hop",
+     "at": "w8"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w8"
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": "w8"
+    },
+    {
+     "who": "pip",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w8"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w8"
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": "w8"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0
+   },
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lunch",
+      "doctor",
+      "pip",
+      "noob",
+      "mom"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": [
+      "pip",
+      "noob",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     4.0,
+     -5
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0
+   },
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "doctor",
+      "pip"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     4.0,
+     -5
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0
+   },
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "One by one, everybody hussed.",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     4.0,
+     -5
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w0+0.00"
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": "w0+0.00"
+    },
+    {
+     "who": "lunch",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w0+0.00"
+    },
+    {
+     "who": "doctor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w0+0.35"
+    },
+    {
+     "who": "doctor",
+     "do": "hop",
+     "at": "w0+0.35"
+    },
+    {
+     "who": "doctor",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w0+0.35"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w0+0.70"
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": "w0+0.70"
+    },
+    {
+     "who": "pip",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w0+0.70"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w0+1.05"
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": "w0+1.05"
+    },
+    {
+     "who": "mom",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w0+1.05"
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0
+   },
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lunch",
+      "doctor",
+      "pip",
+      "noob",
+      "mom"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The lunch lady.",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     4.0,
+     -5
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "lunch",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lunch",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     4.0,
+     -5
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "lunch",
+     "do": "grow",
+     "to": 1.3,
+     "dur": 0.35,
+     "at": 0,
+     "sfx": false
+    },
+    {
+     "who": "lunch",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lunch",
+     "size": "medium",
+     "height": "ground",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "The doctor.",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     4.0,
+     -5
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "doctor",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0
+   },
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "doctor": "the doctor in his white coat"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "doctor",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     4.0,
+     -5
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "doctor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "grow",
+     "to": 1.3,
+     "dur": 0.35,
+     "at": 0,
+     "sfx": false
+    },
+    {
+     "who": "doctor",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "doctor",
+     "size": "medium",
+     "height": "ground",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Pip.",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     4.0,
+     -5
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     4.0,
+     -5
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "grow",
+     "to": 1.25,
+     "dur": 0.35,
+     "at": 0,
+     "sfx": false
+    },
+    {
+     "who": "pip",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pip",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     4.0,
+     -5
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "grow",
+     "to": 1.5,
+     "dur": 0.35,
+     "at": 0,
+     "sfx": false
+    },
+    {
+     "who": "pip",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0,
+    "pip": 1.25
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pip",
+     "size": "medium",
+     "height": "ground",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     4.0,
+     -5
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "grow",
+     "to": 1.75,
+     "dur": 0.35,
+     "at": 0,
+     "sfx": false
+    },
+    {
+     "who": "pip",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0,
+    "pip": 1.5
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "pip",
+      "noob"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then it was my turn.",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     4.0,
+     -5
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "walk",
+     "to": [
+      15.0,
+      7.5
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0,
+    "pip": 1.75
+   },
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "turn": "Noob steps out of the line"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "I opened my mouth.",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     7.5,
+     0
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "scream",
+     "at": "w1"
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0,
+    "pip": 1.75
+   },
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "mouth": "his scream face"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Huss.",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     7.5,
+     0
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 0.8,
+     "dur": 0.12,
+     "at": "w0",
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 1.0,
+     "dur": 0.25,
+     "at": "w0+0.35",
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "sfx",
+     "name": "ui_pop",
+     "gain": 0.45,
+     "at": "w0"
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0,
+    "pip": 1.75
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "Silence.",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     7.5,
+     0
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "face",
+     "face": "blank",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "face",
+     "face": "blank",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "blank",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "blank",
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0,
+    "pip": 1.75
+   },
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "silence": "everyone stares, blank"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lunch",
+      "doctor",
+      "pip",
+      "noob",
+      "mom"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The mayor smiled and said, \"Launch him.\"",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     7.5,
+     0
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    },
+    {
+     "who": "mayor",
+     "do": "point",
+     "xy": [
+      15.0,
+      7.5
+     ],
+     "face": "evil",
+     "at": "w5"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "terror",
+     "at": "w6"
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0,
+    "pip": 1.75
+   },
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "launch": "the mayor points: launch him",
+    "said": "he points and says it"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "That's when I saw the microphone behind his back.",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     7.5,
+     0
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "point",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0,
+    "pip": 1.75
+   },
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      -5.5,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "behind": "the mic stand hidden behind the giant mayor"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "prop:microphone",
+     "size": "medium",
+     "height": "chest",
+     "az": -30
+    }
+   ]
+  },
+  {
+   "text": "The mayor's huss was never loud.",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     7.5,
+     0
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "worried",
+     "at": "w4"
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0,
+    "pip": 1.75
+   },
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      -5.5,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "loud": "the mayor looks worried: caught"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "It was the microphone.",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     7.5,
+     0
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0,
+    "pip": 1.75
+   },
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      -5.5,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:microphone",
+     "size": "close",
+     "height": "chest",
+     "az": -25
+    }
+   ]
+  },
+  {
+   "text": "I grabbed it and smashed it on the ground.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     -1.5,
+     -9.5,
+     50
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1"
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4"
+    },
+    {
+     "who": "noob",
+     "do": "sfx",
+     "name": "metal_heavy",
+     "gain": 0.9,
+     "at": "w4+0.3"
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0,
+    "pip": 1.75
+   },
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      -5.5,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.5,
+     "path": [
+      [
+       0,
+       -5.5,
+       -11.0,
+       0,
+       0,
+       0
+      ],
+      [
+       "w4",
+       -5.5,
+       -11.0,
+       0,
+       0,
+       0
+      ],
+      [
+       "w4+0.3",
+       -5.5,
+       -11.0,
+       0,
+       0,
+       90
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "grabbed": "Noob runs at it and knocks it over",
+    "ground": "it crashes down"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "noob",
+      "prop:microphone"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "noob",
+      "prop:microphone"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": -20,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The mayor hussed again.",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     7.5,
+     0
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "furious",
+     "at": "w2"
+    },
+    {
+     "who": "mayor",
+     "do": "hop",
+     "at": "w2"
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0,
+    "pip": 1.75
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "It came out tiny.",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     7.5,
+     0
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "mayor",
+     "do": "sfx",
+     "name": "ui_pop",
+     "gain": 0.4,
+     "at": "w3"
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0,
+    "pip": 1.75
+   },
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "tiny": "a tiny pop comes out"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Huss.",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     7.5,
+     0
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "mayor",
+     "do": "grow",
+     "to": 2.4000000000000004,
+     "dur": 0.12,
+     "at": "w0",
+     "sfx": false
+    },
+    {
+     "who": "mayor",
+     "do": "grow",
+     "to": 3.0,
+     "dur": 0.25,
+     "at": "w0+0.35",
+     "sfx": false
+    },
+    {
+     "who": "mayor",
+     "do": "sfx",
+     "name": "ui_pop",
+     "gain": 0.45,
+     "at": "w0"
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0,
+    "pip": 1.75
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He shrank back to normal size.",
+   "set": "town_square",
+   "place": {
+    "lunch": [
+     -3.0,
+     3.0,
+     10
+    ],
+    "doctor": [
+     2.5,
+     4.0,
+     5
+    ],
+    "pip": [
+     8.5,
+     3.0,
+     0
+    ],
+    "noob": [
+     15.0,
+     7.5,
+     0
+    ],
+    "mom": [
+     20.5,
+     3.0,
+     -10
+    ],
+    "mayor": [
+     -15,
+     -6.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "grow",
+     "to": 1.0,
+     "dur": 0.8,
+     "at": "w1"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "terror",
+     "at": "w1"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "sizes": {
+    "mayor": 3.0,
+    "pip": 1.75
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mayor",
+      "noob"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then Pip stepped next to me and hussed back at me.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     -6.0,
+     0
+    ],
+    "pip": [
+     -15,
+     -4.5,
+     -90
+    ],
+    "mom": [
+     9.5,
+     -2.0,
+     25
+    ],
+    "mayor": [
+     15,
+     -9,
+     30
+    ],
+    "lunch": [
+     -12,
+     4,
+     15
+    ],
+    "doctor": [
+     -6,
+     6,
+     5
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "walk",
+     "to": [
+      -9.0,
+      -4.5
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w7"
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": "w7"
+    },
+    {
+     "who": "pip",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w7"
+    }
+   ],
+   "sizes": {
+    "pip": 1.75
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pip",
+     "size": "medium",
+     "height": "chest",
+     "az": -50,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w7",
+     "on": [
+      "pip",
+      "noob"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     -6.0,
+     0
+    ],
+    "pip": [
+     -9.0,
+     -4.5,
+     -50
+    ],
+    "mom": [
+     9.5,
+     -2.0,
+     25
+    ],
+    "mayor": [
+     15,
+     -9,
+     30
+    ],
+    "lunch": [
+     -12,
+     4,
+     15
+    ],
+    "doctor": [
+     -6,
+     6,
+     5
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "pip": 1.75
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I got taller.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     -6.0,
+     0
+    ],
+    "pip": [
+     -9.0,
+     -4.5,
+     -50
+    ],
+    "mom": [
+     9.5,
+     -2.0,
+     25
+    ],
+    "mayor": [
+     15,
+     -9,
+     30
+    ],
+    "lunch": [
+     -12,
+     4,
+     15
+    ],
+    "doctor": [
+     -6,
+     6,
+     5
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 1.6,
+     "dur": 0.5,
+     "at": "w2"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "sizes": {
+    "pip": 1.75
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mom hussed.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     -6.0,
+     0
+    ],
+    "pip": [
+     -9.0,
+     -4.5,
+     -50
+    ],
+    "mom": [
+     9.5,
+     -2.0,
+     25
+    ],
+    "mayor": [
+     15,
+     -9,
+     30
+    ],
+    "lunch": [
+     -12,
+     4,
+     15
+    ],
+    "doctor": [
+     -6,
+     6,
+     5
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "furious",
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "grow",
+     "to": 1.3,
+     "dur": 0.35,
+     "at": "w1",
+     "sfx": false
+    },
+    {
+     "who": "mom",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w1"
+    }
+   ],
+   "sizes": {
+    "pip": 1.75,
+    "noob": 1.6
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     -6.0,
+     0
+    ],
+    "pip": [
+     -9.0,
+     -4.5,
+     -50
+    ],
+    "mom": [
+     9.5,
+     -2.0,
+     25
+    ],
+    "mayor": [
+     15,
+     -9,
+     30
+    ],
+    "lunch": [
+     -12,
+     4,
+     15
+    ],
+    "doctor": [
+     -6,
+     6,
+     5
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "pip": 1.75,
+    "noob": 1.6,
+    "mom": 1.3
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": -25,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I got bigger.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     -6.0,
+     0
+    ],
+    "pip": [
+     -9.0,
+     -4.5,
+     -50
+    ],
+    "mom": [
+     9.5,
+     -2.0,
+     25
+    ],
+    "mayor": [
+     15,
+     -9,
+     30
+    ],
+    "lunch": [
+     -12,
+     4,
+     15
+    ],
+    "doctor": [
+     -6,
+     6,
+     5
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 2.4,
+     "dur": 0.5,
+     "at": "w2"
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "joy",
+     "at": "w2"
+    }
+   ],
+   "sizes": {
+    "pip": 1.75,
+    "noob": 1.6,
+    "mom": 1.3
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then the whole town hussed with me.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     -7.0,
+     0
+    ],
+    "pip": [
+     -11,
+     3.0,
+     20
+    ],
+    "mom": [
+     11,
+     3.0,
+     -20
+    ],
+    "lunch": [
+     -15,
+     7,
+     15
+    ],
+    "doctor": [
+     -5,
+     8,
+     5
+    ],
+    "kai": [
+     2,
+     8,
+     -5
+    ],
+    "lily": [
+     15,
+     7,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w4"
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "pip",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w4"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w4"
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "lunch",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w4"
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "doctor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w4"
+    },
+    {
+     "who": "doctor",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w4"
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w4"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w6"
+    },
+    {
+     "who": "noob",
+     "do": "hop",
+     "at": "w6"
+    },
+    {
+     "who": "noob",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w6"
+    }
+   ],
+   "sizes": {
+    "pip": 1.75,
+    "mom": 1.3,
+    "noob": 2.4
+   },
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "pip",
+      "doctor",
+      "kai",
+      "mom"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     -7.0,
+     0
+    ],
+    "pip": [
+     -11,
+     3.0,
+     20
+    ],
+    "mom": [
+     11,
+     3.0,
+     -20
+    ],
+    "lunch": [
+     -15,
+     7,
+     15
+    ],
+    "doctor": [
+     -5,
+     8,
+     5
+    ],
+    "kai": [
+     2,
+     8,
+     -5
+    ],
+    "lily": [
+     15,
+     7,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "lunch",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 3.4,
+     "dur": 0.35,
+     "at": 0,
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "pip": 1.75,
+    "mom": 1.3,
+    "noob": 2.4
+   },
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "doctor",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     -7.0,
+     0
+    ],
+    "pip": [
+     -11,
+     3.0,
+     20
+    ],
+    "mom": [
+     11,
+     3.0,
+     -20
+    ],
+    "lunch": [
+     -15,
+     7,
+     15
+    ],
+    "doctor": [
+     -5,
+     8,
+     5
+    ],
+    "kai": [
+     2,
+     8,
+     -5
+    ],
+    "lily": [
+     15,
+     7,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "lunch",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 4.4,
+     "dur": 0.35,
+     "at": 0,
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "pip": 1.75,
+    "mom": 1.3,
+    "noob": 3.4
+   },
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "wide",
+     "height": "ground",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "HUSS!",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     -7.0,
+     0
+    ],
+    "pip": [
+     -11,
+     3.0,
+     20
+    ],
+    "mom": [
+     11,
+     3.0,
+     -20
+    ],
+    "lunch": [
+     -15,
+     7,
+     15
+    ],
+    "doctor": [
+     -5,
+     8,
+     5
+    ],
+    "kai": [
+     2,
+     8,
+     -5
+    ],
+    "lily": [
+     15,
+     7,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "lunch",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 5.4,
+     "dur": 0.35,
+     "at": 0,
+     "sfx": false
+    },
+    {
+     "who": "noob",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": 0
+    }
+   ],
+   "sizes": {
+    "pip": 1.75,
+    "mom": 1.3,
+    "noob": 4.4
+   },
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "noob",
+      "pip",
+      "mom"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I grew as tall as the clock tower.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     -7.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "grow",
+     "to": 9.0,
+     "dur": 1.0,
+     "at": "w1"
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "smug",
+     "at": "w3"
+    }
+   ],
+   "sizes": {
+    "noob": 5.4
+   },
+   "frames": [
+    {
+     "name": "tower",
+     "pos": [
+      0,
+      -25,
+      0
+     ],
+     "size": [
+      12,
+      10,
+      46
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "noob",
+      "prop:tower"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "pose_at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "And this time, the mayor got launched.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     6,
+     2,
+     -20
+    ],
+    "pip": [
+     -4,
+     3,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "point",
+     "face": "smug",
+     "at": "w4"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "terror",
+     "at": "w6"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6"
+    },
+    {
+     "who": "mayor",
+     "do": "fly",
+     "h": 90,
+     "dur": 1.0,
+     "at": "w6"
+    },
+    {
+     "who": "mayor",
+     "do": "sfx",
+     "name": "whoosh",
+     "gain": 0.7,
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w6",
+     "on": {
+      "x": 6,
+      "y": 2,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Up went the mayor, and down from the sky fell my dad.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     0,
+     -2,
+     0
+    ],
+    "dad": [
+     3,
+     2,
+     -15
+    ],
+    "noob": [
+     -3,
+     3,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "terror",
+     "at": "w0"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0"
+    },
+    {
+     "who": "mayor",
+     "do": "fly",
+     "h": 90,
+     "dur": 1.0,
+     "at": "w0"
+    },
+    {
+     "who": "mayor",
+     "do": "sfx",
+     "name": "whoosh",
+     "gain": 0.7,
+     "at": "w0"
+    },
+    {
+     "who": "dad",
+     "do": "land",
+     "dur": 0.8,
+     "at": "w9-0.4"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w9"
+    },
+    {
+     "who": "dad",
+     "do": "sfx",
+     "name": "bodyfall",
+     "gain": 0.8,
+     "at": "w9+0.4"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "joy",
+     "at": "w11"
+    }
+   ],
+   "flying": {
+    "dad": 40
+   },
+   "life": [
+    1,
+    0
+   ],
+   "not_shown": {
+    "fell": "Dad comes down out of the sky and lands"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -2,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w9+0.3",
+     "on": [
+      "dad",
+      "noob"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "pose_at": "w11+0.7"
+    }
+   ]
+  },
+  {
+   "text": "Now every Friday, the whole town husses together.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     2,
+     0
+    ],
+    "dad": [
+     5.5,
+     1,
+     -20
+    ],
+    "mom": [
+     -5.5,
+     1,
+     20
+    ],
+    "pip": [
+     -11,
+     3,
+     25
+    ],
+    "kai": [
+     11,
+     3,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w6"
+    },
+    {
+     "who": "noob",
+     "do": "hop",
+     "at": "w6"
+    },
+    {
+     "who": "noob",
+     "do": "sfx",
+     "name": "punch",
+     "gain": 0.35,
+     "at": "w6"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w6"
+    },
+    {
+     "who": "dad",
+     "do": "hop",
+     "at": "w6"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w6"
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": "w6"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w6"
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": "w6"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w6"
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "not_shown": {
+    "friday": "the whole town in the square, every week"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "noob",
+      "dad",
+      "mom",
+      "pip",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And somewhere up in the sky, you can still hear a sneezing hamster.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     0,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "worried",
+     "at": "w11"
+    },
+    {
+     "who": "mayor",
+     "do": "grow",
+     "to": 0.8,
+     "dur": 0.12,
+     "at": "w11",
+     "sfx": false
+    },
+    {
+     "who": "mayor",
+     "do": "grow",
+     "to": 1.0,
+     "dur": 0.25,
+     "at": "w11+0.35",
+     "sfx": false
+    },
+    {
+     "who": "mayor",
+     "do": "sfx",
+     "name": "ui_pop",
+     "gain": 0.45,
+     "at": "w11"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "cry",
+     "at": 0
+    }
+   ],
+   "flying": {
+    "mayor": 22
+   },
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "hear": "his tiny squeaky huss with a pop",
+    "hamster": "his tiny squeak"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w11",
+     "on": "mayor",
+     "size": "close",
+     "height": "ground",
+     "az": 15
+    }
+   ]
+  }
+ ]
+}

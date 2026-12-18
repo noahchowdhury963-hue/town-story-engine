@@ -1,0 +1,17 @@
+{
+  "name": "noob",
+  "role": "main kid (Noob), classic Roblox noob look",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#F5CD30",
+    "torso": "#0D69AC",
+    "left_arm": "#F5CD30",
+    "right_arm": "#F5CD30",
+    "left_leg": "#A4BD47",
+    "right_leg": "#A4BD47"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [],
+  "shirt": null,
+  "pants": null
+}

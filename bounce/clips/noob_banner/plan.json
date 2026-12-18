@@ -1,0 +1,127 @@
+{
+ "cast": {
+  "noob": "noob",
+  "pip": "remy",
+  "lily": "lily",
+  "mia": "mia",
+  "kai": "kai"
+ },
+ "anim_style": "smooth",
+ "cam_style": "cine",
+ "face_set": "altiwyre",
+ "belly": false,
+ "beats": [
+  {
+   "text": "Noob and friends in town.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     1.8,
+     -5
+    ],
+    "pip": [
+     -3.4,
+     0.2,
+     8
+    ],
+    "lily": [
+     3.4,
+     0.2,
+     -8
+    ],
+    "kai": [
+     -6.6,
+     -1.2,
+     12
+    ],
+    "mia": [
+     6.6,
+     -1.2,
+     -12
+    ]
+   },
+   "life": [
+    2,
+    0
+   ],
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "point",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "wave",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hips",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "kai",
+      "pip",
+      "noob",
+      "lily",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+# your private stuff
+keys.env
+# settings.json is kept: it holds the NoobRants house style (no keys in it)
+# made while rendering
+__pycache__/
+# finished renders are too big; keep each clip's plan, script and voice so it can be drawn again
+bounce/clips/*/segs/
+bounce/clips/*/frames/
+bounce/clips/*/compare/
+bounce/clips/*/*.mp4
+bounce/clips/*/*.jpg
+bounce/clips/*/*.png
+bounce/clips/*/audio/*.wav
+bounce/out/
+cast_lineup.png
+*.log
+
+# your own recording notes
+FILMING_NOTES.md

@@ -1,0 +1,10 @@
+{
+  "use": "the town square: big clock tower with a clock and bell, stone steps up to its door, shops around a plaza, benches, lamps (day)",
+  "look": "day",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-24, -12, 24, 10],
+  "regions": [[[-55, -23, 55, 11], "concrete"]],
+  "lanes": [[-60, 6.0, 60, 6.0], [-60, -9.0, 60, -9.0]],
+  "spots": [[-22, 2, 60], [22, 3, -60], [-30, -6, 30]]
+}

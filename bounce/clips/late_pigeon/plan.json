@@ -1,0 +1,5499 @@
+{
+ "cast": {
+  "noob": "noob",
+  "pip": "remy",
+  "mom": "mom",
+  "gary": "gary",
+  "kai": "kai",
+  "mayor": "mayor",
+  "dex": "dex",
+  "lily": "lily",
+  "theo": "theo",
+  "zoe": "zoe",
+  "doctor": "doctor",
+  "doctor_suit": "doctor_suit",
+  "dad": "dad"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, if you're late, you turn into a pigeon.",
+   "set": "school_front",
+   "place": {
+    "dex": [
+     14,
+     1.5,
+     90
+    ],
+    "lily": [
+     -6,
+     2.5,
+     20
+    ],
+    "theo": [
+     -10,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "run",
+     "to": [
+      -2,
+      1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    },
+    {
+     "who": "dex",
+     "do": "turkey",
+     "id": "dexp",
+     "at": "w9"
+    },
+    {
+     "who": "lily",
+     "do": "shock",
+     "at": "w9+0.2"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "scream",
+     "at": "w9+0.3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dexp",
+     "at": [
+      0,
+      1.5,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.5,
+     "trail": "dex",
+     "show": "w9",
+     "walk": [
+      [
+       "w9+0.3",
+       -3,
+       3
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w5",
+     0.7
+    ],
+    [
+     "ding",
+     "w6",
+     0.6
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "dex",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w9",
+     "on": {
+      "x": -1,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Kai was eight seconds late for school. Poof. Feathers.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     12,
+     1.0,
+     90
+    ],
+    "zoe": [
+     8,
+     4.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      0,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "terror",
+     "at": "w2"
+    },
+    {
+     "who": "kai",
+     "do": "turkey",
+     "id": "kaip",
+     "at": "w7"
+    },
+    {
+     "who": "zoe",
+     "do": "shock",
+     "at": "w7+0.2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "kaip",
+     "at": [
+      0,
+      1.0,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.5,
+     "trail": "kai",
+     "show": "w7",
+     "pecks": [
+      "w8+0.2"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "not_shown": {
+    "feathers": "the poof's sparkle burst and the pigeon"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "follow": true
+    },
+    {
+     "at": "w2",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w7",
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The bus driver was late once, and now a pigeon drives the bus.",
+   "set": "school_front",
+   "place": {
+    "theo": [
+     -4,
+     2.5,
+     20
+    ],
+    "lily": [
+     4,
+     2.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "shock",
+     "at": "w9"
+    },
+    {
+     "who": "lily",
+     "do": "point",
+     "xy": [
+      -10,
+      -9.5
+     ],
+     "at": "w10"
+    }
+   ],
+   "props": [
+    {
+     "bus": true,
+     "name": "bus",
+     "pos": [
+      -46,
+      -9.5
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -46,
+       -9.5,
+       0
+      ],
+      [
+       "w6",
+       -22,
+       -9.5,
+       0
+      ]
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "driver",
+     "at": [
+      -30.5,
+      -9.5,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.7,
+     "z": 6.45,
+     "walk": [
+      [
+       0,
+       -6.5,
+       -9.5
+      ]
+     ],
+     "speed": 13.4,
+     "pecks": [
+      "w9"
+     ]
+    }
+   ],
+   "not_shown": {
+    "driver": "the pigeon riding the bus is the driver"
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -20,
+      "y": -9.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": {
+      "x": -6.5,
+      "y": -9.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w11",
+     "on": "theo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Every pigeon in the park used to be a person. Some of them were dentists.",
+   "set": "park",
+   "place": {
+    "doctor": [
+     3,
+     1.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "doctor",
+     "do": "face",
+     "face": "sad",
+     "at": "w9"
+    },
+    {
+     "who": "doctor",
+     "do": "turkey",
+     "id": "docp",
+     "at": "w13"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "f3_0",
+     "at": [
+      -6.288848949794607,
+      2.353833802367615,
+      -46.81614004269147
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w8+0.3",
+      "w8+0.0"
+     ],
+     "walk": [
+      [
+       "w0",
+       -4.653575349053308,
+       2.26153081522468
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f3_1",
+     "at": [
+      1.218831402241758,
+      -0.46604716803760393,
+      78.17329413663492
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w8+0.5",
+      "w4+0.2"
+     ],
+     "walk": [
+      [
+       "w0",
+       0.1465194237484444,
+       -1.5111800389789456
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f3_2",
+     "at": [
+      10.22005132255218,
+      1.119493767097703,
+      -174.54717456021808
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.1",
+      "w8+0.0"
+     ],
+     "walk": [
+      [
+       "w0",
+       11.514333367485238,
+       0.427788774283693
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f3_3",
+     "at": [
+      2.273988375453456,
+      5.361252956319618,
+      -40.460909179697836
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w4+0.2",
+      "w8+0.3"
+     ],
+     "walk": [
+      [
+       "w0",
+       3.7894550168056225,
+       4.153615885512249
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f3_4",
+     "at": [
+      -8.736747355183947,
+      -0.26410447013490135,
+      167.57285000335304
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w4+0.5",
+      "w4+0.3"
+     ],
+     "walk": [
+      [
+       "w4",
+       -8.440656414025698,
+       -0.16179521516656892
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f3_5",
+     "at": [
+      -2.218179240658559,
+      -0.1409081873773479,
+      -58.76459594433332
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.5",
+      "w8+0.4"
+     ],
+     "walk": [
+      [
+       "w0",
+       -1.4237157593325294,
+       -0.6617373218572667
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f3_6",
+     "at": [
+      1.0023826190285625,
+      2.5756448250477018,
+      -142.53270851839986
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w8+0.1",
+      "w8+0.2"
+     ],
+     "walk": [
+      [
+       "w0",
+       -0.7437750723905201,
+       3.6374722903157424
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f3_7",
+     "at": [
+      11.755344358117952,
+      -1.2918552551221731,
+      108.21431565270069
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w4+0.5",
+      "w0+0.2"
+     ],
+     "walk": [
+      [
+       "w4",
+       13.246412456630758,
+       -2.6592850717335432
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f3_8",
+     "at": [
+      2.748780684763407,
+      -1.6404780520317104,
+      78.63857188146585
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w4+0.3",
+      "w4+0.3"
+     ],
+     "walk": [
+      [
+       "w0",
+       1.987460898668763,
+       -2.909565937915475
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f3_9",
+     "at": [
+      2.394307411118417,
+      -1.7489779025974581,
+      -108.94145168576901
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w4+0.2",
+      "w4+0.1"
+     ],
+     "walk": [
+      [
+       "w0",
+       4.313852521218299,
+       -2.229536432529573
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f3_10",
+     "at": [
+      -3.3552818372262543,
+      -0.8933916153514607,
+      130.2146504521677
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w4+0.3",
+      "w8+0.2"
+     ],
+     "walk": [
+      [
+       "w8",
+       -2.631398489736985,
+       -2.0856731382485076
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f3_11",
+     "at": [
+      11.349200238100511,
+      4.492096275510002,
+      -82.33177248217942
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w8+0.4",
+      "w0+0.6"
+     ],
+     "walk": [
+      [
+       "w4",
+       13.260389503895052,
+       4.55547815535362
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f3_12",
+     "at": [
+      1.1623312244846922,
+      -1.9083401090862475,
+      -30.52427623060248
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w8+0.2",
+      "w4+0.4"
+     ],
+     "walk": [
+      [
+       "w8",
+       -0.3045951100132216,
+       -1.5077415616125238
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f3_13",
+     "at": [
+      -4.021179831102415,
+      0.8233268665839066,
+      150.24189507162356
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w8+0.4",
+      "w8+0.3"
+     ],
+     "walk": [
+      [
+       "w8",
+       -5.778872616519227,
+       1.351387795046037
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "docp",
+     "at": [
+      3,
+      1.5,
+      -20
+     ],
+     "style": "pigeon",
+     "scale": 0.45,
+     "show": "w13"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "person": "the pigeons and the dentist about to poof",
+    "dentists": "the doctor in a white coat poofs"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 2,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": {
+      "x": -4,
+      "y": 3,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "doctor",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w13",
+     "on": {
+      "x": 3,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I'm Noob, and I am slow. The slowest walker in town.",
+   "set": "school_front",
+   "place": {
+    "noob": [
+     6,
+     1.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "walk",
+     "to": [
+      1.5,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "happy",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    4,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "noob",
+     "size": "wide",
+     "height": "ground",
+     "az": 30
+    },
+    {
+     "at": "w8",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "Every morning, my mom drives me to school, and every morning we make it with one second left.",
+   "set": "school_front",
+   "place": {
+    "noob": [
+     -1,
+     -6.5,
+     0
+    ],
+    "mom": [
+     -6,
+     -6.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "show",
+     "at": "w11"
+    },
+    {
+     "who": "mom",
+     "do": "show",
+     "at": "w11"
+    },
+    {
+     "who": "noob",
+     "do": "run",
+     "to": [
+      3,
+      0
+     ],
+     "at": "w12"
+    },
+    {
+     "who": "mom",
+     "do": "wave",
+     "at": "w13"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "happy",
+     "at": "w17"
+    }
+   ],
+   "props": [
+    {
+     "prop": "car",
+     "name": "car",
+     "pos": [
+      -40,
+      -11,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -40,
+       -11,
+       0
+      ],
+      [
+       "w10",
+       -3,
+       -11,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w17",
+     0.7
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "drives": "the car pulls up to the school",
+    "second": "the bell rings as he gets there"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -24,
+      "y": -11,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": {
+      "x": -6,
+      "y": -11,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w11",
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w15",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "My best friend Pip times us with his watch.",
+   "set": "school_front",
+   "place": {
+    "pip": [
+     -1.8,
+     1.0,
+     20
+    ],
+    "noob": [
+     2.2,
+     1.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "hold",
+     "item": "watch",
+     "at": "w3"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    },
+    {
+     "who": "noob",
+     "do": "wave",
+     "at": "w0"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "pip",
+      "noob"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "One morning, Pip looked at his watch and frowned.",
+   "set": "school_front",
+   "place": {
+    "pip": [
+     -1.8,
+     1.0,
+     20
+    ],
+    "noob": [
+     2.2,
+     1.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "hold",
+     "item": "watch",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "confused",
+     "at": "w6"
+    },
+    {
+     "who": "noob",
+     "do": "look",
+     "turn": -30,
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pip",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w6",
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "\"That's weird,\" he said. \"The town clock is four minutes fast.\"",
+   "set": "town_square",
+   "place": {
+    "pip": [
+     -2,
+     2,
+     20
+    ],
+    "noob": [
+     2,
+     2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "hold",
+     "item": "watch",
+     "at": 0,
+     "until": "w3"
+    },
+    {
+     "who": "pip",
+     "do": "point",
+     "xy": [
+      0,
+      -19
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "noob",
+     "do": "look",
+     "turn": 160,
+     "at": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_hand",
+     "name": "clock_hands",
+     "pos": [
+      0.0,
+      -19.45,
+      31.0
+     ],
+     "scale": 4.25,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.45,
+       90,
+       31.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      0.0,
+      -19.55,
+      31.0
+     ],
+     "scale": 2.75,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.55,
+       90,
+       31.0,
+       -240
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "clock",
+     "pos": [
+      0,
+      -19.7,
+      25.5
+     ],
+     "size": [
+      11,
+      1,
+      11
+     ]
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": "prop:clock",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "pip",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Nobody believed him.",
+   "set": "town_square",
+   "place": {
+    "pip": [
+     0,
+     2,
+     0
+    ],
+    "kai": [
+     -4,
+     3,
+     20
+    ],
+    "zoe": [
+     4.5,
+     3,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w0"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "smug",
+     "at": "w1"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "sad",
+     "at": "w1"
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_hand",
+     "name": "clock_hands",
+     "pos": [
+      0.0,
+      -19.45,
+      31.0
+     ],
+     "scale": 4.25,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.45,
+       90,
+       31.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      0.0,
+      -19.55,
+      31.0
+     ],
+     "scale": 2.75,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.55,
+       90,
+       31.0,
+       -240
+      ]
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "That night at dinner, Grandpa Gary told me something.",
+   "set": "dining_room",
+   "place": {
+    "noob": [
+     -4,
+     -10,
+     0
+    ],
+    "gary": [
+     4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "sit",
+     "on": "chair4",
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w1",
+     "until": "w5"
+    },
+    {
+     "who": "gary",
+     "do": "point",
+     "xy": [
+      -4,
+      -10
+     ],
+     "at": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_face",
+     "name": "clock",
+     "pos": [
+      -12.0,
+      -12.7,
+      5.5
+     ],
+     "scale": 2.0
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hand",
+     "pos": [
+      -12.0,
+      -12.45,
+      7.5
+     ],
+     "scale": 1.7,
+     "path": [
+      [
+       0,
+       -12.0,
+       -12.45,
+       90,
+       7.5,
+       -50
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      -12.0,
+      -12.52,
+      7.5
+     ],
+     "scale": 1.1,
+     "path": [
+      [
+       0,
+       -12.0,
+       -12.52,
+       90,
+       7.5,
+       -200
+      ]
+     ]
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "noob",
+      "gary"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "gary",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"That clock isn't just a clock,\" he said. \"Whatever it says is the truth.",
+   "set": "dining_room",
+   "place": {
+    "noob": [
+     -4,
+     -10,
+     0
+    ],
+    "gary": [
+     4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "sit",
+     "on": "chair4",
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "point",
+     "xy": [
+      -12,
+      -13
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "smug",
+     "at": "w9"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "confused",
+     "at": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_face",
+     "name": "clock",
+     "pos": [
+      -12.0,
+      -12.7,
+      5.5
+     ],
+     "scale": 2.0
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hand",
+     "pos": [
+      -12.0,
+      -12.45,
+      7.5
+     ],
+     "scale": 1.7,
+     "path": [
+      [
+       0,
+       -12.0,
+       -12.45,
+       90,
+       7.5,
+       -50
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      -12.0,
+      -12.52,
+      7.5
+     ],
+     "scale": 1.1,
+     "path": [
+      [
+       0,
+       -12.0,
+       -12.52,
+       90,
+       7.5,
+       -200
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "wallclock",
+     "pos": [
+      -12,
+      -12.7,
+      5.5
+     ],
+     "size": [
+      4.2,
+      1,
+      4.2
+     ]
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w1",
+     "on": "prop:wallclock",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w9",
+     "on": "gary",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "If the clock says you were on time, you were on time.\"",
+   "set": "dining_room",
+   "place": {
+    "noob": [
+     -4,
+     -10,
+     0
+    ],
+    "gary": [
+     4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "sit",
+     "on": "chair4",
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "nod",
+     "at": "w6"
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "think",
+     "at": "w2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_face",
+     "name": "clock",
+     "pos": [
+      -12.0,
+      -12.7,
+      5.5
+     ],
+     "scale": 2.0
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hand",
+     "pos": [
+      -12.0,
+      -12.45,
+      7.5
+     ],
+     "scale": 1.7,
+     "path": [
+      [
+       0,
+       -12.0,
+       -12.45,
+       90,
+       7.5,
+       -50
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      -12.0,
+      -12.52,
+      7.5
+     ],
+     "scale": 1.1,
+     "path": [
+      [
+       0,
+       -12.0,
+       -12.52,
+       90,
+       7.5,
+       -200
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "wallclock",
+     "pos": [
+      -12,
+      -12.7,
+      5.5
+     ],
+     "size": [
+      4.2,
+      1,
+      4.2
+     ]
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:wallclock",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "gary",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w7",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The next morning, Mom's car wouldn't start.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     5.5,
+     -4,
+     -20
+    ],
+    "noob": [
+     10,
+     3,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "angry",
+     "at": "w4"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "facepalm",
+     "at": "w5"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "car",
+     "name": "car",
+     "pos": [
+      -1,
+      -6,
+      0
+     ],
+     "yaw": 90,
+     "path": [
+      [
+       0,
+       -1,
+       -6,
+       90
+      ],
+      [
+       "w4",
+       -1,
+       -6,
+       90
+      ],
+      [
+       "w4+0.1",
+       -1.2,
+       -6,
+       92
+      ],
+      [
+       "w4+0.2",
+       -0.8,
+       -6,
+       88
+      ],
+      [
+       "w4+0.3",
+       -1.15,
+       -6,
+       91
+      ],
+      [
+       "w4+0.4",
+       -0.9,
+       -6,
+       89
+      ],
+      [
+       "w4+0.5",
+       -1,
+       -6,
+       90
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w4",
+     0.5
+    ],
+    [
+     "thud",
+     "w5",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "start": "the car shudders and dies"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -1,
+      "y": -6,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w5",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She grabbed my hand and we ran.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -1.9,
+     -6,
+     0
+    ],
+    "noob": [
+     1.9,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "run",
+     "to": [
+      -1.9,
+      16
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "noob",
+     "do": "run",
+     "to": [
+      1.9,
+      16
+     ],
+     "at": "w4+0.05"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "car",
+     "name": "car",
+     "pos": [
+      -10,
+      -14,
+      0
+     ],
+     "yaw": 90
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "hand": "side by side, running together"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "noob"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "mom",
+      "noob"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "We were one block away when the bell rang.",
+   "set": "school_front",
+   "place": {
+    "mom": [
+     26,
+     -0.5,
+     90
+    ],
+    "noob": [
+     28,
+     3.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "run",
+     "to": [
+      4,
+      -0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "run",
+     "to": [
+      6,
+      3.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "terror",
+     "at": "w6"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w6",
+     0.8
+    ],
+    [
+     "ding",
+     "w7",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "not_shown": {
+    "bell": "the school bell rings (sound)",
+    "block": "running down the sidewalk"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "wide",
+     "height": "chest",
+     "az": -30,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "I made it through the door. Mom didn't.",
+   "set": "school_front",
+   "place": {
+    "noob": [
+     6,
+     -30,
+     90
+    ],
+    "mom": [
+     12,
+     -28,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "run",
+     "to": [
+      1.5,
+      -34.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "hide",
+     "at": "w5"
+    },
+    {
+     "who": "mom",
+     "do": "run",
+     "to": [
+      5,
+      -31
+     ],
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "terror",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "door": "the school's glass front doors (part of the set)"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 3,
+      "y": -32,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof. My mom was a pigeon.",
+   "set": "school_front",
+   "place": {
+    "mom": [
+     5,
+     -31,
+     0
+    ],
+    "noob": [
+     1.5,
+     -33.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "show",
+     "at": "w2"
+    },
+    {
+     "who": "mom",
+     "do": "turkey",
+     "id": "momp",
+     "at": "w0"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w5"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "momp",
+     "at": [
+      5,
+      -31,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.5,
+     "show": "w0",
+     "pecks": [
+      "w5"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 5,
+      "y": -31,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": {
+      "x": 4,
+      "y": -31.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She landed on my shoulder and cooed.",
+   "set": "school_front",
+   "place": {
+    "noob": [
+     1.5,
+     -30,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "sad",
+     "at": "w2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "momp",
+     "at": [
+      1.5,
+      -30,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.5,
+     "trail": "noob",
+     "off": [
+      1.05,
+      0
+     ],
+     "perch": true,
+     "z_keys": [
+      [
+       0,
+       7.0
+      ],
+      [
+       "w2",
+       4.05
+      ]
+     ],
+     "pecks": [
+      "w5"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.3
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "landed": "mom-pigeon drops onto his shoulder"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "Then I saw the mayor.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     4,
+     4,
+     -150
+    ],
+    "mayor": [
+     0,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "momp",
+     "at": [
+      4,
+      4,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.5,
+     "trail": "noob",
+     "off": [
+      1.05,
+      0
+     ],
+     "perch": true,
+     "z": 4.05
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_hand",
+     "name": "clock_hands",
+     "pos": [
+      0.0,
+      -19.45,
+      31.0
+     ],
+     "scale": 4.25,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.45,
+       90,
+       31.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      0.0,
+      -19.55,
+      31.0
+     ],
+     "scale": 2.75,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.55,
+       90,
+       31.0,
+       -240
+      ]
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w3",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He was standing under the town clock, smiling, with a bag of birdseed.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     0,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "smug",
+     "at": "w5"
+    },
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "birdseed",
+     "at": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "f20_0",
+     "at": [
+      4.056396761745207,
+      -6.941237528919892,
+      95.9433322905519
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w1+0.2",
+      "w1+0.5"
+     ],
+     "walk": [
+      [
+       "w1",
+       2.164316943839872,
+       -7.221016739744307
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f20_1",
+     "at": [
+      -4.249918453153388,
+      -8.624768473525215,
+      -9.214021101489095
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w9+0.2",
+      "w1+0.2"
+     ],
+     "walk": [
+      [
+       "w9",
+       -4.9349537287506084,
+       -9.846595623787724
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f20_2",
+     "at": [
+      0.1784960780728646,
+      -6.4750690052185895,
+      -34.22412314021773
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w1+0.3",
+      "w1+0.1"
+     ],
+     "walk": [
+      [
+       "w1",
+       -1.0601537594978359,
+       -5.894754337000612
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f20_3",
+     "at": [
+      -2.1652757894200505,
+      -6.929250569862511,
+      -121.1941991401871
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w1+0.5",
+      "w9+0.4"
+     ],
+     "walk": [
+      [
+       "w1",
+       -1.869551390402676,
+       -8.26121312521928
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f20_4",
+     "at": [
+      2.9906876120610857,
+      -7.1469819031489035,
+      -79.41668682341259
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w9+0.4",
+      "w9+0.5"
+     ],
+     "walk": [
+      [
+       "w9",
+       3.213444857148862,
+       -7.348278847542193
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f20_5",
+     "at": [
+      -3.353284120129405,
+      -6.213497339783762,
+      130.741400745306
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w1+0.6",
+      "w9+0.2"
+     ],
+     "walk": [
+      [
+       "w1",
+       -1.726065855558999,
+       -7.557998272190659
+      ]
+     ],
+     "speed": 2.0
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_hand",
+     "name": "clock_hands",
+     "pos": [
+      0.0,
+      -19.45,
+      31.0
+     ],
+     "scale": 4.25,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.45,
+       90,
+       31.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      0.0,
+      -19.55,
+      31.0
+     ],
+     "scale": 2.75,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.55,
+       90,
+       31.0,
+       -240
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "clock",
+     "pos": [
+      0,
+      -19.7,
+      25.5
+     ],
+     "size": [
+      11,
+      1,
+      11
+     ]
+    },
+    {
+     "name": "tower",
+     "pos": [
+      0,
+      -25,
+      0
+     ],
+     "size": [
+      12,
+      10,
+      46
+     ]
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:tower",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "And a big golden key.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     0,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "gold_key",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_hand",
+     "name": "clock_hands",
+     "pos": [
+      0.0,
+      -19.45,
+      31.0
+     ],
+     "scale": 4.25,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.45,
+       90,
+       31.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      0.0,
+      -19.55,
+      31.0
+     ],
+     "scale": 2.75,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.55,
+       90,
+       31.0,
+       -240
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized. Pip was right.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     2,
+     3,
+     0
+    ],
+    "pip": [
+     -2,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "pip",
+     "do": "nod",
+     "at": "w5"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "smug",
+     "at": "w4"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "momp",
+     "at": [
+      2,
+      3,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.5,
+     "trail": "noob",
+     "off": [
+      1.05,
+      0
+     ],
+     "perch": true,
+     "z": 4.05
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_hand",
+     "name": "clock_hands",
+     "pos": [
+      0.0,
+      -19.45,
+      31.0
+     ],
+     "scale": 4.25,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.45,
+       90,
+       31.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      0.0,
+      -19.55,
+      31.0
+     ],
+     "scale": 2.75,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.55,
+       90,
+       31.0,
+       -240
+      ]
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "The mayor was making the clock fast.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     0,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "gold_key",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "smug",
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_hand",
+     "name": "clock_hands",
+     "pos": [
+      0.0,
+      -19.45,
+      31.0
+     ],
+     "scale": 4.25,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.45,
+       90,
+       31.0,
+       -354
+      ],
+      [
+       "w3",
+       0.0,
+       -19.45,
+       90,
+       31.0,
+       -354
+      ],
+      [
+       "w6",
+       0.0,
+       -19.45,
+       90,
+       31.0,
+       -6
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      0.0,
+      -19.55,
+      31.0
+     ],
+     "scale": 2.75,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.55,
+       90,
+       31.0,
+       -238
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "clock",
+     "pos": [
+      0,
+      -19.7,
+      25.5
+     ],
+     "size": [
+      11,
+      1,
+      11
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w6",
+     0.3
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "prop:clock",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Every pigeon in the park was a person he made late.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "birdseed",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "f24_0",
+     "at": [
+      4.24685975653837,
+      4.878598154183114,
+      -114.26692069637372
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.1",
+      "w0+0.4"
+     ],
+     "walk": [
+      [
+       "w0",
+       5.472394455101131,
+       4.228712806498998
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f24_1",
+     "at": [
+      8.44359603016716,
+      -0.9110184156176134,
+      -11.60628891231076
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.0",
+      "w0+0.6"
+     ],
+     "walk": [
+      [
+       "w5",
+       9.171006385514584,
+       -0.911741719031797
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f24_2",
+     "at": [
+      9.902584565448521,
+      3.8106103414587045,
+      -88.59289479574778
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.4",
+      "w5+0.0"
+     ],
+     "walk": [
+      [
+       "w5",
+       10.54561243412741,
+       2.410388001038046
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f24_3",
+     "at": [
+      -5.725423348520941,
+      1.3725082968433138,
+      87.48386282518322
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w5+0.1",
+      "w0+0.5"
+     ],
+     "walk": [
+      [
+       "w5",
+       -4.2865163724129545,
+       0.671744748579247
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f24_4",
+     "at": [
+      4.855701368134051,
+      5.4725766508768,
+      -146.30588227887964
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w5+0.5",
+      "w0+0.2"
+     ],
+     "walk": [
+      [
+       "w0",
+       5.537225960901018,
+       6.893848536438929
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f24_5",
+     "at": [
+      -7.37302087607487,
+      2.5381167591782283,
+      179.05151056634224
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.3",
+      "w0+0.1"
+     ],
+     "walk": [
+      [
+       "w0",
+       -8.329185226781462,
+       2.9698836016803627
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f24_6",
+     "at": [
+      2.9738505527970567,
+      1.7388671967823246,
+      106.11792318640835
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w5+0.0",
+      "w5+0.5"
+     ],
+     "walk": [
+      [
+       "w5",
+       4.0717758934943875,
+       2.468187534577576
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f24_7",
+     "at": [
+      6.515998160031085,
+      1.389780209356204,
+      138.9418850065586
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w5+0.0",
+      "w5+0.4"
+     ],
+     "walk": [
+      [
+       "w5",
+       6.310898392191601,
+       2.181789103061416
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f24_8",
+     "at": [
+      -9.250517624394249,
+      5.924716512083011,
+      76.12033655718284
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w5+0.3",
+      "w5+0.5"
+     ],
+     "walk": [
+      [
+       "w0",
+       -10.123640754507514,
+       5.540539876948233
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f24_9",
+     "at": [
+      -7.08432803509673,
+      4.21244865171861,
+      -157.18736225791164
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.5",
+      "w0+0.4"
+     ],
+     "walk": [
+      [
+       "w5",
+       -7.483442297180593,
+       3.8913366426950335
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f24_10",
+     "at": [
+      -4.177090634776254,
+      2.154687335150138,
+      63.9792808420072
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w5+0.2",
+      "w0+0.2"
+     ],
+     "walk": [
+      [
+       "w0",
+       -4.251572138066616,
+       3.0332221677792415
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f24_11",
+     "at": [
+      -6.6305767320518605,
+      0.6218069710974499,
+      -134.63400847733772
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.6",
+      "w0+0.1"
+     ],
+     "walk": [
+      [
+       "w0",
+       -8.17918137466778,
+       -0.6318699935681673
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f24_12",
+     "at": [
+      -5.312415967214501,
+      -0.8339348070520867,
+      168.57929268662417
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w5+0.0",
+      "w5+0.5"
+     ],
+     "walk": [
+      [
+       "w0",
+       -3.8566419227353648,
+       -2.0008692419545913
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f24_13",
+     "at": [
+      5.58322124243711,
+      4.354777466885255,
+      34.97095709633993
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w5+0.3",
+      "w5+0.2"
+     ],
+     "walk": [
+      [
+       "w5",
+       5.425280546208336,
+       3.9901681973276935
+      ]
+     ],
+     "speed": 2.0
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "not_shown": {
+    "person": "every pigeon around him",
+    "late": "said, not shown"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 2,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "He just really likes pigeons.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "love",
+     "at": "w2"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "f25_0",
+     "at": [
+      -1.7225277665345962,
+      5.743759777042122,
+      123.6408260876072
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.6",
+      "w3+0.4"
+     ],
+     "walk": [
+      [
+       "w0",
+       -0.2903554397024193,
+       6.515912616397673
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f25_1",
+     "at": [
+      -6.513919396082955,
+      4.476581621797983,
+      -145.3858148167652
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.3",
+      "w0+0.3"
+     ],
+     "walk": [
+      [
+       "w3",
+       -5.214669302426682,
+       3.519397974987609
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f25_2",
+     "at": [
+      -1.9785173595517822,
+      4.142880337955667,
+      -142.56571264570724
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.4",
+      "w3+0.2"
+     ],
+     "walk": [
+      [
+       "w0",
+       -1.2739970994283958,
+       4.498797503996732
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f25_3",
+     "at": [
+      -5.985589675715731,
+      3.912079646965655,
+      -155.03287862707663
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.4",
+      "w0+0.3"
+     ],
+     "walk": [
+      [
+       "w0",
+       -4.7168766311347685,
+       3.0745261928996603
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f25_4",
+     "at": [
+      -1.0609613801269333,
+      4.458538976044791,
+      -23.197930085019777
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w3+0.4",
+      "w3+0.3"
+     ],
+     "walk": [
+      [
+       "w3",
+       -1.9295648132219694,
+       3.1017583424281234
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f25_5",
+     "at": [
+      -1.284022959908425,
+      5.350554654887651,
+      46.377429574902635
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w3+0.0",
+      "w0+0.3"
+     ],
+     "walk": [
+      [
+       "w3",
+       0.5067475131005823,
+       6.368902785399372
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f25_6",
+     "at": [
+      -5.254019504064843,
+      3.3188570022266184,
+      -112.53771217472787
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.1",
+      "w0+0.5"
+     ],
+     "walk": [
+      [
+       "w3",
+       -6.411144614476166,
+       3.712429501936323
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f25_7",
+     "at": [
+      5.549055849481203,
+      5.264630551580728,
+      8.247823437299445
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w3+0.2",
+      "w3+0.3"
+     ],
+     "walk": [
+      [
+       "w3",
+       6.274400400744449,
+       5.10941546053466
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f25_8",
+     "at": [
+      -2.0311440450609908,
+      5.951534764797861,
+      -140.13910209741502
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w3+0.3",
+      "w0+0.4"
+     ],
+     "walk": [
+      [
+       "w0",
+       -1.7423335232183152,
+       4.98046988609299
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f25_9",
+     "at": [
+      1.7462119730116523,
+      4.303863364375044,
+      86.93566957188
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w3+0.4",
+      "w0+0.0"
+     ],
+     "walk": [
+      [
+       "w0",
+       2.5996474555510516,
+       2.901819901181902
+      ]
+     ],
+     "speed": 2.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So I ran.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     12,
+     3,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "run",
+     "to": [
+      2,
+      3
+     ],
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "momp",
+     "at": [
+      12,
+      3,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.5,
+     "trail": "noob",
+     "off": [
+      1.05,
+      0
+     ],
+     "perch": true,
+     "z": 4.05
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_hand",
+     "name": "clock_hands",
+     "pos": [
+      0.0,
+      -19.45,
+      31.0
+     ],
+     "scale": 4.25,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.45,
+       90,
+       31.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      0.0,
+      -19.55,
+      31.0
+     ],
+     "scale": 2.75,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.55,
+       90,
+       31.0,
+       -240
+      ]
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Me, the slowest kid in town, ran to the clock tower.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     16,
+     4,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "run",
+     "to": [
+      3,
+      -9
+     ],
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "angry",
+     "at": "w2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "momp",
+     "at": [
+      16,
+      4,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.5,
+     "trail": "noob",
+     "off": [
+      1.05,
+      0
+     ],
+     "perch": true,
+     "z": 4.05
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_hand",
+     "name": "clock_hands",
+     "pos": [
+      0.0,
+      -19.45,
+      31.0
+     ],
+     "scale": 4.25,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.45,
+       90,
+       31.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      0.0,
+      -19.55,
+      31.0
+     ],
+     "scale": 2.75,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.55,
+       90,
+       31.0,
+       -240
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "tower",
+     "pos": [
+      0,
+      -25,
+      0
+     ],
+     "size": [
+      12,
+      10,
+      46
+     ]
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": "prop:tower",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The mayor chased me up the stairs.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     3,
+     -6,
+     90
+    ],
+    "mayor": [
+     14,
+     -4,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "run",
+     "to": [
+      -2,
+      -11.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "run",
+     "to": [
+      3,
+      -9
+     ],
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "momp",
+     "at": [
+      3,
+      -6,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.5,
+     "trail": "noob",
+     "off": [
+      1.05,
+      0
+     ],
+     "perch": true,
+     "z": 4.05
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_hand",
+     "name": "clock_hands",
+     "pos": [
+      0.0,
+      -19.45,
+      31.0
+     ],
+     "scale": 4.25,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.45,
+       90,
+       31.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      0.0,
+      -19.55,
+      31.0
+     ],
+     "scale": 2.75,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.55,
+       90,
+       31.0,
+       -240
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "stairs": "the wide stone steps up the clock tower (part of the set)",
+    "up": "running for the steps"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": {
+      "x": 0,
+      "y": -13,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Pip tripped him with his backpack.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     12,
+     -8,
+     90
+    ],
+    "pip": [
+     3,
+     -2,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "run",
+     "to": [
+      -4,
+      -8
+     ],
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "fall",
+     "at": "w1+0.3",
+     "face": "shock",
+     "direction": 1
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "backpack",
+     "name": "backpack",
+     "pos": [
+      4.5,
+      -8,
+      0
+     ],
+     "yaw": 90
+    },
+    {
+     "prop": "clock_hand",
+     "name": "clock_hands",
+     "pos": [
+      0.0,
+      -19.45,
+      31.0
+     ],
+     "scale": 4.25,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.45,
+       90,
+       31.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      0.0,
+      -19.55,
+      31.0
+     ],
+     "scale": 2.75,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.55,
+       90,
+       31.0,
+       -240
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "pip",
+      "prop:backpack"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w1",
+     "on": {
+      "x": -3,
+      "y": -8,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I climbed out onto the giant clock and grabbed the big hand with both arms.",
+   "set": "clock_top",
+   "place": {
+    "noob": [
+     -9,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "walk",
+     "to": [
+      6.6,
+      -0.6
+     ],
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "terror",
+     "at": "w2"
+    },
+    {
+     "who": "noob",
+     "do": "turn",
+     "yaw": 90,
+     "at": "w8"
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w10",
+     "keep": true
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "angry",
+     "at": "w10"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "momp",
+     "at": [
+      -9,
+      0.5,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.5,
+     "trail": "noob",
+     "off": [
+      1.05,
+      0
+     ],
+     "perch": true,
+     "z": 4.05
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_hand",
+     "name": "big_hand",
+     "pos": [
+      0.0,
+      -1.95,
+      7.2
+     ],
+     "scale": 5.5249999999999995,
+     "path": [
+      [
+       0,
+       0.0,
+       -1.95,
+       90,
+       7.2,
+       -240
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      0.0,
+      -2.05,
+      7.2
+     ],
+     "scale": 3.575,
+     "path": [
+      [
+       0,
+       0.0,
+       -2.05,
+       90,
+       7.2,
+       -260
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "clockface",
+     "pos": [
+      0,
+      -2.4,
+      0.7
+     ],
+     "size": [
+      13,
+      1,
+      13
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "giant": "the giant clock face",
+    "climbed": "walking out on the ledge high above town"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "wide",
+     "height": "chest",
+     "az": -40,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "prop:clockface",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9+0.3",
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": -45
+    }
+   ]
+  },
+  {
+   "text": "I pulled it back. One minute. Two. Three. Four.",
+   "set": "clock_top",
+   "place": {
+    "noob": [
+     6.6,
+     -0.6,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "keep": true
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "noob",
+     "do": "walk",
+     "to": [
+      5.0,
+      -0.6
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "scream",
+     "at": "w8"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "momp",
+     "at": [
+      6.6,
+      -0.6,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.5,
+     "trail": "noob",
+     "off": [
+      1.05,
+      0
+     ],
+     "perch": true,
+     "z": 4.05
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_hand",
+     "name": "big_hand",
+     "pos": [
+      0.0,
+      -1.95,
+      7.2
+     ],
+     "scale": 5.5249999999999995,
+     "path": [
+      [
+       0,
+       0.0,
+       -1.95,
+       90,
+       7.2,
+       -240
+      ],
+      [
+       "w4",
+       0.0,
+       -1.95,
+       90,
+       7.2,
+       -240
+      ],
+      [
+       "w4+0.25",
+       0.0,
+       -1.95,
+       90,
+       7.2,
+       -234
+      ],
+      [
+       "w6",
+       0.0,
+       -1.95,
+       90,
+       7.2,
+       -234
+      ],
+      [
+       "w6+0.25",
+       0.0,
+       -1.95,
+       90,
+       7.2,
+       -228
+      ],
+      [
+       "w7",
+       0.0,
+       -1.95,
+       90,
+       7.2,
+       -228
+      ],
+      [
+       "w7+0.25",
+       0.0,
+       -1.95,
+       90,
+       7.2,
+       -222
+      ],
+      [
+       "w8",
+       0.0,
+       -1.95,
+       90,
+       7.2,
+       -222
+      ],
+      [
+       "w8+0.25",
+       0.0,
+       -1.95,
+       90,
+       7.2,
+       -216
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      0.0,
+      -2.05,
+      7.2
+     ],
+     "scale": 3.575,
+     "path": [
+      [
+       0,
+       0.0,
+       -2.05,
+       90,
+       7.2,
+       -260
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "clockface",
+     "pos": [
+      0,
+      -2.4,
+      0.7
+     ],
+     "size": [
+      13,
+      1,
+      13
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w4",
+     0.5
+    ],
+    [
+     "thud",
+     "w6",
+     0.5
+    ],
+    [
+     "thud",
+     "w7",
+     0.5
+    ],
+    [
+     "thud",
+     "w8",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "minute": "the big hand clunks back a minute at a time"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": -45
+    },
+    {
+     "at": "w3",
+     "on": "prop:clockface",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": -40
+    },
+    {
+     "at": "w8",
+     "on": "prop:clockface",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Ding. The bell rang again, right on time.",
+   "set": "town_square",
+   "place": {
+    "pip": [
+     -2,
+     3,
+     0
+    ],
+    "kai": [
+     3,
+     4,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "look",
+     "turn": 160,
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": "w0"
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_hand",
+     "name": "clock_hands",
+     "pos": [
+      0.0,
+      -19.45,
+      31.0
+     ],
+     "scale": 4.25,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.45,
+       90,
+       31.0,
+       -336
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      0.0,
+      -19.55,
+      31.0
+     ],
+     "scale": 2.75,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.55,
+       90,
+       31.0,
+       -238
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "clock",
+     "pos": [
+      0,
+      -19.7,
+      25.5
+     ],
+     "size": [
+      11,
+      1,
+      11
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w0",
+     0.9
+    ],
+    [
+     "ding",
+     "w3",
+     0.7
+    ]
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "not_shown": {
+    "bell": "the tower bell rings (sound) over the clock"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:clock",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And every pigeon in the park went poof, back into a person.",
+   "set": "park",
+   "place": {
+    "zoe": [
+     -6,
+     1,
+     20
+    ],
+    "theo": [
+     -2,
+     3,
+     0
+    ],
+    "lily": [
+     2.5,
+     1.5,
+     -10
+    ],
+    "dex": [
+     6.5,
+     3,
+     -30
+    ],
+    "doctor": [
+     -9.5,
+     4,
+     30
+    ],
+    "kai": [
+     9.5,
+     1,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "unturkey",
+     "id": "pp_zoe",
+     "at": "w5+0.00"
+    },
+    {
+     "who": "theo",
+     "do": "unturkey",
+     "id": "pp_theo",
+     "at": "w5+0.12"
+    },
+    {
+     "who": "lily",
+     "do": "unturkey",
+     "id": "pp_lily",
+     "at": "w5+0.24"
+    },
+    {
+     "who": "dex",
+     "do": "unturkey",
+     "id": "pp_dex",
+     "at": "w5+0.36"
+    },
+    {
+     "who": "doctor",
+     "do": "unturkey",
+     "id": "pp_doctor",
+     "at": "w5+0.48"
+    },
+    {
+     "who": "kai",
+     "do": "unturkey",
+     "id": "pp_kai",
+     "at": "w5+0.60"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    },
+    {
+     "who": "doctor",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pp_zoe",
+     "at": [
+      -6,
+      1,
+      20
+     ],
+     "style": "pigeon",
+     "scale": 0.45,
+     "hide": "w5+0.00"
+    },
+    {
+     "id": "pp_theo",
+     "at": [
+      -2,
+      3,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.45,
+     "hide": "w5+0.12"
+    },
+    {
+     "id": "pp_lily",
+     "at": [
+      2.5,
+      1.5,
+      -10
+     ],
+     "style": "pigeon",
+     "scale": 0.45,
+     "hide": "w5+0.24"
+    },
+    {
+     "id": "pp_dex",
+     "at": [
+      6.5,
+      3,
+      -30
+     ],
+     "style": "pigeon",
+     "scale": 0.45,
+     "hide": "w5+0.36"
+    },
+    {
+     "id": "pp_doctor",
+     "at": [
+      -9.5,
+      4,
+      30
+     ],
+     "style": "pigeon",
+     "scale": 0.45,
+     "hide": "w5+0.48"
+    },
+    {
+     "id": "pp_kai",
+     "at": [
+      9.5,
+      1,
+      -40
+     ],
+     "style": "pigeon",
+     "scale": 0.45,
+     "hide": "w5+0.60"
+    },
+    {
+     "id": "f33_0",
+     "at": [
+      1.9691958478324487,
+      3.0578639646302284,
+      114.12138955797849
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w3+0.3",
+      "w0+0.6"
+     ],
+     "walk": [
+      [
+       "w3",
+       3.8339877086222875,
+       3.1426626392352346
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f33_1",
+     "at": [
+      -1.5328852839639229,
+      5.548489253098856,
+      48.82313777117503
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w3+0.2",
+      "w3+0.5"
+     ],
+     "walk": [
+      [
+       "w3",
+       -0.2719282858961902,
+       4.889935658628486
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f33_2",
+     "at": [
+      -5.055074277840385,
+      4.118086795887506,
+      -91.5772002770556
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.2",
+      "w3+0.6"
+     ],
+     "walk": [
+      [
+       "w0",
+       -4.055797718313231,
+       2.9876353994857894
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f33_3",
+     "at": [
+      -4.993208039195121,
+      -0.05857416911163682,
+      -81.82586524457734
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.2",
+      "w3+0.3"
+     ],
+     "walk": [
+      [
+       "w3",
+       -6.251463411021678,
+       -1.228319497854192
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f33_4",
+     "at": [
+      -13.078390254019231,
+      4.9820434825068345,
+      89.05307476115763
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.0",
+      "w0+0.1"
+     ],
+     "walk": [
+      [
+       "w3",
+       -15.066234749268112,
+       4.712015270035623
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f33_5",
+     "at": [
+      -4.251296150080465,
+      4.936641704609297,
+      63.643194402325065
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w3+0.3",
+      "w3+0.5"
+     ],
+     "walk": [
+      [
+       "w3",
+       -3.1106513058779504,
+       4.360661424704096
+      ]
+     ],
+     "speed": 2.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 2,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": {
+      "x": 0,
+      "y": 2,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "theo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Two hundred dentists. The bus driver.",
+   "set": "school_front",
+   "place": {
+    "doctor": [
+     -3,
+     1.5,
+     15
+    ],
+    "doctor_suit": [
+     2,
+     1.5,
+     -15
+    ],
+    "dad": [
+     10,
+     -1,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "doctor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w0"
+    },
+    {
+     "who": "doctor_suit",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "dad",
+     "do": "wave",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "props": [
+    {
+     "bus": true,
+     "name": "bus",
+     "pos": [
+      8,
+      -9.5
+     ],
+     "yaw": 0,
+     "sfx": false
+    }
+   ],
+   "followers": [
+    {
+     "leader": "doctor",
+     "n": 8,
+     "cols": 4,
+     "gap": 4.0,
+     "back": 3.5,
+     "row": 4.0,
+     "gait": "walk",
+     "avatars": [
+      "doctor",
+      "doctor_suit"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "two hundred": "a crowd of dentists",
+    "driver": "the driver waves by his bus"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "doctor",
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "And my mom, still sitting on my shoulder. She was very heavy.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     2,
+     0
+    ],
+    "mom": [
+     0.3,
+     1.3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "fly",
+     "h": 4.7,
+     "dur": 0.01,
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w7"
+    },
+    {
+     "who": "noob",
+     "do": "sink",
+     "by": 0.6,
+     "at": "w10",
+     "slam": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_hand",
+     "name": "clock_hands",
+     "pos": [
+      0.0,
+      -19.45,
+      31.0
+     ],
+     "scale": 4.25,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.45,
+       90,
+       31.0,
+       -336
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      0.0,
+      -19.55,
+      31.0
+     ],
+     "scale": 2.75,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.55,
+       90,
+       31.0,
+       -238
+      ]
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "sitting": "mom perched on top of him",
+    "shoulder": "mom perched on top of him"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "And the mayor? He was eight seconds late to his own town meeting.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     16,
+     4,
+     90
+    ],
+    "gary": [
+     -4,
+     1,
+     20
+    ],
+    "pip": [
+     -1,
+     3,
+     0
+    ],
+    "noob": [
+     2.5,
+     2,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "run",
+     "to": [
+      6,
+      4
+     ],
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    },
+    {
+     "who": "mayor",
+     "do": "turkey",
+     "id": "mayp",
+     "at": "w12"
+    },
+    {
+     "who": "gary",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "at": "w5"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "joy",
+     "at": "w12+0.3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "mayp",
+     "at": [
+      6,
+      4,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.5,
+     "trail": "mayor",
+     "show": "w12"
+    }
+   ],
+   "props": [
+    {
+     "prop": "clock_hand",
+     "name": "clock_hands",
+     "pos": [
+      0.0,
+      -19.45,
+      31.0
+     ],
+     "scale": 4.25,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.45,
+       90,
+       31.0,
+       -336
+      ]
+     ]
+    },
+    {
+     "prop": "clock_hand",
+     "name": "hour_hand",
+     "pos": [
+      0.0,
+      -19.55,
+      31.0
+     ],
+     "scale": 2.75,
+     "path": [
+      [
+       0,
+       0.0,
+       -19.55,
+       90,
+       31.0,
+       -238
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w11",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "followers": [
+    {
+     "leader": "gary",
+     "n": 8,
+     "cols": 4,
+     "gap": 4.0,
+     "back": 3.5,
+     "row": 4.0,
+     "gait": "walk"
+    }
+   ],
+   "not_shown": {
+    "meeting": "the townspeople gathered in the square",
+    "eight": "the bell rings as he arrives"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "gary",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w11",
+     "on": {
+      "x": 6,
+      "y": 4,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Now he lives in the park.",
+   "set": "park",
+   "place": {},
+   "do": [],
+   "turkeys": [
+    {
+     "id": "mayp",
+     "at": [
+      0,
+      2,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.5,
+     "pecks": [
+      "w1",
+      "w4"
+     ]
+    },
+    {
+     "id": "f37_0",
+     "at": [
+      2.912072969407646,
+      -0.4503843515226167,
+      42.413885590104854
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.4",
+      "w3+0.3"
+     ],
+     "walk": [
+      [
+       "w0",
+       4.8421058390729685,
+       -0.5798181786098622
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f37_1",
+     "at": [
+      4.728601131668629,
+      4.551624568338968,
+      170.30399609362598
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w3+0.3",
+      "w0+0.1"
+     ],
+     "walk": [
+      [
+       "w0",
+       4.903276962527157,
+       5.840732651611852
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f37_2",
+     "at": [
+      2.371693337554083,
+      1.5941084992983843,
+      31.604765374546957
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w3+0.4",
+      "w0+0.5"
+     ],
+     "walk": [
+      [
+       "w0",
+       2.3924805890552507,
+       0.2831742166554245
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f37_3",
+     "at": [
+      -7.878744285609548,
+      2.060765888253889,
+      -50.07683407738864
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.0",
+      "w3+0.3"
+     ],
+     "walk": [
+      [
+       "w0",
+       -6.96663717518357,
+       3.250371406136888
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f37_4",
+     "at": [
+      -4.51257422735139,
+      3.313396989326079,
+      71.81892843402193
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w3+0.4",
+      "w3+0.2"
+     ],
+     "walk": [
+      [
+       "w0",
+       -4.587626961275035,
+       2.452494559202721
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f37_5",
+     "at": [
+      1.8848795455316,
+      -0.7102820230087037,
+      -18.336028473158734
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.2",
+      "w0+0.1"
+     ],
+     "walk": [
+      [
+       "w0",
+       1.2493988242565792,
+       -2.1219235738653586
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f37_6",
+     "at": [
+      7.989278811135801,
+      -0.6149669478359288,
+      -123.73579065412059
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.5",
+      "w3+0.3"
+     ],
+     "walk": [
+      [
+       "w0",
+       8.163787140709685,
+       -1.2322800317771248
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "f37_7",
+     "at": [
+      -4.61667917824329,
+      3.1672780587915774,
+      -25.566436583565917
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w0+0.2",
+      "w0+0.3"
+     ],
+     "walk": [
+      [
+       "w0",
+       -5.71978699559585,
+       2.182242819661358
+      ]
+     ],
+     "speed": 2.0
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 2,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  }
+ ]
+}

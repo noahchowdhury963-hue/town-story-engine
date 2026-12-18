@@ -1,0 +1,2375 @@
+{
+ "cast": {
+  "leo": "red",
+  "nora": "nora",
+  "ben": "ben",
+  "jax": "jax",
+  "mia": "mia",
+  "kai": "kai",
+  "lily": "lily",
+  "zoe": "zoe",
+  "theo": "theo",
+  "dex": "dex",
+  "principal": "principal",
+  "fogg": "fogg",
+  "mayor": "mayor",
+  "lunchlady": "lunchlady"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you yawn, you turn into a pigeon. Forever.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -9,
+     0.5,
+     -90
+    ],
+    "mia": [
+     0,
+     -3.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      5,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w4"
+    },
+    {
+     "who": "kai",
+     "do": "turkey",
+     "id": "p_kai",
+     "at": "w7"
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": "w11"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p_kai",
+     "style": "pigeon",
+     "scale": 0.6,
+     "trail": "kai"
+    }
+   ],
+   "sfx": [
+    [
+     "bird_0",
+     "w8",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Our mailman yawned once. Now he delivers the mail by beak.",
+   "set": "driveway",
+   "place": {
+    "fogg": [
+     -3,
+     2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "mailbag",
+     "arm": "down",
+     "at": 0,
+     "until": "w3"
+    },
+    {
+     "who": "fogg",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w2"
+    },
+    {
+     "who": "fogg",
+     "do": "turkey",
+     "id": "p_fogg",
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "mailbag",
+     "name": "mail",
+     "pos": [
+      4.8,
+      1.6,
+      0
+     ],
+     "yaw": 30
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p_fogg",
+     "style": "pigeon",
+     "scale": 0.6,
+     "walk": [
+      [
+       "w6",
+       4,
+       1
+      ]
+     ],
+     "pecks": [
+      "w10"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "bird_1",
+     "w10",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": {
+      "x": 2.5,
+      "y": 1.4,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The mayor yawned at his own speech. He still won.",
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ],
+    "ben": [
+     -5,
+     -2.5,
+     -30
+    ],
+    "lily": [
+     5,
+     -2.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w2"
+    },
+    {
+     "who": "mayor",
+     "do": "turkey",
+     "id": "p_mayor",
+     "at": "w3"
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w9"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w9"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      1.3,
+      1.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p_mayor",
+     "style": "pigeon",
+     "scale": 0.6
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": [
+      "ben",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The lunch lady yawned once in line. Now she just pecks at the fries.",
+   "set": "cafeteria",
+   "place": {
+    "lunchlady": [
+     0,
+     0,
+     0
+    ],
+    "theo": [
+     4.5,
+     1.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "lunchlady",
+     "do": "hold",
+     "item": "tray",
+     "at": 0,
+     "until": "w4"
+    },
+    {
+     "who": "lunchlady",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w3"
+    },
+    {
+     "who": "lunchlady",
+     "do": "turkey",
+     "id": "p_ll",
+     "at": "w4"
+    },
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "shock",
+     "at": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "tray",
+     "name": "fries",
+     "pos": [
+      0.9,
+      0.9,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p_ll",
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w10",
+      "w11+0.25",
+      "w12"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "bird_2",
+     "w10",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lunchlady",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": {
+      "x": 0,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": {
+      "x": 0.5,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I'm Leo, the sleepiest kid in town. I hold in forty yawns a day.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     -3.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "walk",
+     "to": [
+      0,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sleep",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "worried",
+     "at": "w8",
+     "keep": true
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Two fun facts nobody remembers. You can't turn while you're asleep.",
+   "set": "baseplate",
+   "place": {
+    "theo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "lie",
+     "x": 0,
+     "y": 0.5,
+     "z": 0,
+     "yaw": 0,
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "theo",
+     "size": "medium",
+     "height": "high",
+     "az": -30
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop_1",
+     "w1",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And pigeons turn back if whoever bored them turns too.",
+   "set": "baseplate",
+   "place": {
+    "zoe": [
+     -2.5,
+     0.5,
+     20
+    ],
+    "dex": [
+     3,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "hips",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w17"
+    },
+    {
+     "who": "dex",
+     "do": "turkey",
+     "id": "p_dex",
+     "at": "w19"
+    },
+    {
+     "who": "zoe",
+     "do": "unturkey",
+     "id": "p_zoe",
+     "at": "w19+0.35"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w19+0.5"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p_zoe",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      -2.5,
+      0.5,
+      20
+     ],
+     "pecks": [
+      "w3",
+      "w9"
+     ]
+    },
+    {
+     "id": "p_dex",
+     "style": "pigeon",
+     "scale": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": {
+      "x": -2.5,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w17",
+     "on": "dex",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w19+0.2",
+     "on": {
+      "x": -2.5,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then Principal Grimm called a lunch assembly. Three hours. About carpet.",
+   "set": "cafeteria",
+   "place": {
+    "principal": [
+     -10,
+     -1.0,
+     -20
+    ],
+    "nora": [
+     0,
+     3.0,
+     20
+    ],
+    "kai": [
+     4.5,
+     3.0,
+     20
+    ],
+    "lily": [
+     9,
+     3.0,
+     20
+    ],
+    "leo": [
+     13.5,
+     3.0,
+     20
+    ],
+    "ben": [
+     2.2,
+     -1.5,
+     20
+    ],
+    "zoe": [
+     6.8,
+     -1.5,
+     20
+    ],
+    "mia": [
+     11.3,
+     -1.5,
+     20
+    ],
+    "jax": [
+     -3.5,
+     -2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "principal",
+     "do": "point",
+     "xy": [
+      6,
+      0.5
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w7"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "sad",
+     "at": "w9"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      -7.8,
+      0.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "principal",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My best friend Nora lasted nine minutes. Poof. Pigeon. Then Ben. Then the whole front table.",
+   "set": "cafeteria",
+   "place": {
+    "principal": [
+     -10,
+     -1.0,
+     -20
+    ],
+    "nora": [
+     0,
+     3.0,
+     20
+    ],
+    "kai": [
+     4.5,
+     3.0,
+     20
+    ],
+    "lily": [
+     9,
+     3.0,
+     20
+    ],
+    "leo": [
+     13.5,
+     3.0,
+     20
+    ],
+    "ben": [
+     2.2,
+     -1.5,
+     20
+    ],
+    "zoe": [
+     6.8,
+     -1.5,
+     20
+    ],
+    "mia": [
+     11.3,
+     -1.5,
+     20
+    ],
+    "jax": [
+     -3.5,
+     -2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w4"
+    },
+    {
+     "who": "nora",
+     "do": "turkey",
+     "id": "p_nora",
+     "at": "w7"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w7+0.2"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w9"
+    },
+    {
+     "who": "ben",
+     "do": "turkey",
+     "id": "p_ben",
+     "at": "w10"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w11"
+    },
+    {
+     "who": "kai",
+     "do": "turkey",
+     "id": "p_kai",
+     "at": "w13"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w12"
+    },
+    {
+     "who": "lily",
+     "do": "turkey",
+     "id": "p_lily",
+     "at": "w14"
+    },
+    {
+     "who": "zoe",
+     "do": "turkey",
+     "id": "p_zoe",
+     "at": "w15"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      -7.8,
+      0.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p_nora",
+     "style": "pigeon",
+     "scale": 0.6
+    },
+    {
+     "id": "p_ben",
+     "style": "pigeon",
+     "scale": 0.6
+    },
+    {
+     "id": "p_kai",
+     "style": "pigeon",
+     "scale": 0.6
+    },
+    {
+     "id": "p_lily",
+     "style": "pigeon",
+     "scale": 0.6
+    },
+    {
+     "id": "p_zoe",
+     "style": "pigeon",
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "bird_3",
+     "w8",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7+0.1",
+     "on": {
+      "x": 0,
+      "y": 3,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w10+0.3",
+     "on": {
+      "x": 2.2,
+      "y": -1.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w11",
+     "on": [
+      "kai",
+      "lily",
+      "zoe"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Jax said he was too cool to yawn. Poof. Mia pinched herself awake. Poof.",
+   "set": "cafeteria",
+   "place": {
+    "principal": [
+     -10,
+     -1.0,
+     -20
+    ],
+    "jax": [
+     -3.5,
+     -2.5,
+     -10
+    ],
+    "mia": [
+     11.3,
+     -1.5,
+     20
+    ],
+    "leo": [
+     13.5,
+     3.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "at": "w1",
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w7"
+    },
+    {
+     "who": "jax",
+     "do": "turkey",
+     "id": "p_jax",
+     "at": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "pain",
+     "at": "w10"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w12"
+    },
+    {
+     "who": "mia",
+     "do": "turkey",
+     "id": "p_mia",
+     "at": "w13"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": "w13+0.2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      -7.8,
+      0.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p_nora",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      0,
+      3.0,
+      20
+     ],
+     "pecks": [
+      "w3",
+      "w9"
+     ]
+    },
+    {
+     "id": "p_ben",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      2.2,
+      -1.5,
+      20
+     ],
+     "pecks": [
+      "w3",
+      "w9"
+     ]
+    },
+    {
+     "id": "p_kai",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      4.5,
+      3.0,
+      20
+     ],
+     "pecks": [
+      "w3",
+      "w9"
+     ]
+    },
+    {
+     "id": "p_lily",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      9,
+      3.0,
+      20
+     ],
+     "pecks": [
+      "w3",
+      "w9"
+     ]
+    },
+    {
+     "id": "p_zoe",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      6.8,
+      -1.5,
+      20
+     ],
+     "pecks": [
+      "w3",
+      "w9"
+     ]
+    },
+    {
+     "id": "p_jax",
+     "style": "pigeon",
+     "scale": 0.6
+    },
+    {
+     "id": "p_mia",
+     "style": "pigeon",
+     "scale": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": {
+      "x": -3.5,
+      "y": -2.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w13",
+     "on": {
+      "x": 11.3,
+      "y": -1.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w13+0.4",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The cafeteria was filling up with feathers. And the principal just smiled. He never yawns. He loves carpet.",
+   "set": "cafeteria",
+   "place": {
+    "principal": [
+     -10,
+     -1.0,
+     -20
+    ],
+    "leo": [
+     13.5,
+     3.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "evil",
+     "at": "w9"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "at": "w12"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "love",
+     "at": "w15"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w12"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      -7.8,
+      0.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p_nora",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      0,
+      3.0,
+      20
+     ],
+     "pecks": [
+      "w2",
+      "w8"
+     ]
+    },
+    {
+     "id": "p_ben",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      2.2,
+      -1.5,
+      20
+     ],
+     "pecks": [
+      "w2",
+      "w8"
+     ]
+    },
+    {
+     "id": "p_kai",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      4.5,
+      3.0,
+      20
+     ],
+     "pecks": [
+      "w2",
+      "w8"
+     ]
+    },
+    {
+     "id": "p_lily",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      9,
+      3.0,
+      20
+     ],
+     "pecks": [
+      "w2",
+      "w8"
+     ]
+    },
+    {
+     "id": "p_zoe",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      6.8,
+      -1.5,
+      20
+     ],
+     "pecks": [
+      "w2",
+      "w8"
+     ]
+    },
+    {
+     "id": "p_jax",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      -3.5,
+      -2.5,
+      -10
+     ],
+     "pecks": [
+      "w2",
+      "w8"
+     ]
+    },
+    {
+     "id": "p_mia",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      11.3,
+      -1.5,
+      20
+     ],
+     "pecks": [
+      "w2",
+      "w8"
+     ]
+    },
+    {
+     "id": "f0",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -3,
+      3,
+      30
+     ],
+     "walk": [
+      [
+       "w0",
+       -1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "f1",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      0,
+      -2.5,
+      -40
+     ],
+     "walk": [
+      [
+       "w1",
+       -2,
+       -1.5
+      ]
+     ]
+    },
+    {
+     "id": "f2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      3,
+      3.5,
+      90
+     ],
+     "walk": [
+      [
+       "w2",
+       4.5,
+       1.5
+      ]
+     ]
+    },
+    {
+     "id": "f3",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -1,
+      1,
+      150
+     ],
+     "walk": [
+      [
+       "w3",
+       -3,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "f4",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      6,
+      -2.8,
+      -100
+     ],
+     "walk": [
+      [
+       "w4",
+       4,
+       -2.3
+      ]
+     ]
+    },
+    {
+     "id": "f5",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      12,
+      -3,
+      60
+     ],
+     "walk": [
+      [
+       "w5",
+       10.5,
+       -2.5
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "bird_0",
+     "w1",
+     0.5
+    ],
+    [
+     "bird_2",
+     "w5",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 3,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w12",
+     "on": "principal",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w15",
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Ninety kids left. Then forty. Then just me. My eyes were closing.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -2,
+     0.5,
+     0
+    ]
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "leo",
+     "size": "wide",
+     "height": "high",
+     "az": 15
+    },
+    {
+     "at": "w8",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "turn": -40,
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "teary",
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sleep",
+     "at": "w10"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p_nora",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      0,
+      3.0,
+      20
+     ]
+    },
+    {
+     "id": "p_ben",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      2.2,
+      -1.5,
+      20
+     ]
+    },
+    {
+     "id": "p_kai",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      4.5,
+      3.0,
+      20
+     ]
+    },
+    {
+     "id": "p_lily",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      9,
+      3.0,
+      20
+     ]
+    },
+    {
+     "id": "p_zoe",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      6.8,
+      -1.5,
+      20
+     ]
+    },
+    {
+     "id": "p_mia",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      11.3,
+      -1.5,
+      20
+     ]
+    },
+    {
+     "id": "g0",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -8,
+      2.5,
+      40
+     ]
+    },
+    {
+     "id": "g1",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -6,
+      -2.0,
+      -30
+     ]
+    },
+    {
+     "id": "g2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      12,
+      0.0,
+      90
+     ]
+    },
+    {
+     "id": "g3",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11,
+      0.5,
+      10
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop_2",
+     "w3",
+     0.4
+    ],
+    [
+     "ui_pop_3",
+     "w5",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "That's when I remembered the fun facts. So I stopped fighting it. I fell asleep, standing up.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -2,
+     0.5,
+     0
+    ]
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w12",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "think",
+     "face": "smug",
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "rest",
+     "face": "happy",
+     "at": "w9"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sleep",
+     "at": "w13"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p_nora",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      0,
+      3.0,
+      20
+     ]
+    },
+    {
+     "id": "p_ben",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      2.2,
+      -1.5,
+      20
+     ]
+    },
+    {
+     "id": "p_kai",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      4.5,
+      3.0,
+      20
+     ]
+    },
+    {
+     "id": "p_lily",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      9,
+      3.0,
+      20
+     ]
+    },
+    {
+     "id": "p_zoe",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      6.8,
+      -1.5,
+      20
+     ]
+    },
+    {
+     "id": "p_mia",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      11.3,
+      -1.5,
+      20
+     ]
+    }
+   ],
+   "not_shown": {
+    "fell": "'fell asleep, standing up': he sleeps on his feet, as the line says"
+   },
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And I snored. Right into his microphone. The longest, loudest, most boring snore in history.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -5.2,
+     0.6,
+     -40
+    ],
+    "principal": [
+     -9.5,
+     -1.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "worried",
+     "at": "w8"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w11"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      -7.8,
+      0.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:microphone"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w3",
+     "on": [
+      "leo",
+      "prop:microphone"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": -25
+    },
+    {
+     "at": "w7",
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": [
+      "principal",
+      "leo"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Principal Grimm's mouth twitched. He fought it. He lost. Poof.",
+   "set": "cafeteria",
+   "place": {
+    "principal": [
+     -9.5,
+     -1.5,
+     -30
+    ],
+    "leo": [
+     -5.2,
+     0.6,
+     -40
+    ]
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "close",
+     "height": "chest",
+     "az": 45
+    },
+    {
+     "at": "w4",
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 30
+    },
+    {
+     "at": "w7",
+     "on": "principal",
+     "size": "close",
+     "height": "chest",
+     "az": 50
+    }
+   ],
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "pain",
+     "at": "w4"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": "w7"
+    },
+    {
+     "who": "principal",
+     "do": "turkey",
+     "id": "p_principal",
+     "at": "w9"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      -7.8,
+      0.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p_principal",
+     "style": "pigeon",
+     "scale": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "bird_1",
+     "w9+0.3",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nora popped back first. Then Ben. Then the whole cafeteria.",
+   "set": "cafeteria",
+   "place": {
+    "nora": [
+     0,
+     3.0,
+     20
+    ],
+    "ben": [
+     2.2,
+     -1.5,
+     20
+    ],
+    "kai": [
+     4.5,
+     3.0,
+     20
+    ],
+    "lily": [
+     9,
+     3.0,
+     20
+    ],
+    "zoe": [
+     6.8,
+     -1.5,
+     20
+    ],
+    "jax": [
+     -3.5,
+     -2.5,
+     -10
+    ],
+    "mia": [
+     11.3,
+     -1.5,
+     20
+    ],
+    "leo": [
+     -6,
+     2.0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "unturkey",
+     "id": "p_nora",
+     "at": "w1"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "ben",
+     "do": "unturkey",
+     "id": "p_ben",
+     "at": "w5"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "unturkey",
+     "id": "p_kai",
+     "at": "w8"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    },
+    {
+     "who": "lily",
+     "do": "unturkey",
+     "id": "p_lily",
+     "at": "w8+0.15"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": "w8+0.15"
+    },
+    {
+     "who": "zoe",
+     "do": "unturkey",
+     "id": "p_zoe",
+     "at": "w8+0.3"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": "w8+0.3"
+    },
+    {
+     "who": "jax",
+     "do": "unturkey",
+     "id": "p_jax",
+     "at": "w9"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": "w9"
+    },
+    {
+     "who": "mia",
+     "do": "unturkey",
+     "id": "p_mia",
+     "at": "w9+0.15"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w9+0.15"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p_nora",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      0,
+      3.0,
+      20
+     ]
+    },
+    {
+     "id": "p_ben",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      2.2,
+      -1.5,
+      20
+     ]
+    },
+    {
+     "id": "p_kai",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      4.5,
+      3.0,
+      20
+     ]
+    },
+    {
+     "id": "p_lily",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      9,
+      3.0,
+      20
+     ]
+    },
+    {
+     "id": "p_zoe",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      6.8,
+      -1.5,
+      20
+     ]
+    },
+    {
+     "id": "p_jax",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      -3.5,
+      -2.5,
+      -10
+     ]
+    },
+    {
+     "id": "p_mia",
+     "style": "pigeon",
+     "scale": 0.6,
+     "at": [
+      11.3,
+      -1.5,
+      20
+     ]
+    },
+    {
+     "id": "p_principal",
+     "style": "pigeon",
+     "scale": 0.7,
+     "at": [
+      -9.5,
+      -1.5,
+      -30
+     ]
+    }
+   ],
+   "not_shown": {
+    "popped": "they pop back from pigeons into kids (sparkle), not out of the floor"
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 3,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": {
+      "x": 2.2,
+      "y": -1.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": {
+      "x": 5,
+      "y": 1,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Now our principal delivers the mail by beak.",
+   "set": "driveway",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "p_principal",
+     "style": "pigeon",
+     "scale": 0.7,
+     "at": [
+      -4,
+      2,
+      -70
+     ],
+     "pecks": [
+      "w7"
+     ],
+     "walk": [
+      [
+       "w2",
+       3.5,
+       1.5
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mailbag",
+     "name": "mail",
+     "pos": [
+      4.6,
+      1.2,
+      0
+     ],
+     "yaw": 30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -0.5,
+      "y": 1.8,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": {
+      "x": 3.8,
+      "y": 1.4,
+      "yaw": 0
+     },
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "bird_3",
+     "w7",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

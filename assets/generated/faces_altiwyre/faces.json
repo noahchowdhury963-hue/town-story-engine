@@ -1,0 +1,37 @@
+{
+ "source": "Altiwyre Bonus Face Pack (user's FacePack.rbxm, 2026-12-16), Roblox image asset ids",
+ "map": {
+  "joy": 6375861659,
+  "happy": 6443746699,
+  "grin": 6443708593,
+  "talk": 6443709596,
+  "shock": 7802852757,
+  "scream": 7802852009,
+  "terror": 6443708737,
+  "worried": 6443747109,
+  "cry": 6443732008,
+  "sob": 6375861436,
+  "teary": 6443758038,
+  "sad": 6443717181,
+  "angry": 7802851503,
+  "furious": 6443708470,
+  "evil": 6443736604,
+  "smug": 6375864169,
+  "sus": 6443709309,
+  "dizzy": 6375867177,
+  "neutral": 6553092722,
+  "blank": 7802852507,
+  "pain": 6375863850
+ },
+ "rest": [
+  6443708937,
+  6375861873,
+  7802851861,
+  6443709778,
+  7802852651,
+  6511108957,
+  6557917952
+ ],
+ "note": "rest1..rest7 = calm resting faces, picked per character when a plan sets face_set (default_faces auto)",
+ "restored_2026_12_18": "user wants the pack as-is, only rest1 never used"
+}

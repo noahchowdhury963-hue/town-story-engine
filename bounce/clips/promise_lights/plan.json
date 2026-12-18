@@ -1,0 +1,4272 @@
+{
+ "cast": {
+  "noob": "noob",
+  "pip": "remy",
+  "mayor": "mayor",
+  "hobb": "gary",
+  "g1": "principal",
+  "g2": "teacher",
+  "k1": "lily",
+  "k2": "kai",
+  "k3": "dex",
+  "k4": "mia",
+  "k5": "milo",
+  "k6": "zoe",
+  "c1": "ben",
+  "c2": "nora",
+  "c3": "theo",
+  "c4": "ivy",
+  "c5": "jax",
+  "c6": "tess",
+  "c7": "skye",
+  "c8": "rosa",
+  "c9": "mom",
+  "c10": "dad",
+  "c11": "lunchlady",
+  "c12": "fogg"
+ },
+ "extras_pool": [
+  "red",
+  "doctor",
+  "grandma",
+  "pizza_guy",
+  "dad_rain"
+ ],
+ "belly": false,
+ "anim_style": "smooth",
+ "cam_style": "cine",
+ "face_set": "altiwyre",
+ "face_rest": {
+  "noob": "joy",
+  "mayor": "smug"
+ },
+ "beats": [
+  {
+   "text": "In this world, every promise you make turns into a light.",
+   "set": "town_square",
+   "place": {
+    "k1": [
+     -2.6,
+     -5.0,
+     0
+    ],
+    "k2": [
+     2.6,
+     -5.6,
+     0
+    ],
+    "c1": [
+     -9,
+     -4,
+     -25
+    ],
+    "c2": [
+     9,
+     -4.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "k1",
+     "do": "run",
+     "to": [
+      -2.6,
+      1.5
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "k2",
+     "do": "run",
+     "to": [
+      2.6,
+      1.2
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "k1",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "k2",
+     "do": "hop",
+     "at": "w4+0.08"
+    },
+    {
+     "who": "k1",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "k2",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w4+0.08",
+     "face": "joy"
+    },
+    {
+     "who": "k1",
+     "do": "orb",
+     "state": "glow",
+     "at": "w4"
+    },
+    {
+     "who": "k2",
+     "do": "orb",
+     "state": "glow",
+     "at": "w4+0.1"
+    },
+    {
+     "who": "k1",
+     "do": "pose",
+     "pose": "point",
+     "at": "w10",
+     "face": "happy",
+     "keep": true
+    },
+    {
+     "who": "c1",
+     "do": "orb",
+     "state": "glow",
+     "at": "w7"
+    },
+    {
+     "who": "c2",
+     "do": "orb",
+     "state": "glow",
+     "at": "w10"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "k1",
+      "k2"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true,
+     "punch": true
+    },
+    {
+     "at": "w4+0.15",
+     "on": [
+      "k1",
+      "k2"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "k1",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "It floats above your head, glowing, until you keep it.",
+   "set": "town_square",
+   "place": {
+    "k1": [
+     -2.0,
+     3.0,
+     -20
+    ],
+    "k2": [
+     2.0,
+     3.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "k1",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "k1",
+     "do": "look",
+     "nod": -25,
+     "at": "w1"
+    },
+    {
+     "who": "k2",
+     "do": "look",
+     "nod": -25,
+     "at": "w2"
+    }
+   ],
+   "orbs": {
+    "k1": "glow",
+    "k2": "glow"
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": "k1",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w5",
+     "on": "k1",
+     "size": "xclose",
+     "height": "high",
+     "az": 20
+    },
+    {
+     "at": "w6",
+     "on": [
+      "k1",
+      "k2"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Keep it, and it bursts into sparkles.",
+   "set": "town_square",
+   "place": {
+    "k1": [
+     -1.9,
+     3.0,
+     -35
+    ],
+    "k2": [
+     1.9,
+     3.0,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "k1",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0.0,
+     "until": "w4"
+    },
+    {
+     "who": "k1",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "happy"
+    },
+    {
+     "who": "k2",
+     "do": "face",
+     "face": "love",
+     "at": "w1"
+    },
+    {
+     "who": "k1",
+     "do": "orb",
+     "state": "burst",
+     "at": "w4"
+    },
+    {
+     "who": "k1",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "k2",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    },
+    {
+     "who": "k1",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6",
+     "face": "joy"
+    }
+   ],
+   "orbs": {
+    "k1": "glow",
+    "k2": "glow"
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "k1",
+      "k2"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4-0.1",
+     "on": "k1",
+     "size": "close",
+     "height": "chest",
+     "az": -45,
+     "world_az": true,
+     "punch": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Break it, and it goes black forever.",
+   "set": "town_square",
+   "place": {
+    "k3": [
+     0.5,
+     3.0,
+     10
+    ],
+    "k4": [
+     -3.5,
+     2.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "k3",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w0",
+     "until": "w4"
+    },
+    {
+     "who": "k4",
+     "do": "face",
+     "face": "sad",
+     "at": "w1"
+    },
+    {
+     "who": "k4",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w1",
+     "face": "sad"
+    },
+    {
+     "who": "k3",
+     "do": "orb",
+     "state": "black",
+     "at": "w5"
+    },
+    {
+     "who": "k3",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "k3",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w6",
+     "face": "terror"
+    }
+   ],
+   "orbs": {
+    "k3": "glow"
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "k3",
+      "k4"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": "k3",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "punch": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "And everyone can see it.",
+   "set": "town_square",
+   "place": {
+    "k3": [
+     0,
+     2.5,
+     0
+    ],
+    "c3": [
+     -4.5,
+     -1.5,
+     -25
+    ],
+    "c4": [
+     4.5,
+     -1,
+     25
+    ],
+    "c5": [
+     -8.5,
+     -3,
+     -35
+    ],
+    "c6": [
+     8.5,
+     -3.5,
+     35
+    ],
+    "c7": [
+     -1.5,
+     -5.5,
+     -5
+    ]
+   },
+   "do": [
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "point",
+     "at": "w0",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "c4",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "c5",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "c6",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "k3",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w0",
+     "face": "cry"
+    }
+   ],
+   "orbs": {
+    "k3": "black"
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "k3",
+      "c3",
+      "c4",
+      "c5",
+      "c6"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So our mayor made one rule.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     0,
+     -11.0,
+     0
+    ],
+    "c1": [
+     -6,
+     2,
+     160
+    ],
+    "c2": [
+     6,
+     2.5,
+     -160
+    ],
+    "c3": [
+     -2,
+     4,
+     175
+    ],
+    "c4": [
+     3,
+     5,
+     -170
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "smug"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "point",
+     "at": "w5",
+     "face": "evil",
+     "keep": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "mic",
+     "pos": [
+      1.5,
+      -9.8,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "tower",
+     "pos": [
+      0,
+      -25,
+      0
+     ],
+     "size": [
+      12,
+      10,
+      46
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "mayor",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "pose_at": "w1"
+    },
+    {
+     "at": "w4",
+     "on": "mayor",
+     "size": "close",
+     "height": "ground",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "No promises. Not one. Not ever.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     0,
+     -11.0,
+     0
+    ],
+    "k5": [
+     -3.5,
+     1.5,
+     175
+    ],
+    "k6": [
+     3.5,
+     1.0,
+     -175
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "point",
+     "at": "w0",
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "mayor",
+     "do": "look",
+     "turn": -25,
+     "at": "w2"
+    },
+    {
+     "who": "mayor",
+     "do": "look",
+     "turn": 25,
+     "at": "w3"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5",
+     "face": "furious"
+    },
+    {
+     "who": "k5",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    },
+    {
+     "who": "k6",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": true
+    },
+    {
+     "at": "w2",
+     "on": "mayor",
+     "size": "xclose",
+     "height": "ground",
+     "az": -20
+    },
+    {
+     "at": "w4",
+     "on": "mayor",
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "punch": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Old Mr Hobb broke that rule.",
+   "set": "town_square",
+   "place": {
+    "hobb": [
+     0,
+     -8.0,
+     0
+    ],
+    "k1": [
+     -4.5,
+     -5,
+     -140
+    ],
+    "k2": [
+     4.5,
+     -5,
+     140
+    ]
+   },
+   "do": [
+    {
+     "who": "hobb",
+     "do": "pose",
+     "pose": "wave",
+     "at": "w0",
+     "face": "happy"
+    },
+    {
+     "who": "hobb",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w3",
+     "face": "smug"
+    }
+   ],
+   "frames": [
+    {
+     "name": "tower",
+     "pos": [
+      0,
+      -25,
+      0
+     ],
+     "size": [
+      12,
+      10,
+      46
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "hobb",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "pose_at": "w1"
+    },
+    {
+     "at": "w3",
+     "on": "hobb",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "He promised the kids he'd fix the clock tower.",
+   "set": "town_square",
+   "place": {
+    "hobb": [
+     0,
+     -8.0,
+     0
+    ],
+    "k1": [
+     -4.5,
+     -5,
+     -140
+    ],
+    "k2": [
+     4.5,
+     -5,
+     140
+    ],
+    "k5": [
+     -7.5,
+     -7,
+     -110
+    ]
+   },
+   "do": [
+    {
+     "who": "hobb",
+     "do": "orb",
+     "state": "glow",
+     "at": "w1"
+    },
+    {
+     "who": "hobb",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "k1",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "k2",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "hobb",
+     "do": "pose",
+     "pose": "point",
+     "at": "w7",
+     "face": "happy"
+    }
+   ],
+   "frames": [
+    {
+     "name": "tower",
+     "pos": [
+      0,
+      -25,
+      0
+     ],
+     "size": [
+      12,
+      10,
+      46
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "hobb",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "hobb",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "pose_at": "w7"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "He never did.",
+   "set": "park",
+   "place": {
+    "hobb": [
+     -2,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hobb",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    },
+    {
+     "who": "hobb",
+     "do": "nod",
+     "at": "w1"
+    }
+   ],
+   "orbs": {
+    "hobb": "glow"
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": "hobb",
+     "size": "medium",
+     "height": "high",
+     "az": 15
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "His light turned black right over the square,",
+   "set": "town_square",
+   "place": {
+    "hobb": [
+     0,
+     -2.0,
+     0
+    ],
+    "k1": [
+     -4,
+     2.5,
+     -140
+    ],
+    "k2": [
+     4,
+     2.5,
+     140
+    ],
+    "c1": [
+     -7,
+     -1,
+     -100
+    ],
+    "c2": [
+     7,
+     -1.5,
+     100
+    ]
+   },
+   "do": [
+    {
+     "who": "hobb",
+     "do": "orb",
+     "state": "black",
+     "at": "w3"
+    },
+    {
+     "who": "hobb",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w3",
+     "face": "terror"
+    },
+    {
+     "who": "k1",
+     "do": "shock",
+     "at": "w3+0.2"
+    },
+    {
+     "who": "k2",
+     "do": "shock",
+     "at": "w3+0.25"
+    },
+    {
+     "who": "c1",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "shock",
+     "keep": true
+    }
+   ],
+   "orbs": {
+    "hobb": "glow"
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": "hobb",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": [
+      "hobb",
+      "c1",
+      "c2"
+     ],
+     "size": "wide",
+     "height": "top",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "and the mayor threw him out of town that night.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     -4,
+     -3,
+     -60
+    ],
+    "hobb": [
+     3.6,
+     -1.5,
+     90
+    ],
+    "g1": [
+     -1.0,
+     -5.5,
+     90
+    ],
+    "g2": [
+     0.5,
+     2.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "evil",
+     "keep": true
+    },
+    {
+     "who": "hobb",
+     "do": "walk",
+     "to": [
+      16,
+      -1
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "g1",
+     "do": "walk",
+     "to": [
+      11,
+      -2.5
+     ],
+     "at": "w3+0.3"
+    },
+    {
+     "who": "g2",
+     "do": "walk",
+     "to": [
+      11,
+      3.0
+     ],
+     "at": "w4"
+    }
+   ],
+   "orbs": {
+    "hobb": "black"
+   },
+   "look": "night",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "hobb",
+     "size": "medium",
+     "height": "chest",
+     "az": -70,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But I had a secret.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "neutral",
+     "at": "w0"
+    },
+    {
+     "who": "noob",
+     "do": "look",
+     "turn": -35,
+     "at": "w1"
+    },
+    {
+     "who": "noob",
+     "do": "look",
+     "turn": 30,
+     "at": "w4"
+    }
+   ],
+   "orbs": {
+    "noob": "glow"
+   },
+   "hats": {
+    "noob": 1
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "punch": true
+    }
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "Under my hat, every single day,",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     -10,
+     2,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "walk",
+     "to": [
+      6,
+      2
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "neutral",
+     "at": "w0"
+    }
+   ],
+   "orbs": {
+    "noob": "glow"
+   },
+   "hats": {
+    "noob": 1
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "follow": true
+    }
+   ],
+   "life": [
+    2,
+    2
+   ]
+  },
+  {
+   "text": "I was hiding a light.",
+   "set": "bedroom",
+   "place": {
+    "noob": [
+     0,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "hat",
+     "on": 0,
+     "at": "w2"
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w2",
+     "face": "rest3"
+    },
+    {
+     "who": "noob",
+     "do": "orb",
+     "state": "glow",
+     "at": "w2+0.05",
+     "sfx": false
+    }
+   ],
+   "orbs": {
+    "noob": "glow"
+   },
+   "hats": {
+    "noob": 1
+   },
+   "look": "hall_night",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4-0.2",
+     "on": "noob",
+     "size": "close",
+     "height": "ground",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Because I made a promise to my best friend, Pip.",
+   "set": "bedroom",
+   "place": {
+    "noob": [
+     -2.7,
+     -0.4,
+     -55
+    ],
+    "pip": [
+     2.7,
+     -1.6,
+     55
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4+0.15"
+    },
+    {
+     "who": "noob",
+     "do": "orb",
+     "state": "glow",
+     "at": "w4+0.2"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "happy",
+     "at": "w7"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "wave",
+     "at": "w9",
+     "face": "joy"
+    }
+   ],
+   "look": "room",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": -35,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "world_az": true,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Pip is scared of the dark.",
+   "set": "bedroom",
+   "place": {
+    "pip": [
+     0,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w0",
+     "face": "terror"
+    },
+    {
+     "who": "pip",
+     "do": "look",
+     "turn": -30,
+     "at": "w5"
+    }
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "prop": "duck_night_light",
+     "name": "nightlight",
+     "pos": [
+      2.6,
+      -3.2,
+      0
+     ],
+     "yaw": -30
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "pip",
+     "size": "close",
+     "height": "ground",
+     "az": 0,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He still sleeps with a nightlight shaped like a duck.",
+   "set": "bedroom",
+   "place": {
+    "pip": [
+     0,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "sleep",
+     "on": "bed",
+     "at": 0.0
+    }
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "prop": "duck_night_light",
+     "name": "night-lights",
+     "pos": [
+      -4.3,
+      -5.4,
+      0
+     ],
+     "yaw": -30,
+     "scale": 1.7
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "pip",
+      "prop:night-lights"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": -30,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "pip",
+      "prop:night-lights"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": -20,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And I promised I'd never tell anyone.",
+   "set": "bedroom",
+   "place": {
+    "noob": [
+     0,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w1",
+     "face": "rest3"
+    },
+    {
+     "who": "noob",
+     "do": "nod",
+     "at": "w4"
+    },
+    {
+     "who": "noob",
+     "do": "orb",
+     "state": "glow",
+     "at": "w2",
+     "k": 1.4,
+     "dur": 0.3,
+     "sfx": false
+    }
+   ],
+   "orbs": {
+    "noob": "glow"
+   },
+   "look": "room",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Pip was the only one who knew.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     -2.2,
+     3,
+     -30
+    ],
+    "pip": [
+     2.2,
+     3,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "look",
+     "nod": -20,
+     "at": "w1"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "happy",
+     "at": "w6"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "smug"
+    }
+   ],
+   "orbs": {
+    "noob": "glow"
+   },
+   "hats": {
+    "noob": 1
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "noob",
+      "pip"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "Then the mayor put up a poster.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     -3.2,
+     0.5,
+     -60
+    ],
+    "g1": [
+     -6.5,
+     -1,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "evil"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "point",
+     "at": "w6",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "mayor",
+     "do": "sfx",
+     "name": "wood_knock",
+     "gain": 0.5,
+     "at": "w4"
+    },
+    {
+     "who": "mayor",
+     "do": "sfx",
+     "name": "wood_knock",
+     "gain": 0.5,
+     "at": "w4+0.25"
+    }
+   ],
+   "props": [
+    {
+     "prop": "promise_poster",
+     "name": "poster",
+     "pos": [
+      1.5,
+      -1.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "mayor",
+      "prop:poster"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w6-0.2",
+     "on": "prop:poster",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Find a hidden light, win a year of free pizza.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -4.5,
+     3.5,
+     160
+    ],
+    "c2": [
+     -1.2,
+     4.5,
+     175
+    ],
+    "pip": [
+     3.0,
+     4.0,
+     -165
+    ]
+   },
+   "do": [
+    {
+     "who": "c1",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "love",
+     "at": "w1"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "love",
+     "at": "w9"
+    },
+    {
+     "who": "pip",
+     "do": "look",
+     "nod": -10,
+     "at": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "promise_poster",
+     "name": "poster",
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      3.8,
+      -1.2,
+      0
+     ],
+     "yaw": 10
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza2",
+     "pos": [
+      3.8,
+      -1.2,
+      0.5
+     ],
+     "yaw": -5
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "prop:poster",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": [
+      "pip",
+      "prop:pizza"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -140,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The next morning, Pip wouldn't look at me.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     -1.6,
+     3,
+     -20
+    ],
+    "pip": [
+     2.6,
+     1.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "turn",
+     "yaw": -130,
+     "at": "w4"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "sad",
+     "at": "w4"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    }
+   ],
+   "orbs": {
+    "noob": "glow"
+   },
+   "hats": {
+    "noob": 1
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "And the mayor's guards pulled off my hat in the middle of the square.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     2,
+     0
+    ],
+    "g1": [
+     -4.6,
+     1.5,
+     -80
+    ],
+    "g2": [
+     4.6,
+     1.5,
+     80
+    ],
+    "c1": [
+     -8,
+     -2,
+     30
+    ],
+    "c2": [
+     8,
+     -2.5,
+     -30
+    ],
+    "c3": [
+     -5,
+     -4.5,
+     10
+    ],
+    "c4": [
+     5,
+     -4.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "g1",
+     "do": "walk",
+     "to": [
+      -3.4,
+      2.0
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "g2",
+     "do": "walk",
+     "to": [
+      3.4,
+      2.0
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "g2",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w4"
+    },
+    {
+     "who": "noob",
+     "do": "hat",
+     "on": 0,
+     "at": "w4+0.15"
+    },
+    {
+     "who": "g2",
+     "do": "hold",
+     "item": "noob_hat",
+     "at": "w4+0.2"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w7",
+     "face": "terror"
+    },
+    {
+     "who": "noob",
+     "do": "orb",
+     "state": "glow",
+     "at": "w4+0.15",
+     "sfx": true
+    }
+   ],
+   "orbs": {
+    "noob": "glow"
+   },
+   "hats": {
+    "noob": 1
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "noob",
+      "g1",
+      "g2"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "noob",
+     "size": "close",
+     "height": "ground",
+     "az": 0,
+     "punch": true
+    },
+    {
+     "at": "w10",
+     "on": [
+      "noob",
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The whole town gasped.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     2,
+     0
+    ],
+    "c1": [
+     -6.5,
+     -1,
+     -30
+    ],
+    "c2": [
+     6.5,
+     -1.5,
+     30
+    ],
+    "c3": [
+     -3.5,
+     -4,
+     -15
+    ],
+    "c4": [
+     3.5,
+     -4.5,
+     15
+    ],
+    "c5": [
+     -10.6,
+     3.0,
+     -60
+    ],
+    "c6": [
+     10.6,
+     3.4,
+     60
+    ],
+    "c7": [
+     -2.2,
+     -8.5,
+     -5
+    ],
+    "c8": [
+     3.0,
+     -9.0,
+     5
+    ]
+   },
+   "do": [
+    {
+     "who": "c1",
+     "do": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "c2",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "c3",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "c4",
+     "do": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "c5",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "c6",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "c7",
+     "do": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "c8",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "c4",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "c7",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "orbs": {
+    "noob": "glow"
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "c1",
+      "c3",
+      "c4",
+      "c2"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Tell us the promise,\" the mayor said, \"and the light goes black.\"",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     0,
+     -5,
+     0
+    ],
+    "noob": [
+     3.4,
+     3.4,
+     150
+    ],
+    "g1": [
+     -4.5,
+     -4.5,
+     -20
+    ],
+    "g2": [
+     4.5,
+     -4.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w0",
+     "face": "evil",
+     "keep": true
+    },
+    {
+     "who": "mayor",
+     "do": "walk",
+     "to": [
+      0,
+      -2.6
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w11",
+     "face": "furious"
+    }
+   ],
+   "orbs": {
+    "noob": "glow"
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true,
+     "punch": true
+    },
+    {
+     "at": "w6+0.3",
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": -25
+    },
+    {
+     "at": "w10",
+     "on": "mayor",
+     "size": "xclose",
+     "height": "chest",
+     "az": -40
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Everyone was staring.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     2,
+     0
+    ],
+    "c1": [
+     -6.5,
+     -1,
+     -30
+    ],
+    "c2": [
+     6.5,
+     -1.5,
+     30
+    ],
+    "c3": [
+     -3.5,
+     -4,
+     -15
+    ],
+    "c4": [
+     3.5,
+     -4.5,
+     15
+    ],
+    "c5": [
+     -10.6,
+     3.0,
+     -60
+    ],
+    "c6": [
+     10.6,
+     3.4,
+     60
+    ],
+    "c7": [
+     -2.2,
+     -8.5,
+     -5
+    ],
+    "c8": [
+     3.0,
+     -9.0,
+     5
+    ]
+   },
+   "do": [
+    {
+     "who": "c1",
+     "do": "face",
+     "face": "sus",
+     "at": "w0"
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "sus",
+     "at": "w0"
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "sus",
+     "at": "w0"
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "sus",
+     "at": "w0"
+    },
+    {
+     "who": "c5",
+     "do": "face",
+     "face": "sus",
+     "at": "w0"
+    },
+    {
+     "who": "c6",
+     "do": "face",
+     "face": "sus",
+     "at": "w0"
+    },
+    {
+     "who": "c7",
+     "do": "face",
+     "face": "sus",
+     "at": "w0"
+    },
+    {
+     "who": "c8",
+     "do": "face",
+     "face": "sus",
+     "at": "w0"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    }
+   ],
+   "orbs": {
+    "noob": "glow"
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "c1",
+      "c3",
+      "c4",
+      "c2"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Pip was holding a pizza box.",
+   "set": "town_square",
+   "place": {
+    "pip": [
+     0,
+     3,
+     0
+    ],
+    "c1": [
+     -4,
+     1,
+     30
+    ],
+    "c2": [
+     4,
+     1,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "hold",
+     "item": "pizza_box",
+     "at": 0.0
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "pip",
+     "do": "look",
+     "nod": 15,
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "pip",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": 40
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I looked at him... and I said nothing.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     -1.5,
+     2,
+     -60
+    ],
+    "pip": [
+     2.5,
+     3,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "hold",
+     "item": "pizza_box",
+     "at": 0.0
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "sad",
+     "at": "w0"
+    },
+    {
+     "who": "noob",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w4"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "neutral",
+     "at": "w7"
+    },
+    {
+     "who": "noob",
+     "do": "look",
+     "nod": -8,
+     "at": "w7"
+    }
+   ],
+   "orbs": {
+    "noob": "glow"
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "noob",
+      "pip"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My light got brighter.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     2,
+     0
+    ],
+    "c3": [
+     -4,
+     -4.5,
+     25
+    ],
+    "c4": [
+     4,
+     -4.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "orb",
+     "state": "glow",
+     "at": "w3",
+     "k": 2.6,
+     "dur": 0.6
+    },
+    {
+     "who": "noob",
+     "do": "sfx",
+     "name": "rise",
+     "gain": 0.6,
+     "at": "w2"
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "orbs": {
+    "noob": "glow"
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "close",
+     "height": "ground",
+     "az": 15,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Tell us!\" the mayor yelled.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     0,
+     -2.6,
+     0
+    ],
+    "g1": [
+     -3,
+     -4.5,
+     20
+    ],
+    "noob": [
+     0,
+     2.5,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "furious"
+    },
+    {
+     "who": "mayor",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "furious",
+     "keep": true
+    }
+   ],
+   "orbs": {
+    "noob": [
+     "glow",
+     2.6
+    ]
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": "mayor",
+     "size": "xclose",
+     "height": "ground",
+     "az": 0,
+     "punch": true
+    },
+    {
+     "at": "w3",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 40
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I said nothing again.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "sleep",
+     "at": "w0"
+    },
+    {
+     "who": "noob",
+     "do": "orb",
+     "state": "glow",
+     "at": "w2",
+     "k": 4.5,
+     "dur": 0.7
+    },
+    {
+     "who": "noob",
+     "do": "sfx",
+     "name": "rise",
+     "gain": 0.7,
+     "at": "w2"
+    }
+   ],
+   "orbs": {
+    "noob": [
+     "glow",
+     2.6
+    ]
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w3",
+     "on": "noob",
+     "size": "medium",
+     "height": "ground",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It got so bright the whole square turned gold.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     2,
+     0
+    ],
+    "c1": [
+     -6.5,
+     -1,
+     -30
+    ],
+    "c2": [
+     6.5,
+     -1.5,
+     30
+    ],
+    "c3": [
+     -3.5,
+     -4,
+     -15
+    ],
+    "c4": [
+     3.5,
+     -4.5,
+     15
+    ],
+    "c5": [
+     -10.6,
+     3.0,
+     -60
+    ],
+    "c6": [
+     10.6,
+     3.4,
+     60
+    ],
+    "c7": [
+     -2.2,
+     -8.5,
+     -5
+    ],
+    "c8": [
+     3.0,
+     -9.0,
+     5
+    ],
+    "mayor": [
+     0,
+     -11.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "orb",
+     "state": "glow",
+     "at": "w0",
+     "k": 9.0,
+     "dur": 1.0
+    },
+    {
+     "who": "c1",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "c2",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "c4",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "c5",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "c6",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "c7",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "c8",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w3",
+     "face": "furious"
+    }
+   ],
+   "orbs": {
+    "noob": [
+     "glow",
+     4.5
+    ]
+   },
+   "look": "gold",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": [
+      "noob",
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "mayor"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then Pip dropped the pizza.",
+   "set": "town_square",
+   "place": {
+    "pip": [
+     0,
+     3,
+     0
+    ],
+    "noob": [
+     -4,
+     1.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "hold",
+     "item": "pizza_box",
+     "at": 0.0,
+     "until": "w2+0.1"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "cry",
+     "at": "w2"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w4",
+     "face": "cry"
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      0.4,
+      4.4,
+      0.0
+     ],
+     "show": "w2+0.1",
+     "path": [
+      [
+       "w2+0.1",
+       0.4,
+       4.6,
+       0,
+       2.6,
+       0
+      ],
+      [
+       "w2+0.45",
+       0.4,
+       4.9,
+       30,
+       0.05,
+       25
+      ],
+      [
+       "w2+0.6",
+       0.4,
+       5.0,
+       35,
+       0.05,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "slice",
+     "pos": [
+      1.6,
+      5.4,
+      0.1
+     ],
+     "show": "w2+0.5"
+    }
+   ],
+   "orbs": {
+    "noob": [
+     "glow",
+     9.0
+    ]
+   },
+   "look": "gold",
+   "sfx": [
+    [
+     "thud",
+     "w2+0.45",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "pip",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2+0.05",
+     "on": [
+      "pip",
+      "prop:pizza"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"I'm scared of the dark!\" he shouted.",
+   "set": "town_square",
+   "place": {
+    "pip": [
+     0,
+     3,
+     0
+    ],
+    "c1": [
+     -5,
+     0,
+     40
+    ],
+    "c2": [
+     5,
+     0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "scream"
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "point",
+     "at": "w6",
+     "face": "cry",
+     "keep": true
+    },
+    {
+     "who": "c1",
+     "do": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "c2",
+     "do": "shock",
+     "at": "w4"
+    }
+   ],
+   "look": "gold",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "pip",
+     "size": "close",
+     "height": "ground",
+     "az": 0,
+     "punch": true
+    },
+    {
+     "at": "w5",
+     "on": "pip",
+     "size": "medium",
+     "height": "chest",
+     "az": 25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"That's the secret! I'm scared of the dark!\"",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     2,
+     0
+    ],
+    "c1": [
+     -6.5,
+     -1,
+     -30
+    ],
+    "c2": [
+     6.5,
+     -1.5,
+     30
+    ],
+    "c3": [
+     -3.5,
+     -4,
+     -15
+    ],
+    "c4": [
+     3.5,
+     -4.5,
+     15
+    ],
+    "c5": [
+     -10.6,
+     3.0,
+     -60
+    ],
+    "c6": [
+     10.6,
+     3.4,
+     60
+    ],
+    "c7": [
+     -2.2,
+     -8.5,
+     -5
+    ],
+    "c8": [
+     3.0,
+     -9.0,
+     5
+    ],
+    "pip": [
+     3.5,
+     3.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w0",
+     "face": "scream"
+    },
+    {
+     "who": "c3",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "c4",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "c7",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w4",
+     "face": "scream"
+    }
+   ],
+   "orbs": {
+    "noob": [
+     "glow",
+     9.0
+    ]
+   },
+   "look": "gold",
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "pip",
+      "noob"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "c1",
+      "c3",
+      "c5"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My light burst into a million sparkles.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     2,
+     0
+    ],
+    "c1": [
+     -6.5,
+     -1,
+     -30
+    ],
+    "c2": [
+     6.5,
+     -1.5,
+     30
+    ],
+    "c3": [
+     -3.5,
+     -4,
+     -15
+    ],
+    "c4": [
+     3.5,
+     -4.5,
+     15
+    ],
+    "c5": [
+     -10.6,
+     3.0,
+     -60
+    ],
+    "c6": [
+     10.6,
+     3.4,
+     60
+    ],
+    "c7": [
+     -2.2,
+     -8.5,
+     -5
+    ],
+    "c8": [
+     3.0,
+     -9.0,
+     5
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "orb",
+     "state": "burst",
+     "at": "w2",
+     "n": 260,
+     "radius": 14.0,
+     "burst_dur": 2.0,
+     "size": 0.55,
+     "gain": 1.0
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "c1",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "c2",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "c5",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "c6",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "c4",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "c7",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "c8",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5",
+     "face": "joy"
+    }
+   ],
+   "orbs": {
+    "noob": [
+     "glow",
+     9.0
+    ]
+   },
+   "look": "gold",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "noob",
+     "size": "close",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": [
+      "noob",
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "A kept promise.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     -2.5,
+     2,
+     -15
+    ],
+    "pip": [
+     2.5,
+     2,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w0",
+     "face": "teary"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "look": "gold",
+   "sfx": [
+    [
+     "sparkle",
+     "w0",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "noob",
+      "pip"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And in all that light, everyone saw something under the mayor's tall hat.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     2,
+     0
+    ],
+    "c1": [
+     -6.5,
+     -1,
+     -30
+    ],
+    "c2": [
+     6.5,
+     -1.5,
+     30
+    ],
+    "c3": [
+     -3.5,
+     -4,
+     -15
+    ],
+    "c4": [
+     3.5,
+     -4.5,
+     15
+    ],
+    "c5": [
+     -10.6,
+     3.0,
+     -60
+    ],
+    "c6": [
+     10.6,
+     3.4,
+     60
+    ],
+    "mayor": [
+     0,
+     -11.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "turn",
+     "yaw": 180,
+     "at": "w5"
+    },
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "point",
+     "at": "w6",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "c4",
+     "do": "pose",
+     "pose": "point",
+     "at": "w6",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "worried",
+     "at": "w7"
+    },
+    {
+     "who": "mayor",
+     "do": "acc_off",
+     "at": "w12+0.05"
+    },
+    {
+     "who": "mayor",
+     "do": "orb",
+     "state": "black",
+     "at": "w12+0.05",
+     "sfx": true
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "terror",
+     "at": "w12+0.1"
+    }
+   ],
+   "props": [
+    {
+     "prop": "top_hat",
+     "name": "hat",
+     "pos": [
+      0,
+      -11.5,
+      5.75
+     ],
+     "show": "w12+0.05",
+     "path": [
+      [
+       "w12+0.05",
+       0,
+       -11.5,
+       0,
+       5.75,
+       0
+      ],
+      [
+       "w12+0.3",
+       1.5,
+       -12,
+       90,
+       10.5,
+       70
+      ],
+      [
+       "w12+1.2",
+       4.5,
+       -13,
+       200,
+       2.0,
+       160
+      ]
+     ]
+    }
+   ],
+   "look": "gold",
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "noob",
+      "c3",
+      "c4",
+      "mayor"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "pose_at": "w12+0.4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "A black light.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     0,
+     -8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w0",
+     "face": "terror"
+    }
+   ],
+   "orbs": {
+    "mayor": "black"
+   },
+   "acc_off": [
+    "mayor"
+   ],
+   "look": "gold",
+   "shots": [
+    {
+     "at": "w0",
+     "on": "mayor",
+     "size": "xclose",
+     "height": "high",
+     "az": -10,
+     "punch": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He broke a promise years ago.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     0,
+     -8,
+     0
+    ],
+    "c3": [
+     -5,
+     -6,
+     -120
+    ],
+    "c4": [
+     5,
+     -6,
+     120
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w0",
+     "face": "cry"
+    },
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "c4",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "angry",
+     "keep": true
+    }
+   ],
+   "orbs": {
+    "mayor": "black"
+   },
+   "acc_off": [
+    "mayor"
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "That's why he banned them.",
+   "set": "town_square",
+   "place": {
+    "mayor": [
+     0,
+     -6,
+     0
+    ],
+    "c1": [
+     -5,
+     -1,
+     150
+    ],
+    "c2": [
+     5,
+     -1,
+     -150
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "backwards",
+     "dist": 3.5,
+     "dur": 1.2,
+     "at": "w0"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "terror",
+     "at": "w0"
+    },
+    {
+     "who": "c1",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "c2",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "angry",
+     "keep": true
+    }
+   ],
+   "orbs": {
+    "mayor": "black"
+   },
+   "acc_off": [
+    "mayor"
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "That night, the whole town made promises again.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -7,
+     0,
+     -25
+    ],
+    "c2": [
+     7,
+     0,
+     25
+    ],
+    "c3": [
+     -4,
+     -4,
+     -15
+    ],
+    "c4": [
+     4,
+     -4,
+     15
+    ],
+    "c5": [
+     -10.5,
+     3,
+     -45
+    ],
+    "c6": [
+     10.5,
+     3,
+     45
+    ],
+    "c7": [
+     -2.5,
+     -7.5,
+     -5
+    ],
+    "c8": [
+     3,
+     -8,
+     5
+    ],
+    "c9": [
+     -13,
+     -3.5,
+     -35
+    ],
+    "c10": [
+     13,
+     -4,
+     35
+    ],
+    "c11": [
+     -7,
+     -10.5,
+     -15
+    ],
+    "c12": [
+     7,
+     -11,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "c7",
+     "do": "orb",
+     "state": "glow",
+     "at": "w3+0.00",
+     "sfx": true
+    },
+    {
+     "who": "c3",
+     "do": "orb",
+     "state": "glow",
+     "at": "w3+0.17",
+     "sfx": false
+    },
+    {
+     "who": "c4",
+     "do": "orb",
+     "state": "glow",
+     "at": "w3+0.34",
+     "sfx": false
+    },
+    {
+     "who": "c1",
+     "do": "orb",
+     "state": "glow",
+     "at": "w3+0.51",
+     "sfx": true
+    },
+    {
+     "who": "c2",
+     "do": "orb",
+     "state": "glow",
+     "at": "w3+0.68",
+     "sfx": false
+    },
+    {
+     "who": "c8",
+     "do": "orb",
+     "state": "glow",
+     "at": "w3+0.85",
+     "sfx": false
+    },
+    {
+     "who": "c5",
+     "do": "orb",
+     "state": "glow",
+     "at": "w3+1.02",
+     "sfx": true
+    },
+    {
+     "who": "c6",
+     "do": "orb",
+     "state": "glow",
+     "at": "w3+1.19",
+     "sfx": false
+    },
+    {
+     "who": "c11",
+     "do": "orb",
+     "state": "glow",
+     "at": "w3+1.36",
+     "sfx": false
+    },
+    {
+     "who": "c12",
+     "do": "orb",
+     "state": "glow",
+     "at": "w3+1.53",
+     "sfx": true
+    },
+    {
+     "who": "c9",
+     "do": "orb",
+     "state": "glow",
+     "at": "w3+1.70",
+     "sfx": false
+    },
+    {
+     "who": "c10",
+     "do": "orb",
+     "state": "glow",
+     "at": "w3+1.87",
+     "sfx": false
+    },
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6",
+     "face": "joy"
+    },
+    {
+     "who": "c4",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6",
+     "face": "joy"
+    },
+    {
+     "who": "c7",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6",
+     "face": "joy"
+    },
+    {
+     "who": "c8",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6",
+     "face": "joy"
+    }
+   ],
+   "look": "night",
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c7",
+      "c8"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "c3",
+      "c4"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Pip promised he'd never sell out a friend.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     -2.2,
+     3,
+     -20
+    ],
+    "pip": [
+     2.2,
+     3,
+     20
+    ],
+    "c3": [
+     -5.5,
+     -2,
+     -20
+    ],
+    "c4": [
+     5.5,
+     -2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "orb",
+     "state": "glow",
+     "at": "w1"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w7",
+     "face": "joy"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    }
+   ],
+   "orbs": {
+    "c3": "glow",
+    "c4": "glow"
+   },
+   "look": "night",
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "noob",
+      "pip"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And I promised to fix the clock tower for Mr Hobb.",
+   "set": "clock_top",
+   "place": {
+    "noob": [
+     -2.5,
+     0,
+     -15
+    ],
+    "hobb": [
+     2.6,
+     0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "orb",
+     "state": "glow",
+     "at": "w2"
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "hobb",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w10",
+     "face": "teary"
+    }
+   ],
+   "orbs": {
+    "hobb": "black"
+   },
+   "look": "dusk",
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "noob",
+      "hobb"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "hobb",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Now our sky has more lights than stars.",
+   "set": "town_square",
+   "place": {
+    "c1": [
+     -7,
+     0,
+     -25
+    ],
+    "c2": [
+     7,
+     0,
+     25
+    ],
+    "c3": [
+     -4,
+     -4,
+     -15
+    ],
+    "c4": [
+     4,
+     -4,
+     15
+    ],
+    "c5": [
+     -10.5,
+     3,
+     -45
+    ],
+    "c6": [
+     10.5,
+     3,
+     45
+    ],
+    "c7": [
+     -2.5,
+     -7.5,
+     -5
+    ],
+    "c8": [
+     3,
+     -8,
+     5
+    ],
+    "c9": [
+     -13,
+     -3.5,
+     -35
+    ],
+    "c10": [
+     13,
+     -4,
+     35
+    ],
+    "c11": [
+     -7,
+     -10.5,
+     -15
+    ],
+    "c12": [
+     7,
+     -11,
+     15
+    ],
+    "noob": [
+     -2.2,
+     3,
+     10
+    ],
+    "pip": [
+     2.2,
+     3,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "look",
+     "nod": -30,
+     "at": "w0"
+    },
+    {
+     "who": "pip",
+     "do": "look",
+     "nod": -30,
+     "at": "w0"
+    },
+    {
+     "who": "c3",
+     "do": "look",
+     "nod": -30,
+     "at": "w0"
+    },
+    {
+     "who": "c4",
+     "do": "look",
+     "nod": -30,
+     "at": "w0"
+    },
+    {
+     "who": "c7",
+     "do": "look",
+     "nod": -30,
+     "at": "w0"
+    },
+    {
+     "who": "c8",
+     "do": "look",
+     "nod": -30,
+     "at": "w0"
+    }
+   ],
+   "orbs": {
+    "c1": "glow",
+    "c2": "glow",
+    "c3": "glow",
+    "c4": "glow",
+    "c5": "glow",
+    "c6": "glow",
+    "c7": "glow",
+    "c8": "glow",
+    "c9": "glow",
+    "c10": "glow",
+    "c11": "glow",
+    "c12": "glow",
+    "noob": "glow",
+    "pip": "glow"
+   },
+   "props": [
+    {
+     "prop": "sky_lights",
+     "name": "lights sky",
+     "pos": [
+      0,
+      -10,
+      14
+     ]
+    }
+   ],
+   "look": "night",
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "noob",
+      "pip"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": [
+      "noob",
+      "pip",
+      "c1",
+      "c2",
+      "c5",
+      "c6"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "prop:lights sky",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

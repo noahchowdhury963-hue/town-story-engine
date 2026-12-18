@@ -1,0 +1,46 @@
+{
+ "cast": {
+  "noob": "noob"
+ },
+ "anim_style": "smooth",
+ "cam_style": "cine",
+ "face_set": "altiwyre",
+ "face_rest": {
+  "noob": "talk"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "Noob rants all day long.",
+   "set": "town_square",
+   "place": {
+    "noob": [
+     0,
+     0,
+     0
+    ]
+   },
+   "life": [
+    0,
+    0
+   ],
+   "do": [
+    {
+     "who": "noob",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "size": "xclose",
+     "who": "noob",
+     "height": "ground",
+     "az": 20
+    }
+   ]
+  }
+ ]
+}
