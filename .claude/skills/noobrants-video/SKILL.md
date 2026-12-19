@@ -144,3 +144,11 @@ All in `channel/`. They are drawn with the engine (looks like a real Roblox scre
 - When the user says "just make the full video", skip demos. When they ask for a demo, 3-5 s of one moment is enough.
 - If they say a new video looks the same as an old one, first check the file really differs, then re-send it under a
   new name.
+
+## Real Roblox clothes (2026-12-19)
+- The user asked for characters that look exactly like Roblox. `tools/template_dress.py` paints real classic shirt/pants
+  templates onto an R6 body without Roblox installed; `tools/redress_nc.py` re-dressed nc01-nc20 with bundled catalogue
+  clothing recoloured to their screenshot colours. Hair/hats are real catalogue accessories.
+- New catalogue items need a Roblox API key; on 2026-12-19 the user said they don't need it. Use the bundled
+  clothing (recolour with `template_dress.tint`) and don't ask about the key again unless they bring it up.
+- The "big" walk (`walk_style: big`, smooth flowing arm swing) is the house default; the user liked it.

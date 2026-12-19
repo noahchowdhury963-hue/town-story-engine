@@ -260,6 +260,13 @@ def pizza_box(k):
         k.cyl(0.13, 0.04, (r * math.cos(a), r * math.sin(a), 0.43), "#b91c1c", bevel=0.0)
 
 
+def pizza_box_closed(k):     # closed box for carrying (lid shut, red logo on top)
+    k.box((2.4, 2.4, 0.42), (0, 0, 0.21), "#d4a373", rough=0.8, bevel=0.03)
+    k.box((2.42, 2.42, 0.06), (0, 0, 0.44), "#c8945f", rough=0.8)
+    k.box((1.3, 0.55, 0.03), (0, 0.2, 0.48), "#dc2626", rough=0.7)
+    k.box((0.7, 0.18, 0.03), (0, -0.35, 0.48), "#dc2626", rough=0.7)
+
+
 def nest(k):
     for i in range(3):
         k.torus(0.7 - i * 0.05, 0.16, (0, 0, 0.18 + i * 0.13), ("#7a5230", "#8b6238", "#6b4423")[i])
@@ -1179,7 +1186,7 @@ def grow_flame(k):
 
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
-    "lamp_broken mud cookie_jar plates_broken plate_stack plate tray pizza_box nest night_light console skateboard bike "
+    "lamp_broken mud cookie_jar plates_broken plate_stack plate tray pizza_box pizza_box_closed nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon clock_face clock_hand birdseed gold_key watch backpack car duck_night_light noob_hat top_hat promise_poster sky_lights fire_pit fire_pit_inferno fire_ring fire_ring_near fire_ring_close fire_ring_blue hall_fire handprint broom badge_grey candle_holder candle_holder_melted ash_pile fireball fireball_blue grow_flame").split()}

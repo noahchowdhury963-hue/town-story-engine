@@ -75,6 +75,23 @@ if data.get("cine"):            # cinematic grade: deep background blur, punchie
     if LOOK.get("haze"):
         LOOK["haze"]["max"] = LOOK["haze"].get("max", 0.5) * 0.75
 
+NATURAL = bool(os.environ.get("NATURAL") or data.get("natural"))
+if NATURAL:     # natural daylight (2026-12-19 look test): softer colour, neutral sun, less glow, AgX highlights
+    LOOK["sat"] = LOOK.get("sat", 1.0) * float(os.environ.get("NAT_SAT", 1.15))
+    LOOK["contrast"] = LOOK.get("contrast", 0.0) + float(os.environ.get("NAT_CON", 0.04))
+    LOOK["bloom"] = min(LOOK.get("bloom", 0.0), 0.12)
+    LOOK["bloom_threshold"] = 1.2
+    LOOK["lift"] = (0.0, 0.0, 0.0)
+    if not (LOOK.get("night") or "night" in str(LOOK.get("name"))) and LOOK.get("name") not in ("gold", "dusk"):
+        if LOOK.get("sun"):
+            LOOK["sun"]["color"] = "#fff6ea"
+            LOOK["sun"]["angle"] = 4.0
+            LOOK["sun"]["energy"] = LOOK["sun"].get("energy", 2.75) * 1.15
+        if LOOK.get("ambient"):
+            LOOK["ambient"]["color"] = "#c9d8ee"
+        if LOOK.get("haze"):
+            LOOK["haze"]["color"] = "#dfe8f0"
+    LOOK["exposure"] = LOOK.get("exposure", 0.0) + float(os.environ.get("NAT_EXP", 0.0))
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
 scene.render.engine = "BLENDER_EEVEE"
@@ -102,6 +119,12 @@ except Exception:
     pass
 scene.view_settings.view_transform = "Standard"
 scene.view_settings.look = "None"
+if NATURAL:
+    try:
+        scene.view_settings.view_transform = "AgX"
+        scene.view_settings.look = os.environ.get("NAT_LOOK", "AgX - High Contrast")
+    except Exception as e:
+        print("AgX not available:", e)
 scene.view_settings.exposure = 0.0
 scene.render.use_motion_blur = BLUR > 0
 if BLUR > 0:

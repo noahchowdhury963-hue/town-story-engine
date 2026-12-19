@@ -33,6 +33,7 @@ PROPS = {
     "plate_stack":  dict(size=(1.6, 1.6, 0.7)),
     "plate":        dict(size=(1.5, 1.5, 0.15), hand=True),
     "pizza_box":    dict(size=(2.4, 2.4, 0.5), hand=True),          # held flat, like a tray
+    "pizza_box_closed": dict(size=(2.4, 2.4, 0.5), hand=True),      # carried shut, lid on top
     "nest":         dict(size=(1.8, 1.8, 0.7)),
     "night_light":  dict(size=(0.5, 0.25, 0.7)),
     "duck_night_light": dict(size=(1.1, 0.8, 1.0)),

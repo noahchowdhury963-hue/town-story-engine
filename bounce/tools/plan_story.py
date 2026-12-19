@@ -83,6 +83,14 @@ class Plan:
         if self.p.get("anim_style") == "smooth":     # Roblox Studio timing (moves/style_smooth.py)
             import style_smooth
             style_smooth.apply()
+        if self.p.get("walk_style") == "big":        # user 2026-12-19: legs and arms swing further when walking
+            import walk as _walk
+            G = _walk.P["gaits"]
+            st = 8 / 24.0                             # fuller, slower strides read smoother
+            G["walk"].update(step=st, amp=self.p.get("walk_amp", 50.0), arm=self.p.get("walk_arm", 62.0),
+                             bob=0.1, lean=9.0, roll=-5.0, head_bob=6.0, arm_raise=7.0, twist=9.0,
+                             arm_travel=st * 0.95, arm_ease="smooth", arm_lag=1.5 / 24.0)
+            G["run"].update(amp=50.0, arm=62.0, lean=18.0, bob=0.16)
         if self.p.get("cam_style") == "cine":         # reference-video framing: close = head and shoulders
             C.P["size"].update(wide=0.34, medium=0.85, close=1.45, xclose=2.0)
             C.P["top_y"].update(medium=0.33, close=0.31, xclose=0.30)
